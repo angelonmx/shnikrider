@@ -16,6 +16,7 @@
 
 package com.google.android.accessibility.talkback.pause
 
+import com.google.android.accessibility.talkback.soundthemes.ExtraSounds
 import android.accessibilityservice.AccessibilityService
 import android.app.KeyguardManager
 import android.app.NotificationChannel
@@ -144,6 +145,7 @@ class PauseController(
     // Said before the pause, which drops all later feedback. Speech already handed to the speech
     // engine finishes.
     announce(R.raw.chime_down, R.string.backtalk_paused)
+    ExtraSounds.play("feedbackpaused")
     pausedNow = true
     keyUpsForKeyCombos.clear()
     keyUpsForKeyCombos.addAll(heldKeys)
@@ -170,6 +172,7 @@ class PauseController(
     TraversalTreeCache.clear("resume")
     host.onPausedChanged(false)
     announce(R.raw.chime_up, R.string.backtalk_resumed)
+    ExtraSounds.play("feedbackresume")
     host.onResumeAnnounced()
   }
 

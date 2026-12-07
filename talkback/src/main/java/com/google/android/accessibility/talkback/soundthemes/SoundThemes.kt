@@ -160,10 +160,67 @@ object SoundThemes {
 
   private val VOLUME_CHANGE_SOUND = FeedbackItem(VOLUME_CHANGE, R.string.theme_sound_volume_change)
 
+  /**
+   * Sounds with no default sound of their own, from Jieshuo themes. They play only when the theme
+   * has a file for them, from the events [ExtraSounds] hooks.
+   */
+  val EXTRA_SOUNDS: List<FeedbackItem> =
+    listOf(
+      FeedbackItem("actionitem", R.string.theme_sound_x_actionitem),
+      FeedbackItem("appendcopy", R.string.theme_sound_x_appendcopy),
+      FeedbackItem("autoocr", R.string.theme_sound_x_autoocr),
+      FeedbackItem("autoocrdone", R.string.theme_sound_x_autoocrdone),
+      FeedbackItem("autoocrerror", R.string.theme_sound_x_autoocrerror),
+      FeedbackItem("autotrans", R.string.theme_sound_x_autotrans),
+      FeedbackItem("beep", R.string.theme_sound_x_beep),
+      FeedbackItem("cameraclick", R.string.theme_sound_x_cameraclick),
+      FeedbackItem("cancel", R.string.theme_sound_x_cancel),
+      FeedbackItem("clear", R.string.theme_sound_x_clear),
+      FeedbackItem("clearnotification", R.string.theme_sound_x_clearnotification),
+      FeedbackItem("clock", R.string.theme_sound_x_clock),
+      FeedbackItem("copy", R.string.theme_sound_x_copy),
+      FeedbackItem("dialog", R.string.theme_sound_x_dialog),
+      FeedbackItem("feedbackpaused", R.string.theme_sound_x_feedbackpaused),
+      FeedbackItem("feedbackresume", R.string.theme_sound_x_feedbackresume),
+      FeedbackItem("focus1", R.string.theme_sound_x_focus1),
+      FeedbackItem("focus2", R.string.theme_sound_x_focus2),
+      FeedbackItem("focus3", R.string.theme_sound_x_focus3),
+      FeedbackItem("focus4", R.string.theme_sound_x_focus4),
+      FeedbackItem("gestureend", R.string.theme_sound_x_gestureend),
+      FeedbackItem("gesturestart", R.string.theme_sound_x_gesturestart),
+      FeedbackItem("lowervolume", R.string.theme_sound_x_lowervolume),
+      FeedbackItem("paste", R.string.theme_sound_x_paste),
+      FeedbackItem("powerconnected", R.string.theme_sound_x_powerconnected),
+      FeedbackItem("powerdisconnected", R.string.theme_sound_x_powerdisconnected),
+      FeedbackItem("powerfull", R.string.theme_sound_x_powerfull),
+      FeedbackItem("powerlow", R.string.theme_sound_x_powerlow),
+      FeedbackItem("progress", R.string.theme_sound_x_progress),
+      FeedbackItem("progress100", R.string.theme_sound_x_progress100),
+      FeedbackItem("raisevolume", R.string.theme_sound_x_raisevolume),
+      FeedbackItem("recognitioncancel", R.string.theme_sound_x_recognitioncancel),
+      FeedbackItem("recognitionend", R.string.theme_sound_x_recognitionend),
+      FeedbackItem("recognitionerror", R.string.theme_sound_x_recognitionerror),
+      FeedbackItem("recognitionstart", R.string.theme_sound_x_recognitionstart),
+      FeedbackItem("recognitionsuccess", R.string.theme_sound_x_recognitionsuccess),
+      FeedbackItem("screenshot", R.string.theme_sound_x_screenshot),
+      FeedbackItem("scrollbottom", R.string.theme_sound_x_scrollbottom),
+      FeedbackItem("scrolldown", R.string.theme_sound_x_scrolldown),
+      FeedbackItem("scrollup", R.string.theme_sound_x_scrollup),
+      FeedbackItem("scrolltop", R.string.theme_sound_x_scrolltop),
+      FeedbackItem("talkmanstart", R.string.theme_sound_x_talkmanstart),
+      FeedbackItem("talkmanstop", R.string.theme_sound_x_talkmanstop),
+      FeedbackItem("tick_sound", R.string.theme_sound_x_tick_sound),
+      FeedbackItem("timerend", R.string.theme_sound_x_timerend),
+      FeedbackItem("timerstart", R.string.theme_sound_x_timerstart),
+      FeedbackItem("toast", R.string.theme_sound_x_toast),
+      FeedbackItem("toback", R.string.theme_sound_x_toback),
+      FeedbackItem("unlock", R.string.theme_sound_x_unlock),
+    )
+
   /** Every sound a theme can replace, in the order the settings show them. */
   @JvmStatic
   val SOUNDS: List<FeedbackItem>
-    get() = IndividualFeedbackSettings.SOUNDS + VOLUME_CHANGE_SOUND + BRAILLE_TYPING_SOUNDS
+    get() = IndividualFeedbackSettings.SOUNDS + VOLUME_CHANGE_SOUND + BRAILLE_TYPING_SOUNDS + EXTRA_SOUNDS
 
   val SOUND_KEYS: Set<String>
     get() = SOUNDS.map { it.key }.toSet()
@@ -564,6 +621,10 @@ object SoundThemes {
             }
           } ?: SoundThemeManifest(name = fallbackName)
 
+        // Jieshuo themes name their files like these, and have no theme.json.
+        val jieshuo =
+          layout.manifest == null &&
+            layout.files.keys.any { it.substringAfterLast('/').substringBeforeLast('.').lowercase(Locale.ROOT) in setOf("focus0", "windowstate", "hasaction") }
         val sounds = LinkedHashSet<String>()
         // The names of the sound files staged, items' and single sounds' alike.
         val staged = HashSet<String>()
@@ -575,7 +636,9 @@ object SoundThemes {
             ThemeLayout.Role.SOUND -> {
               val (rawKey, extension) = parseSoundName(name)!!
               // Sounds named like the files of a Jieshuo theme play for the matching sound here.
-              val key = if (rawKey in items || rawKey in parts) rawKey else (JIESHUO_NAMES[rawKey] ?: rawKey)
+              val key =
+                if (jieshuo) (JIESHUO_NAMES[rawKey] ?: rawKey)
+                else if (rawKey in items || rawKey in parts) rawKey else (JIESHUO_NAMES[rawKey] ?: rawKey)
               if (key !in items && key !in parts) {
                 skipped += "$name: there is no sound called $key"
                 continue
@@ -672,7 +735,6 @@ object SoundThemes {
       "click" to "tick",
       "longclick" to "long_clicked",
       "scrollpage" to "scroll_tone",
-      "scrolltop" to "complete",
       "windowstate" to "window_state",
       "screenon" to "screen_on",
       "screenoff" to "screen_off",
@@ -682,6 +744,9 @@ object SoundThemes {
       "editbox" to "control_edit_text",
       "seekbar" to "control_slider",
       "haslink" to "control_link",
+      "nexttext" to "next_reading_control",
+      "previoustext" to "previous_reading_control",
+      "tick" to "tick_sound",
     )
 
   /** Returns the item key and extension of a sound file called [name], or null if it is not one. */

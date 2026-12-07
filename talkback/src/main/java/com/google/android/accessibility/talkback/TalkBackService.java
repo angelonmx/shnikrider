@@ -300,6 +300,7 @@ import com.google.android.accessibility.talkback.distribution.Distribution;
 import com.google.android.accessibility.talkback.shizuku.ShizukuClipboard;
 import com.google.android.accessibility.talkback.shizuku.ShizukuGrants;
 import com.google.android.accessibility.talkback.soundthemes.SoundThemes;
+import com.google.android.accessibility.talkback.soundthemes.ExtraSounds;
 import com.google.android.accessibility.talkback.soundthemes.ThemeFeedback;
 import com.google.android.accessibility.talkback.speech.SpeechCacheController;
 import com.google.android.accessibility.talkback.speech.VoiceProfileNames;
@@ -1100,6 +1101,7 @@ public class TalkBackService extends AccessibilityServiceCompat
 
   @Override
   public void onDestroy() {
+    ExtraSounds.stop(this);
     unlockedBootHandler.removeCallbacks(checkUnlockedBoot);
     AppGestures.setFrontAppRefresh(null);
     AppGestures.setSystemUiActive(null);
@@ -1368,6 +1370,7 @@ public class TalkBackService extends AccessibilityServiceCompat
     updatePasswordFocus(event);
     // Sleep mode pauses or resumes for chosen apps. It sees events a paused reader would drop.
     SleepModeApps.onEvent(pauseController, prefs, event);
+    ExtraSounds.onEvent(event);
     // Paused Backtalk drops events, except the end of a touch that started before the pause, so
     // that nothing still thinks a finger is down after resuming. Its feedback is dropped too.
     if (PauseController.isPaused()
@@ -2572,6 +2575,8 @@ public class TalkBackService extends AccessibilityServiceCompat
   protected void onServiceConnected() {
     ExitAfterTurnOff.cancel();
     super.onServiceConnected();
+    ExtraSounds.start(this);
+    ExtraSounds.play("talkmanstart");
     // A report sent after the screen reader is turned off, from a new process, includes its log.
     ProblemReportSender.rememberProcess(this, "screen reader");
     StallLog.start(this);
@@ -4928,6 +4933,7 @@ public class TalkBackService extends AccessibilityServiceCompat
     ThemeFeedback soundTheme = SoundThemes.feedback(this, prefs);
     Map<String, String> customSounds = soundTheme.getSoundPaths();
     feedbackController.setCustomSounds(customSounds);
+    ExtraSounds.update(customSounds, auditoryEnabled);
     if (volumeChangeFeedback != null) {
       volumeChangeFeedback.setCustomSound(customSounds.get(SoundThemes.VOLUME_CHANGE));
     }
