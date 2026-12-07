@@ -573,7 +573,9 @@ object SoundThemes {
           val name = path.substringAfterLast('/')
           when (role) {
             ThemeLayout.Role.SOUND -> {
-              val (key, extension) = parseSoundName(name)!!
+              val (rawKey, extension) = parseSoundName(name)!!
+              // Sounds named like the files of a Jieshuo theme play for the matching sound here.
+              val key = if (rawKey in items || rawKey in parts) rawKey else (JIESHUO_NAMES[rawKey] ?: rawKey)
               if (key !in items && key !in parts) {
                 skipped += "$name: there is no sound called $key"
                 continue
@@ -661,6 +663,26 @@ object SoundThemes {
 
   // ---------------------------------------------------------------------------------------------
   // Names
+
+  /** Names of the sound files of a Jieshuo theme, and the sound of this reader each plays for. */
+  private val JIESHUO_NAMES =
+    mapOf(
+      "focus0" to "focus",
+      "hasaction" to "focus_actionable",
+      "click" to "tick",
+      "longclick" to "long_clicked",
+      "scrollpage" to "scroll_tone",
+      "scrolltop" to "complete",
+      "windowstate" to "window_state",
+      "screenon" to "screen_on",
+      "screenoff" to "screen_off",
+      "inputmethodshow" to "keyboard_opened",
+      "inputmethodhide" to "keyboard_closed",
+      "checkbox" to "control_checkbox",
+      "editbox" to "control_edit_text",
+      "seekbar" to "control_slider",
+      "haslink" to "control_link",
+    )
 
   /** Returns the item key and extension of a sound file called [name], or null if it is not one. */
   @JvmStatic

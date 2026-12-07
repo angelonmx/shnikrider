@@ -467,6 +467,30 @@
                 <data android:mimeType="application/zip" />
                 <data android:mimeType="application/x-zip-compressed" />
             </intent-filter>
+            <!-- Sound theme files with the extension .spk, whatever type the other app gives them. -->
+            <intent-filter android:label="@string/sound_theme_install_label">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="*/*" />
+                <data android:pathPattern=".*\\.spk" />
+                <data android:pathPattern=".*\\..*\\.spk" />
+                <data android:pathPattern=".*\\..*\\..*\\.spk" />
+            </intent-filter>
+            <intent-filter android:label="@string/sound_theme_install_label">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:scheme="content" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/x-spk" />
+                <data android:mimeType="application/spk" />
+            </intent-filter>
+            <intent-filter android:label="@string/sound_theme_install_label">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/octet-stream" />
+                <data android:mimeType="application/x-spk" />
+            </intent-filter>
             <intent-filter android:label="@string/sound_theme_install_label">
                 <action android:name="android.intent.action.SEND" />
                 <category android:name="android.intent.category.DEFAULT" />
