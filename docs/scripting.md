@@ -19,7 +19,7 @@ Scripts run on phones and tablets. Watches and TVs don't run scripts.
 ### What a script can't do
 
 *   Use anything its manifest doesn't ask for. The user sees the [permissions](#permissions) before installing, and can turn each one off.
-*   Change Shnikrider screens, such as Shnikrider settings. See [Shnikrider screens](#sandfly-screens).
+*   Change Shnikrider screens, such as Shnikrider settings. See [Shnikrider screens](#shnikrider-screens).
 *   Read or write files, other than reading the files in its own package. It has no `io`, `os.execute`, `debug` or `package`.
 *   Call Android or Java, unless it has the [`java` permission](#java).
 *   Run for long: each call into a script has 2 seconds. See [Limits](#limits).
@@ -748,7 +748,7 @@ sf.message('Keys go to the game')
 *   `values` is a record of texts the steps use as `{name}`, such as `{ text = item.text }`: up to 200 names of letters, digits, `.`, `-` and `_`, up to 64 characters each, with values up to 10,000 characters. The macro also has the values that macros of the script kept with **Set value**, **Fetch link** and **Translate text**.
 *   It raises an error on Shnikrider screens, for a file that holds no macro, and for a macro that runs **Turn all scripts on or off** or **Turn Shnikrider keyboard input on or off**.
 
-The script needs the permissions of the steps: `screen` for steps and tests that read the screen or use `{item}`; `screen` and `actions` for steps that press, hold, focus or act on items; `actions` to tap a position, type text or press keys; `speech` to speak; `input` to run commands, with the permissions those commands need as for [`sf.commands.run`](#run-sandfly-commands); `system` to open apps, links, settings pages and the share sheet, set the volume, ringer mode or device controls, press media keys, set timers and alarms, call, message and open the camera; `clipboard` to copy text or use `{clipboard}`; `dialogs` to show a message; and `network` to fetch a link or translate text.
+The script needs the permissions of the steps: `screen` for steps and tests that read the screen or use `{item}`; `screen` and `actions` for steps that press, hold, focus or act on items; `actions` to tap a position, type text or press keys; `speech` to speak; `input` to run commands, with the permissions those commands need as for [`sf.commands.run`](#run-shnikrider-commands); `system` to open apps, links, settings pages and the share sheet, set the volume, ringer mode or device controls, press media keys, set timers and alarms, call, message and open the camera; `clipboard` to copy text or use `{clipboard}`; `dialogs` to show a message; and `network` to fetch a link or translate text.
 
 **`sf.macros.stop()`** stops a macro this script started.
 

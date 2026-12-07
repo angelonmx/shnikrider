@@ -347,3 +347,7 @@ vibration when you preview it.
     sounds can't be chosen.
 *   The circle menu's eight notes share one theme sound.
 *   Links on web pages and links in text share one vibration switch.
+
+## Jieshuo (.spk) themes
+
+Shnikrider can import a Jieshuo sound theme (.spk). Every sound file in it is kept, 65 in all. Sixteen play for the matching sound of the reader (focus, actionable focus, click, long click, scroll page, window change, screen on and off, keyboard shown and hidden, checkbox, edit box, slider, link, next and previous reading control). The rest play for these events: charger connected and disconnected, battery low and full, phone unlocked, toast, dialog, text copied, gesture start and end, scrolled up, down, to the top and to the bottom, Shnikrider paused and resumed, and Shnikrider starting. Sounds whose event Android does not tell a screen reader about, such as screenshot, camera shutter, timers, text recognition and translation, are kept in the theme but never play.
