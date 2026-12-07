@@ -118,6 +118,8 @@
 
     <!-- Granted by the user with adb, for the speakerphone setting. -->
     <uses-permission android:name="android.permission.MANAGE_ONGOING_CALLS" />
+    <!-- All files access, for the visible Shnikrider folder in the root of the internal storage. -->
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" tools:ignore="ScopedStorage" />
 
     <!-- Named after the app ID, because Android refuses to install an app that declares a
          permission another app, signed with a different key, already declares. Under

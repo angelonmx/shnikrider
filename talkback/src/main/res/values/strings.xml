@@ -5562,6 +5562,14 @@
     <!-- Message after Shnikrider's settings were saved to a file. [CHAR_LIMIT=NONE] -->
     <string name="settings_export_done">Settings exported. API keys are not included</string>
     <!-- Message when Shnikrider's settings could not be saved to a file. [CHAR_LIMIT=NONE] -->
+    <string name="title_pref_folder_backup_export">Back up everything to the Shnikrider folder</string>
+    <string name="summary_pref_folder_backup">Saves the settings, sound themes, scripts and labels in a ZIP file in the Shnikrider folder in the root of the internal storage. Needs All files access.</string>
+    <string name="title_pref_folder_backup_import">Restore everything from the Shnikrider folder</string>
+    <string name="folder_backup_needs_access">Allow All files access for Shnikrider, then go back and try again</string>
+    <string name="folder_backup_exported">Backup saved to %s</string>
+    <string name="folder_backup_imported">Backup restored from the newest ZIP file. Restart Shnikrider to be sure everything is applied</string>
+    <string name="folder_backup_none">No backup ZIP file in %s</string>
+    <string name="folder_backup_failed">The backup or restore did not work</string>
     <string name="settings_export_failed">Settings could not be exported</string>
     <!-- Message after Shnikrider's settings were replaced with those in a file. [CHAR_LIMIT=NONE] -->
     <string name="settings_import_done">Settings imported</string>

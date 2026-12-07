@@ -7,6 +7,13 @@
       android:key="@string/pref_import_settings_key"
       android:title="@string/title_pref_import_settings" />
   <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_folder_backup_export_key"
+      android:title="@string/title_pref_folder_backup_export"
+      android:summary="@string/summary_pref_folder_backup" />
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
+      android:key="@string/pref_folder_backup_import_key"
+      android:title="@string/title_pref_folder_backup_import" />
+  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
       android:key="@string/pref_export_item_file_reference_key"
       android:title="@string/title_pref_export_item_file_reference" />
 </PreferenceScreen>

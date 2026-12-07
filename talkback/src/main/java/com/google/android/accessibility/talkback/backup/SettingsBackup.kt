@@ -193,6 +193,7 @@ object SettingsBackup {
       open.launch(arrayOf("application/json", "text/plain", "application/octet-stream"))
       true
     }
+    FolderBackup.setUpPreferences(fragment)
     setUpReference(fragment)
   }
 
