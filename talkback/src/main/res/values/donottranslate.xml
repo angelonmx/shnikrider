@@ -259,6 +259,7 @@
     <string name="pref_emoji_repeat_count_key" translatable="false">pref_emoji_repeat_count</string>
     <string name="pref_emoji_suffix_key" translatable="false">pref_emoji_suffix</string>
     <string name="pref_capital_letters_key">pref_capital_letters</string>
+    <string name="pref_report_indentation_key" translatable="false">pref_report_indentation</string>
     <string name="pref_a11y_hints_key">pref_a11y_hints</string>
     <string name="pref_speak_container_element_positions_key">pref_speak_container_element_positions_key</string>
     <string name="pref_speak_grid_positions_key">pref_speak_grid_positions</string>
@@ -2395,6 +2396,7 @@
     <bool name="pref_interrupt_enter_default">true</bool>
     <string name="pref_capital_letters_default">1</string>
     <bool name="pref_punctuation_default">false</bool>
+    <bool name="pref_report_indentation_default">false</bool>
     <string name="pref_punctuation_verbosity_default">2</string>
     <bool name="pref_count_repeated_symbols_default">true</bool>
     <bool name="pref_emoji_suffix_default">false</bool>

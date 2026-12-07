@@ -4822,6 +4822,10 @@ public class TalkBackService extends AccessibilityServiceCompat
     speechController.setCapLetterFeedback(capLetterFeedback);
     globalVariables.setGlobalSayCapital(capLetterFeedback == CAPITAL_LETTERS_TYPE_SPEAK_CAP);
     globalVariables.setCapitalLetterFeedback(capLetterFeedback);
+    globalVariables.setReportIndentation(
+        prefs.getBoolean(
+            res.getString(R.string.pref_report_indentation_key),
+            res.getBoolean(R.bool.pref_report_indentation_default)));
     @Nullable VoiceProfile voiceProfile = VoiceProfiles.readActive(prefs);
     pipeline.setSpeechPitch(
         (voiceProfile != null)

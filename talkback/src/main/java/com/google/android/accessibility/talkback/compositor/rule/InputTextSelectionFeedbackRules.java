@@ -29,6 +29,8 @@ import static com.google.android.accessibility.utils.output.SpeechController.QUE
 import android.content.Context;
 import android.text.TextUtils;
 import android.view.accessibility.AccessibilityEvent;
+import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
+import androidx.annotation.Nullable;
 import com.google.android.accessibility.talkback.R;
 import com.google.android.accessibility.talkback.compositor.AccessibilityInterpretationFeedbackUtils;
 import com.google.android.accessibility.talkback.compositor.Compositor.HandleEventOptions;
@@ -238,6 +240,47 @@ public final class InputTextSelectionFeedbackRules {
         .build();
   }
 
+  /**
+   * Returns a spoken description of the spaces and tabs at the start of a line, or an empty string
+   * when the line has none or has nothing else on it.
+   */
+  private static CharSequence describeIndentation(Context context, @Nullable CharSequence line) {
+    if (line == null) {
+      return "";
+    }
+    int spaces = 0;
+    int tabs = 0;
+    int i = 0;
+    for (; i < line.length(); i++) {
+      char c = line.charAt(i);
+      if (c == ' ' || c == '\u00a0') {
+        spaces++;
+      } else if (c == '\t') {
+        tabs++;
+      } else {
+        break;
+      }
+    }
+    if (i == line.length() || (spaces == 0 && tabs == 0)) {
+      return "";
+    }
+    StringBuilder description = new StringBuilder();
+    if (tabs > 0) {
+      description.append(
+          context.getResources().getQuantityString(R.plurals.template_indentation_tabs, tabs, tabs));
+    }
+    if (spaces > 0) {
+      if (description.length() > 0) {
+        description.append(", ");
+      }
+      description.append(
+          context
+              .getResources()
+              .getQuantityString(R.plurals.template_indentation_spaces, spaces, spaces));
+    }
+    return description;
+  }
+
   private static EventFeedback inputSelectionTextTraversal(
       HandleEventOptions eventOptions,
       Context context,
@@ -266,6 +309,15 @@ public final class InputTextSelectionFeedbackRules {
           globalVariables.getGlobalSayCapital()
               ? CompositorUtils.prependCapital(eventTraversedText, context)
               : eventTraversedText;
+    }
+    // Like NVDA's "Report line indentation": say the leading spaces and tabs of a line.
+    if (globalVariables.getReportIndentation()
+        && event != null
+        && event.getMovementGranularity() == AccessibilityNodeInfoCompat.MOVEMENT_GRANULARITY_LINE) {
+      CharSequence indentation = describeIndentation(context, traversedText);
+      if (!TextUtils.isEmpty(indentation)) {
+        ttsOutput = CompositorUtils.joinCharSequences(indentation, ttsOutput);
+      }
     }
 
     // According to TYPE_VIEW_TEXT_TRAVERSED_AT_MOVEMENT_GRANULARITY: Represents the event of

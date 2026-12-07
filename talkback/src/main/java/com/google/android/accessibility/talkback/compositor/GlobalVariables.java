@@ -191,6 +191,8 @@ public class GlobalVariables extends TimedFlags implements ParseTree.VariableDel
   private boolean usageHintEnabled = true;
   // It's enabled when [Say capital] is configured.
   private boolean sayCapital = false;
+  // It's enabled when [Report line indentation] is on.
+  private boolean reportIndentation = false;
   // How capital letters are told apart, one of SpeechControllerImpl's CAPITAL_LETTERS_TYPE values.
   private int capitalLetterFeedback = SpeechControllerImpl.CAPITAL_LETTERS_TYPE_SPEAK_CAP;
 
@@ -548,6 +550,16 @@ public class GlobalVariables extends TimedFlags implements ParseTree.VariableDel
   /** Sets if TalkBack speaks capital letter. */
   public void setGlobalSayCapital(boolean enabled) {
     sayCapital = enabled;
+  }
+
+  /** Returns if the indentation of a line is spoken when the cursor moves to it by line. */
+  public boolean getReportIndentation() {
+    return reportIndentation;
+  }
+
+  /** Sets if the indentation of a line is spoken when the cursor moves to it by line. */
+  public void setReportIndentation(boolean enabled) {
+    reportIndentation = enabled;
   }
 
   /** Returns how capital letters are told apart, one of the CAPITAL_LETTERS_TYPE values. */

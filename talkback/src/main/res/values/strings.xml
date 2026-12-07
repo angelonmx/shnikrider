@@ -780,6 +780,17 @@
       Source: Preference providing feedback for reading Capital Letters. [CHAR LIMIT=45]
     -->
     <string name="title_pref_capital_letters">Capital letters</string>
+    <!-- Switch: say how far a line is indented when the cursor moves to it by line. -->
+    <string name="title_pref_report_indentation">Report line indentation</string>
+    <string name="summary_pref_report_indentation">When you move by line in a text field, say the spaces or tabs at the start of the line.</string>
+    <plurals name="template_indentation_spaces">
+        <item quantity="one">%d space</item>
+        <item quantity="other">%d spaces</item>
+    </plurals>
+    <plurals name="template_indentation_tabs">
+        <item quantity="one">%d tab</item>
+        <item quantity="other">%d tabs</item>
+    </plurals>
     <!--
       Source: Preference providing feedback for reading Capital Letters and do nothing. [CHAR LIMIT=45]
     -->

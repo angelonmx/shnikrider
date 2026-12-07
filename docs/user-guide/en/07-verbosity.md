@@ -37,6 +37,7 @@ The **Text and symbols** group sets how text, punctuation, capital letters and e
 
 - **Speak punctuation and symbols**: **All** says every punctuation mark and symbol. **Most** says most symbols, such as & and @, but leaves common punctuation, such as commas and apostrophes, to the speech engine. **Some**, the default, leaves punctuation and symbols to the speech engine. **Learn more**, in the list, opens a web page about punctuation levels.
 - **Capital letters**: what SandFly does for a capital letter: **Do nothing**, **Say "capital"**, the default, **Change pitch**, or **Play sound**.
+- **Report line indentation**: when you move by line in a text field, say the spaces and tabs at the start of the line before the text. Off by default, like in NVDA.
 - **Emoji**, **Count repeated emoji** and **Speak "emoji" after emoji names**: see [](#verbosity-emoji).
 - **Count repeated symbols**: says how many times a symbol repeats when it repeats 4 or more times. On by default.
 - **Speak text formatting** and **Text formatting options**: see [](#verbosity-text-formatting).
