@@ -11,13 +11,12 @@
       android:key="pref_practice_gestures_help"
       android:title="@string/practice_gestures_title" />
   <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
-      android:fragment="com.google.android.accessibility.talkback.report.ReportsFragment"
-      android:key="@string/pref_problem_report_key"
-      android:title="@string/title_pref_problem_report" />
-  <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
       android:key="@string/pref_version_history_key"
       android:title="@string/title_pref_version_history" />
   <com.google.android.accessibility.material.preference.AccessibilitySuitePreference
-      android:key="@string/pref_privacy_policy_key"
-      android:title="@string/title_pref_privacy_policy" />
+      android:key="pref_about_shnikrider"
+      android:persistent="false"
+      android:selectable="true"
+      android:title="@string/title_pref_about_shnikrider"
+      android:summary="@string/summary_pref_about_shnikrider" />
 </PreferenceScreen>

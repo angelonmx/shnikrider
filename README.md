@@ -11,7 +11,6 @@ SandFly started as a fork of [Backtalk](https://github.com/trypsynth/backtalk), 
 - [Turn on SandFly](#turn-on-sandfly)
 - [Learn SandFly](#learn-sandfly)
 - [Updates](#updates)
-- [SandFly Pro](#sandfly-pro)
 - [Image descriptions with your own AI service](#image-descriptions-with-your-own-ai-service)
 - [Permissions through Shizuku, root or adb](#permissions-through-shizuku-root-or-adb)
 - [Report a problem](#report-a-problem)
@@ -111,16 +110,6 @@ The update settings are in **Updates and installation**:
 
 `sandfly.apk` and `sandfly-wear.apk` each update to builds of their own kind. On a watch, updates download over Wi-Fi when it is available. See [Updates, Shizuku and root](docs/user-guide/en/24-updates.md).
 
-## SandFly Pro
-
-SandFly Pro is a paid add-on with AI features:
-
-- The AI agent carries out a task that you say or type in the app in front.
-- Screen recognition finds buttons and other elements that an app draws without making them accessible, and adds them as items that you can read and activate.
-- The script agent writes a SandFly script from a description, for you to review in the script builder.
-- Image and screen descriptions, questions, Live recognition and translation work without an API key of your own.
-
-To buy SandFly Pro or enter a code, go to **SandFly Pro** in SandFly settings. Each code has a monthly usage limit. Automatic renewal is opt-in. See [SandFly Pro](docs/user-guide/en/18-sandfly-pro.md).
 
 ## Image descriptions with your own AI service
 
