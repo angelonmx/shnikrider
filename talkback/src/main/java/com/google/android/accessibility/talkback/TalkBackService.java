@@ -284,6 +284,7 @@ import com.google.android.accessibility.talkback.speechdictionary.SpeechDictiona
 import com.google.android.accessibility.talkback.speechdictionary.SymbolDictionary;
 import com.google.android.accessibility.talkback.gesture.AppGestures;
 import com.google.android.accessibility.talkback.pause.PauseController;
+import com.google.android.accessibility.talkback.pause.SleepModeApps;
 import com.google.android.accessibility.talkback.preference.PreferencesActivityUtils;
 import com.google.android.accessibility.talkback.quicksettings.SystemPanelClicker;
 import com.google.android.accessibility.talkback.recognition.LiveRecognition;
@@ -1365,6 +1366,8 @@ public class TalkBackService extends AccessibilityServiceCompat
   @Override
   public void onAccessibilityEvent(AccessibilityEvent event) {
     updatePasswordFocus(event);
+    // Sleep mode pauses or resumes for chosen apps. It sees events a paused reader would drop.
+    SleepModeApps.onEvent(pauseController, prefs, event);
     // Paused Backtalk drops events, except the end of a touch that started before the pause, so
     // that nothing still thinks a finger is down after resuming. Its feedback is dropped too.
     if (PauseController.isPaused()

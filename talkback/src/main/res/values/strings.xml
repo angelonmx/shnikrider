@@ -781,6 +781,8 @@
     -->
     <string name="title_pref_about_shnikrider">About Shnikrider</string>
     <string name="summary_pref_about_shnikrider">Shnikrider is a fork of the SandFly project, inspired by Backtalk, with improvements and customizations. SandFly is by Aaron Graham-Hewitt and contributors. Backtalk is by Quin Gillespie and contributors. Both are forks of Google TalkBack. All are under the Apache License 2.0.</string>
+    <string name="title_pref_sleep_mode_apps">Sleep mode apps</string>
+    <string name="summary_pref_sleep_mode_apps">Shnikrider pauses itself while one of these apps is shown, and resumes in other apps. Resume by hand with three quick presses of volume down.</string>
     <string name="title_pref_capital_letters">Capital letters</string>
     <!-- Switch: say how far a line is indented when the cursor moves to it by line. -->
     <string name="title_pref_report_indentation">Report line indentation</string>
