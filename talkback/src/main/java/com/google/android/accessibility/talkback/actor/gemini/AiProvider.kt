@@ -38,7 +38,7 @@ enum class AiProvider(
   /** Where to get an API key, or empty. */
   val keyUrl: String,
 ) {
-  SANDFLY_PRO("sandfly_pro", R.string.ai_provider_sandfly_pro, "https://sandfly-ai.aaron-graham-hewitt.workers.dev/v1", ""),
+  SANDFLY_PRO("sandfly_pro", R.string.ai_provider_sandfly_pro, "", ""),
   GEMINI("gemini", R.string.ai_provider_gemini, "", GeminiApiKey.GET_KEY_URL),
   CLAUDE(
     "claude",
@@ -131,7 +131,7 @@ enum class AiProvider(
 
   /** Whether the service is offered: SandFly Pro only in builds with it. */
   val isOffered: Boolean
-    get() = this != SANDFLY_PRO || SandflyAi.isAvailable
+    get() = this != SANDFLY_PRO
 
   /** The address requests go to: [address], or the one the user entered for [OTHER]. */
   fun addressOf(prefs: SharedPreferences): String =

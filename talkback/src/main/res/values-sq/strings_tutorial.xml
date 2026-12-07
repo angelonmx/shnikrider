@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Leximi</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> ose <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> për të ndryshuar kontrollin e leximit. Zgjidh <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Mbyll udhëzuesin</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> për të kopjuar në kujtesën e fragmenteve tekstin e fundit që tha SandFly.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> për të kopjuar në kujtesën e fragmenteve tekstin e fundit që tha Shnikrider.</string>
     <string name="sandfly_tutorial_commands_intro">Këto komanda funksionojnë në çdo ekran.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> për të kërkuar tekst në ekran. Në këtë mësim, udhëzuesi thotë çfarë bën komanda në vend që ta ekzekutojë.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> për të çaktivizuar ligjërimin dhe përsëri për ta aktivizuar. Në këtë mësim, udhëzuesi thotë çfarë bën komanda në vend që ta ekzekutojë.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Komanda të dobishme</string>
     <string name="sandfly_tutorial_contents">Përmbajtja</string>
     <string name="sandfly_tutorial_contents_intro">Mësimet, sipas radhës. Secili mund të hapet më vete.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly mund të lexojë nga artikulli në fokus deri në fund të ekranit pa rrëshqitje. Prekja e ekranit e ndalon leximin.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider mund të lexojë nga artikulli në fokus deri në fund të ekranit pa rrëshqitje. Prekja e ekranit e ndalon leximin.</string>
     <string name="sandfly_tutorial_continuous_move">Shko te rreshti i parë i recetës.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> për të lexuar nga artikulli në fokus.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> për të hapur menynë e SandFly. Pastaj zgjidh <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> për të hapur menynë e Shnikrider. Pastaj zgjidh <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Leximi i vazhdueshëm</string>
     <string name="sandfly_tutorial_details">Detajet</string>
     <string name="sandfly_tutorial_details_shown">Tavolinë për 2 në orën 19:00, pranë dritares.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, mësimi <xliff:g id="number" example="3">%2$d</xliff:g> nga <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Artikulli <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> për të mbyllur menynë.</string>
-    <string name="sandfly_tutorial_menu_intro">Menyja e SandFly ka komanda për artikullin në fokus dhe për ekranin aktual.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> për të hapur menynë e SandFly. Rrëshqit nëpër komandat e saj. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> e mbyll menynë.</string>
-    <string name="sandfly_tutorial_menu_title">Menyja e SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Menyja e Shnikrider ka komanda për artikullin në fokus dhe për ekranin aktual.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> për të hapur menynë e Shnikrider. Rrëshqit nëpër komandat e saj. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> e mbyll menynë.</string>
+    <string name="sandfly_tutorial_menu_title">Menyja e Shnikrider</string>
     <string name="sandfly_tutorial_message">Mesazh nga Sami: drekë në mesditë?</string>
     <string name="sandfly_tutorial_message_archive">Arkivo</string>
     <string name="sandfly_tutorial_message_delete">Fshi</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Hënë</string>
     <string name="sandfly_tutorial_tile_star">Yll</string>
     <string name="sandfly_tutorial_tile_sun">Diell</string>
-    <string name="sandfly_tutorial_title">Udhëzuesi i SandFly</string>
+    <string name="sandfly_tutorial_title">Udhëzuesi i Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Fshi shkronjën e fundit me tastin Fshi të tastierës.</string>
     <string name="sandfly_tutorial_typing_intro">Aktivizimi i një fushe teksti hap tastierën. Prek një tast për ta dëgjuar dhe ngri gishtin për ta shkruar.</string>
     <string name="sandfly_tutorial_typing_open">Shko te fusha <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> për të filluar të shkruash.</string>
     <string name="sandfly_tutorial_typing_title">Të shkruarit</string>
     <string name="sandfly_tutorial_typing_type">Shkruaj fjalën <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">mace</string>
-    <string name="sandfly_tutorial_welcome_intro">Ky udhëzues mëson gjestet e SandFly. Çdo mësim jep një udhëzim, pret derisa ta kryesh me gjestet e tua dhe pastaj jep tjetrin. Udhëzimi është artikulli i parë pas emrit të mësimit. Përmbajtja liston çdo mësim, dhe udhëzuesi rihapet te mësimi ku ishe.</string>
+    <string name="sandfly_tutorial_welcome_intro">Ky udhëzues mëson gjestet e Shnikrider. Çdo mësim jep një udhëzim, pret derisa ta kryesh me gjestet e tua dhe pastaj jep tjetrin. Udhëzimi është artikulli i parë pas emrit të mësimit. Përmbajtja liston çdo mësim, dhe udhëzuesi rihapet te mësimi ku ishe.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> kudo në ekran për të filluar.</string>
     <string name="sandfly_tutorial_welcome_title">Mirë se vjen</string>
 </resources>

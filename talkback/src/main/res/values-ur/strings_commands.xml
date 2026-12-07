@@ -21,14 +21,14 @@
     <string name="command_replace_gesture">«<xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g>» سے «<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>» چلتا ہے۔ اس کے بجائے اسے «<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>» کیلئے استعمال کریں؟</string>
     <string name="commands_category_activation">فعال کرنا</string>
     <string name="commands_category_media">میڈیا اور والیوم</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">اسکرولنگ</string>
     <string name="commands_category_speech">اسپیچ</string>
     <string name="commands_category_tables">ٹیبلز</string>
     <string name="commands_category_web">ویب</string>
     <string name="item_list_current">موجودہ</string>
     <string name="item_list_not_in_reading_controls">ریڈنگ کنٹرولز میں نہیں</string>
-    <string name="item_list_not_in_sandfly_menu">SandFly مینو میں نہیں</string>
+    <string name="item_list_not_in_sandfly_menu">Shnikrider مینو میں نہیں</string>
     <string name="item_list_options">اختیارات</string>
     <string name="sounds_category_sounds">آوازیں</string>
     <string name="sounds_category_vibration">وائبریشن</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">“<xliff:g id="name" example="AI">%1$s</xliff:g>” اور اس کے اندر موجود سب کچھ حذف کریں؟</string>
     <string name="menu_moved">“<xliff:g id="place" example="AI">%1$s</xliff:g>” میں منتقل کر دیا گیا</string>
     <string name="menu_reset">ڈیفالٹ پر ری سیٹ کریں</string>
-    <string name="menu_reset_confirm">SandFly مینو کو اس کے ڈیفالٹ آئٹمز اور ترتیب پر ری سیٹ کریں؟</string>
+    <string name="menu_reset_confirm">Shnikrider مینو کو اس کے ڈیفالٹ آئٹمز اور ترتیب پر ری سیٹ کریں؟</string>
     <string name="menu_assign">اشارے اور کی بورڈ شارٹ کٹ</string>
 </resources>

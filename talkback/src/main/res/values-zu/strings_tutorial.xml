@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Ukufunda</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> noma <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> ukuze ushintshe isilawuli sokufunda. Khetha okuthi <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Vala okokufundisa</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> ukuze ukopishe umbhalo wokugcina i-SandFly ewushilo kubhodi yokunamathisela.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> ukuze ukopishe umbhalo wokugcina i-Shnikrider ewushilo kubhodi yokunamathisela.</string>
     <string name="sandfly_tutorial_commands_intro">Le miyalo isebenza kuso sonke isikrini.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> ukuze usesha umbhalo esikrinini. Kulesi sifundo, okokufundisa kusho esikhundleni salokho ukuthi kwenzani.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> ukuze uvale inkulumo, uphinde futhi ukuze uyivule. Kulesi sifundo, okokufundisa kusho esikhundleni salokho ukuthi kwenzani.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Imiyalo ewusizo</string>
     <string name="sandfly_tutorial_contents">Okuqukethwe</string>
     <string name="sandfly_tutorial_contents_intro">Izifundo, ngokulandelana. Isifundo ngasinye singavulwa sisodwa.</string>
-    <string name="sandfly_tutorial_continuous_intro">I-SandFly ingafunda kusukela entweni egxilisiwe kuze kube sekugcineni kwesikrini ngaphandle kokuswayipha. Ukuthinta isikrini kumisa ukufunda.</string>
+    <string name="sandfly_tutorial_continuous_intro">I-Shnikrider ingafunda kusukela entweni egxilisiwe kuze kube sekugcineni kwesikrini ngaphandle kokuswayipha. Ukuthinta isikrini kumisa ukufunda.</string>
     <string name="sandfly_tutorial_continuous_move">Iya emugqeni wokuqala weresiphi.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> ukuze ufunde kusukela entweni egxilisiwe.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ukuze uvule imenyu ye-SandFly, bese ukhetha okuthi <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ukuze uvule imenyu ye-Shnikrider, bese ukhetha okuthi <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Ukufunda ngokuqhubekayo</string>
     <string name="sandfly_tutorial_details">Imininingwane</string>
     <string name="sandfly_tutorial_details_shown">Itafula labantu aba-2 ngo-7 PM, eduze kwefasitela.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, isifundo <xliff:g id="number" example="3">%2$d</xliff:g> kokungu-<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Into <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> ukuze uvale imenyu.</string>
-    <string name="sandfly_tutorial_menu_intro">Imenyu ye-SandFly inemiyalo yento egxilisiwe nesikrini samanje.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ukuze uvule imenyu ye-SandFly. Swayipha udlule emiyalweni yayo. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> kuvala imenyu.</string>
-    <string name="sandfly_tutorial_menu_title">Imenyu ye-SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Imenyu ye-Shnikrider inemiyalo yento egxilisiwe nesikrini samanje.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ukuze uvule imenyu ye-Shnikrider. Swayipha udlule emiyalweni yayo. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> kuvala imenyu.</string>
+    <string name="sandfly_tutorial_menu_title">Imenyu ye-Shnikrider</string>
     <string name="sandfly_tutorial_message">Umlayezo ovela ku-Sam: Ukudla kwasemini ngo-12?</string>
     <string name="sandfly_tutorial_message_archive">Faka kungobo yomlando</string>
     <string name="sandfly_tutorial_message_delete">Susa</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Inyanga</string>
     <string name="sandfly_tutorial_tile_star">Inkanyezi</string>
     <string name="sandfly_tutorial_tile_sun">Ilanga</string>
-    <string name="sandfly_tutorial_title">Okokufundisa kwe-SandFly</string>
+    <string name="sandfly_tutorial_title">Okokufundisa kwe-Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Susa uhlamvu lokugcina ngokhiye wokuthi Susa wekhibhodi.</string>
     <string name="sandfly_tutorial_typing_intro">Ukwenza inkambu yombhalo isebenze kuvula ikhibhodi. Thinta ukhiye ukuze uwuzwe, bese uphakamisa umunwe wakho ukuze uwuthayiphe.</string>
     <string name="sandfly_tutorial_typing_open">Iya enkambwini ethi <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> ukuze uqale ukuthayipha.</string>
     <string name="sandfly_tutorial_typing_title">Ukuthayipha</string>
     <string name="sandfly_tutorial_typing_type">Thayipha igama elithi <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">ikati</string>
-    <string name="sandfly_tutorial_welcome_intro">Lokhu kokufundisa kufundisa ukunyakaza kwe-SandFly. Isifundo ngasinye sinikeza umyalelo, silinde uze uwenze ngokunyakaza kwakho, bese sinikeza olandelayo. Umyalelo uyinto yokuqala ngemva kwegama lesifundo. Okuthi Okuqukethwe kubala zonke izifundo, futhi okokufundisa kuvuleka futhi esifundweni obukuso.</string>
+    <string name="sandfly_tutorial_welcome_intro">Lokhu kokufundisa kufundisa ukunyakaza kwe-Shnikrider. Isifundo ngasinye sinikeza umyalelo, silinde uze uwenze ngokunyakaza kwakho, bese sinikeza olandelayo. Umyalelo uyinto yokuqala ngemva kwegama lesifundo. Okuthi Okuqukethwe kubala zonke izifundo, futhi okokufundisa kuvuleka futhi esifundweni obukuso.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> noma kuphi esikrinini ukuze uqale.</string>
     <string name="sandfly_tutorial_welcome_title">Siyakwamukela</string>
 </resources>

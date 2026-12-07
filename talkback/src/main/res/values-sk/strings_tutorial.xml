@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Čítanie</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> alebo <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>: zmena ovládacieho prvku čítania. Vyberte <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Zavrieť návod</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: skopírovanie posledného textu, ktorý SandFly vyslovil, do schránky.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: skopírovanie posledného textu, ktorý Shnikrider vyslovil, do schránky.</string>
     <string name="sandfly_tutorial_commands_intro">Tieto príkazy fungujú na každej obrazovke.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>: vyhľadanie textu na obrazovke. V tejto lekcii návod namiesto toho povie, čo gesto robí.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>: vypnutie reči, opakovaním ju znova zapnete. V tejto lekcii návod namiesto toho povie, čo gesto robí.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Užitočné príkazy</string>
     <string name="sandfly_tutorial_contents">Obsah</string>
     <string name="sandfly_tutorial_contents_intro">Lekcie v poradí. Každú možno otvoriť samostatne.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly dokáže čítať od označenej položky až po koniec obrazovky bez potiahnutí. Dotyk obrazovky čítanie zastaví.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider dokáže čítať od označenej položky až po koniec obrazovky bez potiahnutí. Dotyk obrazovky čítanie zastaví.</string>
     <string name="sandfly_tutorial_continuous_move">Prejdite na prvý riadok receptu.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>: čítanie od označenej položky.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: otvorenie ponuky SandFly. Potom vyberte <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: otvorenie ponuky Shnikrider. Potom vyberte <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Súvislé čítanie</string>
     <string name="sandfly_tutorial_details">Podrobnosti</string>
     <string name="sandfly_tutorial_details_shown">Stôl pre 2 o 19:00, pri okne.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, lekcia <xliff:g id="number" example="3">%2$d</xliff:g> z <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Položka <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>: zavretie ponuky.</string>
-    <string name="sandfly_tutorial_menu_intro">Ponuka SandFly obsahuje príkazy pre označenú položku a aktuálnu obrazovku.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: otvorenie ponuky SandFly. Potiahnutím prechádzajte jej príkazy. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>: zavretie ponuky.</string>
-    <string name="sandfly_tutorial_menu_title">Ponuka SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Ponuka Shnikrider obsahuje príkazy pre označenú položku a aktuálnu obrazovku.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: otvorenie ponuky Shnikrider. Potiahnutím prechádzajte jej príkazy. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>: zavretie ponuky.</string>
+    <string name="sandfly_tutorial_menu_title">Ponuka Shnikrider</string>
     <string name="sandfly_tutorial_message">Správa od Sama: Obed na poludnie?</string>
     <string name="sandfly_tutorial_message_archive">Archivovať</string>
     <string name="sandfly_tutorial_message_delete">Odstrániť</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Mesiac</string>
     <string name="sandfly_tutorial_tile_star">Hviezda</string>
     <string name="sandfly_tutorial_tile_sun">Slnko</string>
-    <string name="sandfly_tutorial_title">Návod k aplikácii SandFly</string>
+    <string name="sandfly_tutorial_title">Návod k aplikácii Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Odstráňte posledné písmeno klávesom Odstrániť na klávesnici.</string>
     <string name="sandfly_tutorial_typing_intro">Aktivácia textového poľa otvorí klávesnicu. Dotknite sa klávesu, aby ste ho počuli, a zdvihnutím prsta ho napíšete.</string>
     <string name="sandfly_tutorial_typing_open">Prejdite na pole <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>: začatie písania.</string>
     <string name="sandfly_tutorial_typing_title">Písanie</string>
     <string name="sandfly_tutorial_typing_type">Napíšte slovo <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">les</string>
-    <string name="sandfly_tutorial_welcome_intro">Tento návod učí gestá SandFly. Každá lekcia zadá pokyn, počká, kým ho vykonáte vlastnými gestami, a potom zadá ďalší. Pokyn je prvá položka za názvom lekcie. Obsah uvádza všetky lekcie a návod sa znova otvorí na lekcii, v ktorej ste skončili.</string>
+    <string name="sandfly_tutorial_welcome_intro">Tento návod učí gestá Shnikrider. Každá lekcia zadá pokyn, počká, kým ho vykonáte vlastnými gestami, a potom zadá ďalší. Pokyn je prvá položka za názvom lekcie. Obsah uvádza všetky lekcie a návod sa znova otvorí na lekcii, v ktorej ste skončili.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> kdekoľvek na obrazovke: začatie.</string>
     <string name="sandfly_tutorial_welcome_title">Vitajte</string>
 </resources>

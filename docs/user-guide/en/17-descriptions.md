@@ -1,9 +1,9 @@
 ## Image and screen descriptions {#descriptions}
 
-SandFly can describe the focused image, the whole screen and the view of the rear camera, and answer questions about them. Descriptions come from one of these:
+Shnikrider can describe the focused image, the whole screen and the view of the rear camera, and answer questions about them. Descriptions come from one of these:
 
 - An AI service, such as Gemini, Claude or OpenAI, with your own API key. See [](#descriptions-ai-services).
-- SandFly Pro, without an API key. See [](#pro).
+- Shnikrider Pro, without an API key. See [](#pro).
 - A model that runs on the phone, with nothing sent over the network. See [](#descriptions-on-device).
 
 Text in images is recognized on the phone and needs none of these.
@@ -12,36 +12,36 @@ Settings for descriptions are on two screens: **Image and screen descriptions** 
 
 ### Set up image and screen descriptions {#descriptions-set-up}
 
-1. Set up an AI service, SandFly Pro or on-device AI. See [](#descriptions-set-up-service), [](#pro) or [](#descriptions-on-device-download).
+1. Set up an AI service, Shnikrider Pro or on-device AI. See [](#descriptions-set-up-service), [](#pro) or [](#descriptions-on-device-download).
 2. Go to **Image and screen descriptions** and turn on **Detailed image descriptions**.
 3. Read the dialog about what is sent and to whom, then choose **Turn on**.
 
-If you run **Describe image** while **Detailed image descriptions** is off, SandFly shows the dialog **Get detailed image descriptions?**. **Turn on** turns the setting on and describes the image; **No thanks** leaves it off, and SandFly reads only the text in the image.
+If you run **Describe image** while **Detailed image descriptions** is off, Shnikrider shows the dialog **Get detailed image descriptions?**. **Turn on** turns the setting on and describes the image; **No thanks** leaves it off, and Shnikrider reads only the text in the image.
 
-The first time you run **Describe screen**, SandFly shows the **Screen description** dialog about the screenshot that is sent. Choose **Turn on** to describe the screen.
+The first time you run **Describe screen**, Shnikrider shows the **Screen description** dialog about the screenshot that is sent. Choose **Turn on** to describe the screen.
 
 ### Image and screen descriptions settings {#descriptions-settings}
 
 **Image and screen descriptions** has these settings:
 
 - **Detailed image descriptions** (off by default): **Describe image** sends the focused image to the AI service in use, or to the on-device model, for a full description.
-- **Automatic descriptions for text in images**: SandFly reads the text in an image when focus moves to it. Choose **All images**, **Unlabelled images only** (the default) or **Don't describe images**. Text is recognized on the phone.
+- **Automatic descriptions for text in images**: Shnikrider reads the text in an image when focus moves to it. Choose **All images**, **Unlabelled images only** (the default) or **Don't describe images**. Text is recognized on the phone.
 - **Live recognition**: opens the Live recognition screen. See [](#descriptions-live-recognition). Only on devices with a camera.
 
 ### Describe an image {#descriptions-describe-image}
 
 1. Move focus to an image.
-2. Run **Describe image**. It is in the SandFly menu, and you can assign it to a gesture or a key. See [](#descriptions-commands).
+2. Run **Describe image**. It is in the Shnikrider menu, and you can assign it to a gesture or a key. See [](#descriptions-commands).
 
-SandFly opens the **Image description** window with the description, and the text found in the image. In the window you can copy the description, rate it, and ask questions about the image. See [](#descriptions-questions).
+Shnikrider opens the **Image description** window with the description, and the text found in the image. In the window you can copy the description, rate it, and ask questions about the image. See [](#descriptions-questions).
 
-When no detailed description can be made, SandFly reads the text in the image and says why, for example "Can't get a more detailed image description" with the reason, or "Connect to the internet for a more detailed image description."
+When no detailed description can be made, Shnikrider reads the text in the image and says why, for example "Can't get a more detailed image description" with the reason, or "Connect to the internet for a more detailed image description."
 
 To have the description read aloud without the window, run **Speak image description** instead.
 
 ### Describe the screen {#descriptions-describe-screen}
 
-Run **Describe screen**. SandFly takes a screenshot, sends it with the items on the screen, and opens the **Screen description** window with a description of the screen. You can ask questions about the screen in the window. See [](#descriptions-questions).
+Run **Describe screen**. Shnikrider takes a screenshot, sends it with the items on the screen, and opens the **Screen description** window with a description of the screen. You can ask questions about the screen in the window. See [](#descriptions-questions).
 
 To have the description read aloud without the window, run **Speak screen description** instead.
 
@@ -61,21 +61,21 @@ Each answer stays in the window, so you can ask follow-up questions about the sa
 To ask without opening a description first, run **Ask about image** or **Ask about screen**:
 
 1. Move focus to an image, for **Ask about image**.
-2. Run the command. SandFly takes a screenshot of the image or the screen and starts recording.
+2. Run the command. Shnikrider takes a screenshot of the image or the screen and starts recording.
 3. Say the question. Recording stops after a pause in speech, or when you run the command again.
 
-SandFly sends the question and reads the answer. When recording can't start, a text field opens instead: type the question and choose **Ask**. Until you have agreed to send screenshots to the AI service, these commands run **Describe image** or **Describe screen** instead, which show the dialog for that agreement.
+Shnikrider sends the question and reads the answer. When recording can't start, a text field opens instead: type the question and choose **Ask**. Until you have agreed to send screenshots to the AI service, these commands run **Describe image** or **Describe screen** instead, which show the dialog for that agreement.
 
 ### Commands for descriptions {#descriptions-commands}
 
-These commands are in the **Image and screen descriptions** category in **Commands**, where you can assign them to gestures and keys and add them to the SandFly menu. See [](#commands).
+These commands are in the **Image and screen descriptions** category in **Commands**, where you can assign them to gestures and keys and add them to the Shnikrider menu. See [](#commands).
 
 - **Take picture and describe**: takes a picture with the rear camera and describes it. See [](#descriptions-take-picture).
 - **Describe image**, **Speak image description** and **Ask about image**: describe the focused image in a window, describe it aloud, or answer a spoken question about it.
 - **Describe screen**, **Speak screen description** and **Ask about screen**: the same for the whole screen.
 - **Report AI response**: opens a problem report with the last text an AI model gave, such as a description or an answer. See [](#help).
 
-With SandFly Pro, the category also has the screen recognition commands. See [](#pro-screen-recognition).
+With Shnikrider Pro, the category also has the screen recognition commands. See [](#pro-screen-recognition).
 
 The **Live recognition** category has a command for each Live recognition mode, such as **Live recognition: Scenes**, and **Stop Live recognition**. See [](#descriptions-live-recognition).
 
@@ -83,7 +83,7 @@ For default gestures and keyboard shortcuts, see [](#appendix-gestures) and [](#
 
 #### AI actions reading control {#descriptions-ai-actions}
 
-The **AI actions** reading control runs **Describe screen**, **Speak screen description**, **Ask about screen**, **Describe image**, **Speak image description** and **Ask about image**, and with SandFly Pro, **Start or stop AI agent task** and **Type AI agent task**. It needs Android 11 or later.
+The **AI actions** reading control runs **Describe screen**, **Speak screen description**, **Ask about screen**, **Describe image**, **Speak image description** and **Ask about image**, and with Shnikrider Pro, **Start or stop AI agent task** and **Type AI agent task**. It needs Android 11 or later.
 
 1. Choose the **AI actions** reading control.
 2. Swipe up or down to choose an action.
@@ -95,20 +95,20 @@ Double-tap runs the action that the reading control announced until focus moves.
 
 **Take picture and describe** opens a screen that takes one picture with the rear camera and describes it as **Describe image** does, with the same window for questions.
 
-1. Run **Take picture and describe**. SandFly says "Hold the phone steady" and takes the picture.
+1. Run **Take picture and describe**. Shnikrider says "Hold the phone steady" and takes the picture.
 2. Read the description, and ask questions about the picture if you need to.
 3. To take another, choose **Take another picture**.
 
-SandFly asks for the camera permission the first time.
+Shnikrider asks for the camera permission the first time.
 
 ### AI services {#descriptions-ai-services}
 
-**AI services**, in the main SandFly settings, chooses what describes images and screens and answers questions about them. The same service is used by Live recognition, by translation with the **AI service** option and by other features that use AI.
+**AI services**, in the main Shnikrider settings, chooses what describes images and screens and answers questions about them. The same service is used by Live recognition, by translation with the **AI service** option and by other features that use AI.
 
 The screen has these items:
 
 - **AI service**: the service in use. It lists only the services that are set up, and **None**.
-- A settings item for each service: **SandFly Pro settings**, **Gemini settings**, **Claude settings**, **OpenAI (ChatGPT) settings**, **Mistral settings**, **Groq settings**, **OpenRouter settings**, **Ollama Cloud settings**, **Qwen settings**, **Zhipu GLM settings**, **Baichuan settings**, **DeepSeek settings**, **Kimi settings**, **Hunyuan settings**, **SiliconFlow settings** and **Other service settings**. The item of the service in use says **In use**; the item of a service that isn't set up says **Not set up**. **SandFly Pro settings** is in builds with SandFly Pro and opens the SandFly Pro screen. See [](#pro).
+- A settings item for each service: **Shnikrider Pro settings**, **Gemini settings**, **Claude settings**, **OpenAI (ChatGPT) settings**, **Mistral settings**, **Groq settings**, **OpenRouter settings**, **Ollama Cloud settings**, **Qwen settings**, **Zhipu GLM settings**, **Baichuan settings**, **DeepSeek settings**, **Kimi settings**, **Hunyuan settings**, **SiliconFlow settings** and **Other service settings**. The item of the service in use says **In use**; the item of a service that isn't set up says **Not set up**. **Shnikrider Pro settings** is in builds with Shnikrider Pro and opens the Shnikrider Pro screen. See [](#pro).
 - **On-device AI**: see [](#descriptions-on-device).
 - **Keep recognition models loaded** and **Model download server**: see [](#descriptions-model-settings).
 
@@ -117,9 +117,9 @@ The screen has these items:
 1. Go to **AI services** and open the settings of a service, such as **Claude settings**.
 2. For **Other service**, choose **Address** and enter the address of a service with an OpenAI-compatible chat API and image input. The address must start with `https://`.
 3. Choose the API key item, such as **Claude API key**. Choose **Get a key** to open the website of the service and create a key, where the service offers one. Paste the key and choose **Save**.
-4. Choose the model item, such as **Claude model**. SandFly gets the list of models for your key. Choose a model, or choose **Enter a model name** and type it. When the list can't be fetched, SandFly shows why and opens a field for the model name.
+4. Choose the model item, such as **Claude model**. Shnikrider gets the list of models for your key. Choose a model, or choose **Enter a model name** and type it. When the list can't be fetched, Shnikrider shows why and opens a field for the model name.
 
-A service is set up once it has an address, an API key and a model. If no other service is in use, SandFly uses a service as soon as it is set up. To remove a key, clear the field and choose **Save**. When the service in use loses its key or model, SandFly uses the next service that is set up, or **None**.
+A service is set up once it has an address, an API key and a model. If no other service is in use, Shnikrider uses a service as soon as it is set up. To remove a key, clear the field and choose **Save**. When the service in use loses its key or model, Shnikrider uses the next service that is set up, or **None**.
 
 API keys stay on the phone: exported settings don't include them. See [](#profiles).
 
@@ -128,20 +128,20 @@ API keys stay on the phone: exported settings don't include them. See [](#profil
 1. Go to **AI services** > **AI service**.
 2. Choose a service, or **None** to turn AI descriptions off.
 
-When no service is set up, SandFly says "No AI service is set up. Set one up in its settings below."
+When no service is set up, Shnikrider says "No AI service is set up. Set one up in its settings below."
 
 #### Gemini settings {#descriptions-gemini}
 
 **Gemini settings** has two items:
 
 - **Gemini API key**: the key from Google AI Studio. **Get a key** opens the page that creates one.
-- **Gemini model**: **Automatic** (the default) uses Gemini Flash, and Gemini Flash-Lite when Flash is busy. You can choose another model from the list Google gives for your key; SandFly asks Flash-Lite when that model is busy or takes too long.
+- **Gemini model**: **Automatic** (the default) uses Gemini Flash, and Gemini Flash-Lite when Flash is busy. You can choose another model from the list Google gives for your key; Shnikrider asks Flash-Lite when that model is busy or takes too long.
 
 On the free tier of the Gemini API, Google can keep what it receives and use it to improve its products.
 
 #### What is sent {#descriptions-privacy}
 
-Images, screenshots and questions that you send are sent to the service in use. Before the first image goes to a service, SandFly shows a dialog with the name of the service; its own terms and privacy policy apply. With **Use on-device AI** on, nothing is sent.
+Images, screenshots and questions that you send are sent to the service in use. Before the first image goes to a service, Shnikrider shows a dialog with the name of the service; its own terms and privacy policy apply. With **Use on-device AI** on, nothing is sent.
 
 ### On-device AI {#descriptions-on-device}
 
@@ -153,14 +153,14 @@ While **Use on-device AI** is on, **Describe image**, **Describe screen**, quest
 
 1. Go to **AI services** > **On-device AI**.
 2. Choose **Model**, then choose a model. The list shows the size of each model, the memory it needs and a short note, and marks models that are **downloaded** or **experimental**. It lists only the models that the phone has enough memory for, and the ones already downloaded.
-3. Choose **Download model**. On mobile data, SandFly asks first.
+3. Choose **Download model**. On mobile data, Shnikrider asks first.
 4. When the download finishes, turn on **Use on-device AI**.
 
 **Gemma 4 E2B** is the recommended model, and the default on phones with enough memory for it. On other phones the default is the largest model that fits. Experimental models may not work well.
 
-While the model downloads, the item shows how far it is and the time left, and SandFly announces each quarter of the download and "Model downloaded" at the end. A notification shows the progress. Tap the item to stop; the download continues where it stopped when you start it again. SandFly checks the downloaded file and deletes it if it doesn't match the model.
+While the model downloads, the item shows how far it is and the time left, and Shnikrider announces each quarter of the download and "Model downloaded" at the end. A notification shows the progress. Tap the item to stop; the download continues where it stopped when you start it again. Shnikrider checks the downloaded file and deletes it if it doesn't match the model.
 
-To use a file that you downloaded yourself, choose **Use a model file from storage** and pick a Gemma 4 `.litertlm` file. SandFly says "Model installed" or that the file isn't a supported model.
+To use a file that you downloaded yourself, choose **Use a model file from storage** and pick a Gemma 4 `.litertlm` file. Shnikrider says "Model installed" or that the file isn't a supported model.
 
 #### On-device AI settings {#descriptions-on-device-settings}
 
@@ -169,15 +169,15 @@ To use a file that you downloaded yourself, choose **Use a model file from stora
 - **Download model**: downloads the chosen model. Shown until it is downloaded.
 - **Manage models**: lists downloaded models and unfinished downloads, with the storage they use. Choose one and **Delete** to free its storage.
 - **Use a model file from storage**: installs a model file from storage.
-- **Time limit for answers**: how long SandFly waits for an answer, from 1 to 10 minutes. The default is 3 minutes. **Describe screen** takes longer than **Describe image**.
+- **Time limit for answers**: how long Shnikrider waits for an answer, from 1 to 10 minutes. The default is 3 minutes. **Describe screen** takes longer than **Describe image**.
 - **Shorter screen descriptions** (off by default): **Describe screen** asks for fewer details, so the answer comes sooner.
-- **Processor**: **CPU**, **GPU** or **NPU**. Shown only on phones where the model can run on the GPU or the NPU. With **NPU**, SandFly uses the model built for that NPU, and **Model** can't be changed.
+- **Processor**: **CPU**, **GPU** or **NPU**. Shown only on phones where the model can run on the GPU or the NPU. With **NPU**, Shnikrider uses the model built for that NPU, and **Model** can't be changed.
 
-While the model loads and works, SandFly plays a sound that repeats. You can turn these sounds off in **Sound and vibration** > **Individual sounds and vibrations**. See [](#sound).
+While the model loads and works, Shnikrider plays a sound that repeats. You can turn these sounds off in **Sound and vibration** > **Individual sounds and vibrations**. See [](#sound).
 
 #### Memory {#descriptions-on-device-memory}
 
-The model loads on the first request and runs in its own process. Before it loads a model, SandFly checks that the phone has enough free memory and, if not, says "Not enough free memory" with the name of the model. If Android stops the model for lack of memory, SandFly says so. In both cases, close some apps or choose a smaller model.
+The model loads on the first request and runs in its own process. Before it loads a model, Shnikrider checks that the phone has enough free memory and, if not, says "Not enough free memory" with the name of the model. If Android stops the model for lack of memory, Shnikrider says so. In both cases, close some apps or choose a smaller model.
 
 **Ignore on-device AI memory limits**, in **Developer settings**, lists every model, lets you choose any downloaded one and loads it without checking for free memory.
 
@@ -185,7 +185,7 @@ The model loads on the first request and runs in its own process. Before it load
 
 These two settings are in **AI services** and in **Typing** > **Dictation**, and apply to on-device AI models and to the speech recognition models of dictation:
 
-- **Keep recognition models loaded**: how long models stay in memory after use: **Unload after use** (the default), **5 minutes**, **15 minutes**, **30 minutes** or **Until SandFly stops**. The on-device AI model always stays loaded for at least 2 minutes after a request. With **Until SandFly stops**, the on-device AI model loads when SandFly starts.
+- **Keep recognition models loaded**: how long models stay in memory after use: **Unload after use** (the default), **5 minutes**, **15 minutes**, **30 minutes** or **Until Shnikrider stops**. The on-device AI model always stays loaded for at least 2 minutes after a request. With **Until Shnikrider stops**, the on-device AI model loads when Shnikrider starts.
 - **Model download server**: **Hugging Face** (the default) or **hf-mirror.com**, for places where Hugging Face can't be reached.
 
 ### Live recognition {#descriptions-live-recognition}
@@ -201,14 +201,14 @@ Each mode turns on and off by itself, with a check box on the screen:
 - **Door detection**: describes doors in the camera view.
 - **Light level**: reads the light level from the light sensor: **Dark**, **Dim light**, **Normal light**, **Bright light** or **Very bright light**. It doesn't use the camera.
 
-The status line says **Camera on** or **Camera off**. SandFly asks for the camera permission the first time a mode needs it.
+The status line says **Camera on** or **Camera off**. Shnikrider asks for the camera permission the first time a mode needs it.
 
 Descriptions can be wrong. Don't rely on them to move around safely. People and doors are described from the image only, without distances.
 
 #### Use Live recognition {#descriptions-live-recognition-use}
 
 1. Choose the **Live recognition** reading control. It needs Android 11 or later.
-2. Swipe up or down to choose a mode. SandFly says the mode and whether it is on.
+2. Swipe up or down to choose a mode. Shnikrider says the mode and whether it is on.
 3. Double-tap to turn the mode on or off. The Live recognition screen opens if it isn't open.
 
 While the screen is open:
@@ -216,21 +216,21 @@ While the screen is open:
 - Two-finger tap: stops speech and reads the next result.
 - Two-finger scrub: turns off every mode and closes the screen.
 
-Results are read with the SandFly voice, also while other audio plays. The microphone isn't used. Leaving the screen, locking the phone, pausing SandFly or turning off every mode turns off the camera.
+Results are read with the Shnikrider voice, also while other audio plays. The microphone isn't used. Leaving the screen, locking the phone, pausing Shnikrider or turning off every mode turns off the camera.
 
 #### What describes the camera view {#descriptions-live-recognition-ai}
 
 **Scenes**, **Point and Speak**, **People detection** and **Door detection** use the same as **Describe image**:
 
 - With **Use on-device AI** on, the model on the phone. Nothing leaves the phone.
-- Otherwise the AI service in use, such as SandFly Pro or Claude, which gets a camera image every few seconds.
-- With Gemini as the AI service, the Gemini Live API, which gets a camera image every few seconds. SandFly reads the text of the answer.
+- Otherwise the AI service in use, such as Shnikrider Pro or Claude, which gets a camera image every few seconds.
+- With Gemini as the AI service, the Gemini Live API, which gets a camera image every few seconds. Shnikrider reads the text of the answer.
 
-Before the first camera image goes to a service, SandFly asks with the dialog **Send camera images to** and the name of the service; choose **Send images**. A rejected API key, a used-up usage limit or repeated failures turn off the modes that use AI, and SandFly says so.
+Before the first camera image goes to a service, Shnikrider asks with the dialog **Send camera images to** and the name of the service; choose **Send images**. A rejected API key, a used-up usage limit or repeated failures turn off the modes that use AI, and Shnikrider says so.
 
 ### Error messages {#descriptions-errors}
 
-When a description or answer fails, SandFly says what failed, for example:
+When a description or answer fails, Shnikrider says what failed, for example:
 
 - The service didn't accept the API key. Check the key in **AI services**.
 - The usage limit of the service or the API key has been reached.
@@ -238,4 +238,4 @@ When a description or answer fails, SandFly says what failed, for example:
 - There is no internet connection.
 - "No AI service is in use. Set one up or choose one in AI services settings."
 
-For other errors, SandFly says the error code and the first sentence of the message from the service, in English.
+For other errors, Shnikrider says the error code and the first sentence of the message from the service, in English.

@@ -21,14 +21,14 @@
     <string name="command_replace_gesture">Pinapagana ng <xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> ang <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. Gamitin ito para sa <xliff:g id="new_command" example="Describe image">%3$s</xliff:g> sa halip?</string>
     <string name="commands_category_activation">Pag-activate</string>
     <string name="commands_category_media">Media at volume</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Pag-scroll</string>
     <string name="commands_category_speech">Pagsasalita</string>
     <string name="commands_category_tables">Mga Talahanayan</string>
     <string name="commands_category_web">Web</string>
     <string name="item_list_current">Kasalukuyan</string>
     <string name="item_list_not_in_reading_controls">Wala sa mga kontrol sa pagbabasa</string>
-    <string name="item_list_not_in_sandfly_menu">Wala sa menu ng SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">Wala sa menu ng Shnikrider</string>
     <string name="item_list_options">Mga Opsyon</string>
     <string name="sounds_category_sounds">Mga tunog</string>
     <string name="sounds_category_vibration">Vibration</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">I-delete ang <xliff:g id="name" example="AI">%1$s</xliff:g> at lahat ng nasa loob nito?</string>
     <string name="menu_moved">Inilipat sa <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">I-reset sa default</string>
-    <string name="menu_reset_confirm">I-reset ang menu ng SandFly sa mga default na item at pagkakasunod-sunod nito?</string>
+    <string name="menu_reset_confirm">I-reset ang menu ng Shnikrider sa mga default na item at pagkakasunod-sunod nito?</string>
     <string name="menu_assign">Mga galaw at keyboard shortcut</string>
 </resources>

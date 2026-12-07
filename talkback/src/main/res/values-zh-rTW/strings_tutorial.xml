@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">閱讀</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g>或<xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>可變更朗讀控制項。選擇「<xliff:g id="reading_control" example="Words">%3$s</xliff:g>」。</string>
     <string name="sandfly_tutorial_close">關閉教學課程</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>可將 SandFly 最後唸出的文字複製到剪貼簿。</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>可將 Shnikrider 最後唸出的文字複製到剪貼簿。</string>
     <string name="sandfly_tutorial_commands_intro">這些命令在任何畫面上都能使用。</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>可在畫面上搜尋文字。在本課程中，教學課程會說出這個命令的作用，而不會執行。</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>可關閉語音，再執行一次可開啟語音。在本課程中，教學課程會說出這個命令的作用，而不會執行。</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">實用命令</string>
     <string name="sandfly_tutorial_contents">目錄</string>
     <string name="sandfly_tutorial_contents_intro">課程依序排列。每個課程都能單獨開啟。</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly 不必滑動就能從焦點項目朗讀到畫面結尾。輕觸螢幕會停止朗讀。</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider 不必滑動就能從焦點項目朗讀到畫面結尾。輕觸螢幕會停止朗讀。</string>
     <string name="sandfly_tutorial_continuous_move">移至食譜的第一行。</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>可從焦點項目開始朗讀。</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>可開啟 SandFly 選單，然後選擇「<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>」。</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>可開啟 Shnikrider 選單，然後選擇「<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>」。</string>
     <string name="sandfly_tutorial_continuous_title">連續朗讀</string>
     <string name="sandfly_tutorial_details">詳細資料</string>
     <string name="sandfly_tutorial_details_shown">2 人座，晚上 7 點，靠窗。</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>，第 <xliff:g id="number" example="3">%2$d</xliff:g> 課，共 <xliff:g id="count" example="17">%3$d</xliff:g> 課</string>
     <string name="sandfly_tutorial_list_item">項目 <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>可關閉選單。</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly 選單提供適用於焦點項目和目前畫面的命令。</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>可開啟 SandFly 選單。滑動瀏覽其中的命令。<xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>可關閉選單。</string>
-    <string name="sandfly_tutorial_menu_title">SandFly 選單</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider 選單提供適用於焦點項目和目前畫面的命令。</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>可開啟 Shnikrider 選單。滑動瀏覽其中的命令。<xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>可關閉選單。</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider 選單</string>
     <string name="sandfly_tutorial_message">Sam 傳來的訊息：中午一起吃午餐嗎？</string>
     <string name="sandfly_tutorial_message_archive">封存</string>
     <string name="sandfly_tutorial_message_delete">刪除</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">月亮</string>
     <string name="sandfly_tutorial_tile_star">星星</string>
     <string name="sandfly_tutorial_tile_sun">太陽</string>
-    <string name="sandfly_tutorial_title">SandFly 教學課程</string>
+    <string name="sandfly_tutorial_title">Shnikrider 教學課程</string>
     <string name="sandfly_tutorial_typing_delete">用鍵盤上的刪除鍵刪除最後一個字。</string>
     <string name="sandfly_tutorial_typing_intro">啟用文字欄位會開啟鍵盤。輕觸按鍵可聽到該按鍵，放開手指即可輸入。</string>
     <string name="sandfly_tutorial_typing_open">移至「<xliff:g id="field" example="Name">%2$s</xliff:g>」欄位。<xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>即可開始輸入。</string>
     <string name="sandfly_tutorial_typing_title">輸入</string>
     <string name="sandfly_tutorial_typing_type">輸入「<xliff:g id="word" example="cat">%1$s</xliff:g>」。</string>
     <string name="sandfly_tutorial_typing_word">你好</string>
-    <string name="sandfly_tutorial_welcome_intro">本教學課程介紹 SandFly 的手勢。每個課程會提供一項指示，等你用自己的手勢完成後，再提供下一項。指示是課程名稱後的第一個項目。「目錄」會列出所有課程，教學課程會在你上次所在的課程重新開啟。</string>
+    <string name="sandfly_tutorial_welcome_intro">本教學課程介紹 Shnikrider 的手勢。每個課程會提供一項指示，等你用自己的手勢完成後，再提供下一項。指示是課程名稱後的第一個項目。「目錄」會列出所有課程，教學課程會在你上次所在的課程重新開啟。</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>螢幕上的任何位置即可開始。</string>
     <string name="sandfly_tutorial_welcome_title">歡迎</string>
 </resources>

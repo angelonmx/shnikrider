@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> exécute <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. L\'utiliser plutôt pour <xliff:g id="new_command" example="Describe image">%3$s</xliff:g>?</string>
     <string name="commands_category_activation">Activation</string>
     <string name="commands_category_media">Multimédia et volume</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Défilement</string>
     <string name="commands_category_speech">Voix</string>
     <string name="commands_category_tables">Tableaux</string>
     <string name="commands_category_web">Web</string>
     <string name="item_list_current">Actuels</string>
     <string name="item_list_not_in_reading_controls">Hors des commandes de lecture</string>
-    <string name="item_list_not_in_sandfly_menu">Hors du menu SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">Hors du menu Shnikrider</string>
     <string name="item_list_options">Options</string>
     <string name="sounds_category_sounds">Sons</string>
     <string name="sounds_category_vibration">Vibrations</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Supprimer <xliff:g id="name" example="AI">%1$s</xliff:g> et tout son contenu ?</string>
     <string name="menu_moved">Déplacé vers <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Rétablir les valeurs par défaut</string>
-    <string name="menu_reset_confirm">Rétablir les éléments et l\'ordre par défaut du menu SandFly ?</string>
+    <string name="menu_reset_confirm">Rétablir les éléments et l\'ordre par défaut du menu Shnikrider ?</string>
     <string name="menu_assign">Gestes et raccourci clavier</string>
 </resources>

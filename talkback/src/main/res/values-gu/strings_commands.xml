@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> હાલમાં <xliff:g id="old_command" example="Read from top">%2$s</xliff:g> ચલાવે છે. તેના બદલે <xliff:g id="new_command" example="Describe image">%3$s</xliff:g> માટે તેનો ઉપયોગ કરીએ?</string>
     <string name="commands_category_activation">સક્રિયકરણ</string>
     <string name="commands_category_media">મીડિયા અને વૉલ્યૂમ</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">સ્ક્રોલિંગ</string>
     <string name="commands_category_speech">સ્પીચ</string>
     <string name="commands_category_tables">ટેબલ</string>
     <string name="commands_category_web">વેબ</string>
     <string name="item_list_current">વર્તમાન</string>
     <string name="item_list_not_in_reading_controls">વાંચનના નિયંત્રણોમાં નથી</string>
-    <string name="item_list_not_in_sandfly_menu">SandFly મેનૂમાં નથી</string>
+    <string name="item_list_not_in_sandfly_menu">Shnikrider મેનૂમાં નથી</string>
     <string name="item_list_options">વિકલ્પો</string>
     <string name="sounds_category_sounds">અવાજો</string>
     <string name="sounds_category_vibration">વાઇબ્રેશન</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm"><xliff:g id="name" example="AI">%1$s</xliff:g> અને તેમાંનું બધું ડિલીટ કરવું?</string>
     <string name="menu_moved"><xliff:g id="place" example="AI">%1$s</xliff:g> માં ખસેડ્યું</string>
     <string name="menu_reset">ડિફૉલ્ટ પર રીસેટ કરો</string>
-    <string name="menu_reset_confirm">SandFly મેનૂને ડિફૉલ્ટ આઇટમ અને ક્રમ પર રીસેટ કરવું?</string>
+    <string name="menu_reset_confirm">Shnikrider મેનૂને ડિફૉલ્ટ આઇટમ અને ક્રમ પર રીસેટ કરવું?</string>
     <string name="menu_assign">સંકેતો અને કીબોર્ડ શૉર્ટકટ</string>
 </resources>

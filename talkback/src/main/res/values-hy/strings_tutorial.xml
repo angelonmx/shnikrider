@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Ընթերցում</string>
     <string name="sandfly_tutorial_choose_reading_control">Կատարեք «<xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g>» կամ «<xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>» ժեստը՝ ընթերցման կառավարման տարրը փոխելու համար։ Ընտրեք «<xliff:g id="reading_control" example="Words">%3$s</xliff:g>»։</string>
     <string name="sandfly_tutorial_close">Փակել ուղեցույցը</string>
-    <string name="sandfly_tutorial_commands_copy">Կատարեք «<xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>» ժեստը՝ SandFly-ի հնչեցրած վերջին տեքստը սեղմատախտակին պատճենելու համար։</string>
+    <string name="sandfly_tutorial_commands_copy">Կատարեք «<xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>» ժեստը՝ Shnikrider-ի հնչեցրած վերջին տեքստը սեղմատախտակին պատճենելու համար։</string>
     <string name="sandfly_tutorial_commands_intro">Այս հրամանները աշխատում են բոլոր էկրաններում։</string>
     <string name="sandfly_tutorial_commands_search">Կատարեք «<xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>» ժեստը՝ էկրանին տեքստ որոնելու համար։ Այս դասում ուղեցույցը կատարելու փոխարեն ասում է, թե ինչ է անում հրամանը։</string>
     <string name="sandfly_tutorial_commands_speech_off">Կատարեք «<xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>» ժեստը՝ հնչեցումն անջատելու համար, և նորից՝ այն միացնելու համար։ Այս դասում ուղեցույցը կատարելու փոխարեն ասում է, թե ինչ է անում հրամանը։</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Օգտակար հրամաններ</string>
     <string name="sandfly_tutorial_contents">Բովանդակություն</string>
     <string name="sandfly_tutorial_contents_intro">Դասերը՝ հերթականությամբ։ Յուրաքանչյուրը կարելի է բացել առանձին։</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly-ը կարող է կարդալ ընտրված տարրից մինչև էկրանի վերջ՝ առանց սահեցնելու։ Էկրանին հպելը կանգնեցնում է ընթերցումը։</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider-ը կարող է կարդալ ընտրված տարրից մինչև էկրանի վերջ՝ առանց սահեցնելու։ Էկրանին հպելը կանգնեցնում է ընթերցումը։</string>
     <string name="sandfly_tutorial_continuous_move">Անցեք բաղադրատոմսի առաջին տողին։</string>
     <string name="sandfly_tutorial_continuous_read">Կատարեք «<xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>» ժեստը՝ ընտրված տարրից կարդալու համար։</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">Կատարեք «<xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>» ժեստը՝ SandFly-ի ընտրացանկը բացելու համար, ապա ընտրեք «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>»։</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">Կատարեք «<xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>» ժեստը՝ Shnikrider-ի ընտրացանկը բացելու համար, ապա ընտրեք «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>»։</string>
     <string name="sandfly_tutorial_continuous_title">Անընդհատ ընթերցում</string>
     <string name="sandfly_tutorial_details">Մանրամասներ</string>
     <string name="sandfly_tutorial_details_shown">Սեղան 2 հոգու համար, ժամը 19:00-ին, պատուհանի մոտ։</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, դաս <xliff:g id="number" example="3">%2$d</xliff:g>՝ <xliff:g id="count" example="17">%3$d</xliff:g>-ից</string>
     <string name="sandfly_tutorial_list_item">Տարր <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">Կատարեք «<xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>» ժեստը՝ ընտրացանկը փակելու համար։</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly-ի ընտրացանկում կան հրամաններ ընտրված տարրի և ընթացիկ էկրանի համար։</string>
-    <string name="sandfly_tutorial_menu_open">Կատարեք «<xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>» ժեստը՝ SandFly-ի ընտրացանկը բացելու համար։ Սահեցրեք դրա հրամանների միջով։ «<xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>» ժեստը փակում է ընտրացանկը։</string>
-    <string name="sandfly_tutorial_menu_title">SandFly-ի ընտրացանկ</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider-ի ընտրացանկում կան հրամաններ ընտրված տարրի և ընթացիկ էկրանի համար։</string>
+    <string name="sandfly_tutorial_menu_open">Կատարեք «<xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>» ժեստը՝ Shnikrider-ի ընտրացանկը բացելու համար։ Սահեցրեք դրա հրամանների միջով։ «<xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>» ժեստը փակում է ընտրացանկը։</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider-ի ընտրացանկ</string>
     <string name="sandfly_tutorial_message">Հաղորդագրություն Սամից՝ Ճաշե՞նք կեսօրին։</string>
     <string name="sandfly_tutorial_message_archive">Արխիվացնել</string>
     <string name="sandfly_tutorial_message_delete">Ջնջել</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Լուսին</string>
     <string name="sandfly_tutorial_tile_star">Աստղ</string>
     <string name="sandfly_tutorial_tile_sun">Արև</string>
-    <string name="sandfly_tutorial_title">SandFly-ի ուղեցույց</string>
+    <string name="sandfly_tutorial_title">Shnikrider-ի ուղեցույց</string>
     <string name="sandfly_tutorial_typing_delete">Ջնջեք վերջին տառը ստեղնաշարի ջնջման ստեղնով։</string>
     <string name="sandfly_tutorial_typing_intro">Տեքստային դաշտն ակտիվացնելիս բացվում է ստեղնաշարը։ Հպեք ստեղնին՝ այն լսելու համար, և բարձրացրեք մատը՝ այն մուտքագրելու համար։</string>
     <string name="sandfly_tutorial_typing_open">Անցեք «<xliff:g id="field" example="Name">%2$s</xliff:g>» դաշտին։ Կատարեք «<xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>» ժեստը՝ մուտքագրումը սկսելու համար։</string>
     <string name="sandfly_tutorial_typing_title">Մուտքագրում</string>
     <string name="sandfly_tutorial_typing_type">Մուտքագրեք «<xliff:g id="word" example="cat">%1$s</xliff:g>» բառը։</string>
     <string name="sandfly_tutorial_typing_word">կատու</string>
-    <string name="sandfly_tutorial_welcome_intro">Այս ուղեցույցը սովորեցնում է SandFly-ի ժեստերը։ Յուրաքանչյուր դաս տալիս է հրահանգ, սպասում է, մինչև այն կատարեք ձեր ժեստերով, ապա տալիս է հաջորդ հրահանգը։ Հրահանգը դասի անունից հետո առաջին տարրն է։ «Բովանդակություն» բաժնում բոլոր դասերն են, և ուղեցույցը նորից բացվում է այն դասում, որտեղ դուք էիք։</string>
+    <string name="sandfly_tutorial_welcome_intro">Այս ուղեցույցը սովորեցնում է Shnikrider-ի ժեստերը։ Յուրաքանչյուր դաս տալիս է հրահանգ, սպասում է, մինչև այն կատարեք ձեր ժեստերով, ապա տալիս է հաջորդ հրահանգը։ Հրահանգը դասի անունից հետո առաջին տարրն է։ «Բովանդակություն» բաժնում բոլոր դասերն են, և ուղեցույցը նորից բացվում է այն դասում, որտեղ դուք էիք։</string>
     <string name="sandfly_tutorial_welcome_start">Կատարեք «<xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>» ժեստը էկրանի ցանկացած տեղում՝ սկսելու համար։</string>
     <string name="sandfly_tutorial_welcome_title">Բարի գալուստ</string>
 </resources>

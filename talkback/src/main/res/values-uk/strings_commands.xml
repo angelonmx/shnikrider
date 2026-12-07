@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> виконує команду «<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>». Використовувати цей жест для команди «<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>»?</string>
     <string name="commands_category_activation">Активація</string>
     <string name="commands_category_media">Медіа й гучність</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Прокручування</string>
     <string name="commands_category_speech">Мовлення</string>
     <string name="commands_category_tables">Таблиці</string>
     <string name="commands_category_web">Веб</string>
     <string name="item_list_current">Поточні</string>
     <string name="item_list_not_in_reading_controls">Немає в елементах керування читанням</string>
-    <string name="item_list_not_in_sandfly_menu">Немає в меню SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">Немає в меню Shnikrider</string>
     <string name="item_list_options">Опції</string>
     <string name="sounds_category_sounds">Звуки</string>
     <string name="sounds_category_vibration">Вібрація</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Видалити <xliff:g id="name" example="AI">%1$s</xliff:g> і все, що в ньому?</string>
     <string name="menu_moved">Переміщено до <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Скинути до стандартних</string>
-    <string name="menu_reset_confirm">Скинути меню SandFly до стандартних елементів і порядку?</string>
+    <string name="menu_reset_confirm">Скинути меню Shnikrider до стандартних елементів і порядку?</string>
     <string name="menu_assign">Жести та комбінація клавіш</string>
 </resources>

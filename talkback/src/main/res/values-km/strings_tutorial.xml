@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">ការអាន</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> ឬ <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> ដើម្បីប្ដូរការគ្រប់គ្រងការអាន។ ជ្រើសរើស <xliff:g id="reading_control" example="Words">%3$s</xliff:g>។</string>
     <string name="sandfly_tutorial_close">បិទមេរៀន</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> ដើម្បីចម្លងអត្ថបទចុងក្រោយដែល SandFly បាននិយាយទៅឃ្លីបបត។</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> ដើម្បីចម្លងអត្ថបទចុងក្រោយដែល Shnikrider បាននិយាយទៅឃ្លីបបត។</string>
     <string name="sandfly_tutorial_commands_intro">ពាក្យបញ្ជាទាំងនេះដំណើរការនៅលើគ្រប់អេក្រង់។</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> ដើម្បីស្វែងរកអត្ថបទនៅលើអេក្រង់។ នៅក្នុងមេរៀននេះ មេរៀនប្រាប់ពីអ្វីដែលវាធ្វើ ជំនួសឱ្យការធ្វើវា។</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> ដើម្បីបិទការនិយាយ ហើយធ្វើម្ដងទៀតដើម្បីបើកវា។ នៅក្នុងមេរៀននេះ មេរៀនប្រាប់ពីអ្វីដែលវាធ្វើ ជំនួសឱ្យការធ្វើវា។</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">ពាក្យបញ្ជាមានប្រយោជន៍</string>
     <string name="sandfly_tutorial_contents">មាតិកា</string>
     <string name="sandfly_tutorial_contents_intro">មេរៀនតាមលំដាប់។ មេរៀននីមួយៗអាចបើកដាច់ដោយឡែកបាន។</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly អាចអានពីធាតុដែលបានផ្ដោតរហូតដល់ចុងអេក្រង់ដោយមិនចាំបាច់អូស។ ការប៉ះអេក្រង់បញ្ឈប់ការអាន។</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider អាចអានពីធាតុដែលបានផ្ដោតរហូតដល់ចុងអេក្រង់ដោយមិនចាំបាច់អូស។ ការប៉ះអេក្រង់បញ្ឈប់ការអាន។</string>
     <string name="sandfly_tutorial_continuous_move">ទៅកាន់បន្ទាត់ទីមួយនៃរូបមន្តធ្វើម្ហូប។</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> ដើម្បីអានពីធាតុដែលបានផ្ដោត។</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ដើម្បីបើកម៉ឺនុយ SandFly បន្ទាប់មកជ្រើសរើស <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>។</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ដើម្បីបើកម៉ឺនុយ Shnikrider បន្ទាប់មកជ្រើសរើស <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>។</string>
     <string name="sandfly_tutorial_continuous_title">ការអានជាបន្តបន្ទាប់</string>
     <string name="sandfly_tutorial_details">ព័ត៌មានលម្អិត</string>
     <string name="sandfly_tutorial_details_shown">តុសម្រាប់ 2 នាក់ នៅម៉ោង 7 យប់ ក្បែរបង្អួច។</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, មេរៀនទី <xliff:g id="number" example="3">%2$d</xliff:g> នៃ <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">ធាតុ <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> ដើម្បីបិទម៉ឺនុយ។</string>
-    <string name="sandfly_tutorial_menu_intro">ម៉ឺនុយ SandFly មានពាក្យបញ្ជាសម្រាប់ធាតុដែលបានផ្ដោត និងអេក្រង់បច្ចុប្បន្ន។</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ដើម្បីបើកម៉ឺនុយ SandFly។ អូសឆ្លងកាត់ពាក្យបញ្ជារបស់វា។ <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> បិទម៉ឺនុយ។</string>
-    <string name="sandfly_tutorial_menu_title">ម៉ឺនុយ SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">ម៉ឺនុយ Shnikrider មានពាក្យបញ្ជាសម្រាប់ធាតុដែលបានផ្ដោត និងអេក្រង់បច្ចុប្បន្ន។</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ដើម្បីបើកម៉ឺនុយ Shnikrider។ អូសឆ្លងកាត់ពាក្យបញ្ជារបស់វា។ <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> បិទម៉ឺនុយ។</string>
+    <string name="sandfly_tutorial_menu_title">ម៉ឺនុយ Shnikrider</string>
     <string name="sandfly_tutorial_message">សារពី Sam៖ ញ៉ាំបាយថ្ងៃត្រង់ម៉ោង 12 ទេ?</string>
     <string name="sandfly_tutorial_message_archive">ទុកក្នុងបណ្ណសារ</string>
     <string name="sandfly_tutorial_message_delete">លុប</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">ព្រះច័ន្ទ</string>
     <string name="sandfly_tutorial_tile_star">ផ្កាយ</string>
     <string name="sandfly_tutorial_tile_sun">ព្រះអាទិត្យ</string>
-    <string name="sandfly_tutorial_title">មេរៀនអំពីមុខងារ SandFly</string>
+    <string name="sandfly_tutorial_title">មេរៀនអំពីមុខងារ Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">លុបអក្សរចុងក្រោយដោយប្រើគ្រាប់ចុចលុបរបស់ក្ដារចុច។</string>
     <string name="sandfly_tutorial_typing_intro">ការបើកដំណើរការកន្លែងបញ្ចូលអក្សរបើកក្ដារចុច។ ប៉ះគ្រាប់ចុចដើម្បីស្ដាប់វា ហើយលើកម្រាមដៃដើម្បីវាយវាបញ្ចូល។</string>
     <string name="sandfly_tutorial_typing_open">ទៅកាន់កន្លែងបញ្ចូល <xliff:g id="field" example="Name">%2$s</xliff:g>។ <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> ដើម្បីចាប់ផ្ដើមវាយបញ្ចូល។</string>
     <string name="sandfly_tutorial_typing_title">វាយបញ្ចូល</string>
     <string name="sandfly_tutorial_typing_type">វាយពាក្យ <xliff:g id="word" example="cat">%1$s</xliff:g>។</string>
     <string name="sandfly_tutorial_typing_word">ឆ្មា</string>
-    <string name="sandfly_tutorial_welcome_intro">មេរៀននេះបង្រៀនចលនារបស់ SandFly។ មេរៀននីមួយៗផ្ដល់ការណែនាំមួយ រង់ចាំរហូតដល់អ្នកធ្វើវាដោយចលនាផ្ទាល់ខ្លួនរបស់អ្នក បន្ទាប់មកផ្ដល់ការណែនាំបន្ទាប់។ ការណែនាំគឺជាធាតុទីមួយបន្ទាប់ពីឈ្មោះមេរៀន។ «មាតិកា» រាយមេរៀនទាំងអស់ ហើយមេរៀនបើកឡើងវិញនៅមេរៀនដែលអ្នកកំពុងរៀន។</string>
+    <string name="sandfly_tutorial_welcome_intro">មេរៀននេះបង្រៀនចលនារបស់ Shnikrider។ មេរៀននីមួយៗផ្ដល់ការណែនាំមួយ រង់ចាំរហូតដល់អ្នកធ្វើវាដោយចលនាផ្ទាល់ខ្លួនរបស់អ្នក បន្ទាប់មកផ្ដល់ការណែនាំបន្ទាប់។ ការណែនាំគឺជាធាតុទីមួយបន្ទាប់ពីឈ្មោះមេរៀន។ «មាតិកា» រាយមេរៀនទាំងអស់ ហើយមេរៀនបើកឡើងវិញនៅមេរៀនដែលអ្នកកំពុងរៀន។</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> នៅកន្លែងណាក៏បាននៅលើអេក្រង់ ដើម្បីចាប់ផ្ដើម។</string>
     <string name="sandfly_tutorial_welcome_title">សូមស្វាគមន៍</string>
 </resources>

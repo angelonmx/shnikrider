@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> führt „<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>“ aus. Stattdessen für „<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>“ verwenden?</string>
     <string name="commands_category_activation">Aktivieren</string>
     <string name="commands_category_media">Medien und Lautstärke</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Scrollen</string>
     <string name="commands_category_speech">Sprachausgabe</string>
     <string name="commands_category_tables">Tabellen</string>
     <string name="commands_category_web">Web</string>
     <string name="item_list_current">Aktuell</string>
     <string name="item_list_not_in_reading_controls">Nicht in den Vorleseoptionen</string>
-    <string name="item_list_not_in_sandfly_menu">Nicht im SandFly-Menü</string>
+    <string name="item_list_not_in_sandfly_menu">Nicht im Shnikrider-Menü</string>
     <string name="item_list_options">Optionen</string>
     <string name="sounds_category_sounds">Töne</string>
     <string name="sounds_category_vibration">Vibration</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm"><xliff:g id="name" example="AI">%1$s</xliff:g> und alles darin löschen?</string>
     <string name="menu_moved">Verschoben nach <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Auf Standard zurücksetzen</string>
-    <string name="menu_reset_confirm">SandFly-Menü auf die Standardelemente und -reihenfolge zurücksetzen?</string>
+    <string name="menu_reset_confirm">Shnikrider-Menü auf die Standardelemente und -reihenfolge zurücksetzen?</string>
     <string name="menu_assign">Gesten und Tastenkombination</string>
 </resources>

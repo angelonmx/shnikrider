@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> kører <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. Vil du bruge den til <xliff:g id="new_command" example="Describe image">%3$s</xliff:g> i stedet?</string>
     <string name="commands_category_activation">Aktivering</string>
     <string name="commands_category_media">Medier og lydstyrke</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Rulning</string>
     <string name="commands_category_speech">Tale</string>
     <string name="commands_category_tables">Tabeller</string>
     <string name="commands_category_web">Web</string>
     <string name="item_list_current">Aktuelle</string>
     <string name="item_list_not_in_reading_controls">Ikke i indstillinger for oplæsning</string>
-    <string name="item_list_not_in_sandfly_menu">Ikke i SandFly-menuen</string>
+    <string name="item_list_not_in_sandfly_menu">Ikke i Shnikrider-menuen</string>
     <string name="item_list_options">Valgmuligheder</string>
     <string name="sounds_category_sounds">Lyde</string>
     <string name="sounds_category_vibration">Vibration</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Vil du slette <xliff:g id="name" example="AI">%1$s</xliff:g> og alt i den?</string>
     <string name="menu_moved">Flyttet til <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Nulstil til standard</string>
-    <string name="menu_reset_confirm">Vil du nulstille SandFly-menuen til dens standardelementer og rækkefølge?</string>
+    <string name="menu_reset_confirm">Vil du nulstille Shnikrider-menuen til dens standardelementer og rækkefølge?</string>
     <string name="menu_assign">Bevægelser og tastaturgenvej</string>
 </resources>

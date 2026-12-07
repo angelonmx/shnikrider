@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> esegue <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. Usarlo invece per <xliff:g id="new_command" example="Describe image">%3$s</xliff:g>?</string>
     <string name="commands_category_activation">Attivazione</string>
     <string name="commands_category_media">Media e volume</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Scorrimento</string>
     <string name="commands_category_speech">Voce</string>
     <string name="commands_category_tables">Tabelle</string>
     <string name="commands_category_web">Web</string>
     <string name="item_list_current">Attuali</string>
     <string name="item_list_not_in_reading_controls">Non nei controlli di lettura</string>
-    <string name="item_list_not_in_sandfly_menu">Non nel menu SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">Non nel menu Shnikrider</string>
     <string name="item_list_options">Opzioni</string>
     <string name="sounds_category_sounds">Suoni</string>
     <string name="sounds_category_vibration">Vibrazione</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Eliminare <xliff:g id="name" example="AI">%1$s</xliff:g> e tutto il suo contenuto?</string>
     <string name="menu_moved">Spostato in <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Ripristina predefiniti</string>
-    <string name="menu_reset_confirm">Ripristinare le voci e l\'ordine predefiniti del menu SandFly?</string>
+    <string name="menu_reset_confirm">Ripristinare le voci e l\'ordine predefiniti del menu Shnikrider?</string>
     <string name="menu_assign">Gesti e scorciatoia da tastiera</string>
 </resources>

@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Lestur</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> eða <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> til að skipta um lesstýringu. Veldu <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Loka leiðsögn</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> til að afrita síðasta texta sem SandFly sagði á klippiborðið.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> til að afrita síðasta texta sem Shnikrider sagði á klippiborðið.</string>
     <string name="sandfly_tutorial_commands_intro">Þessar skipanir virka á öllum skjám.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> til að leita að texta á skjánum. Í þessari kennslustund segir leiðsögnin í staðinn hvað bendingin gerir.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> til að slökkva á tali, og aftur til að kveikja á því. Í þessari kennslustund segir leiðsögnin í staðinn hvað bendingin gerir.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Gagnlegar skipanir</string>
     <string name="sandfly_tutorial_contents">Efnisyfirlit</string>
     <string name="sandfly_tutorial_contents_intro">Kennslustundir í röð. Hægt er að opna hverja þeirra eina og sér.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly getur lesið frá atriðinu í fókus til enda skjásins án þess að strjúka. Snerting á skjánum stöðvar lesturinn.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider getur lesið frá atriðinu í fókus til enda skjásins án þess að strjúka. Snerting á skjánum stöðvar lesturinn.</string>
     <string name="sandfly_tutorial_continuous_move">Farðu á fyrstu línu uppskriftarinnar.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> til að lesa frá atriðinu í fókus.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> til að opna SandFly-valmyndina og veldu svo <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> til að opna Shnikrider-valmyndina og veldu svo <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Samfelldur lestur</string>
     <string name="sandfly_tutorial_details">Upplýsingar</string>
     <string name="sandfly_tutorial_details_shown">Borð fyrir 2 kl. 19, við gluggann.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, kennslustund <xliff:g id="number" example="3">%2$d</xliff:g> af <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Atriði <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> til að loka valmyndinni.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly-valmyndin hefur skipanir fyrir atriðið í fókus og núverandi skjá.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> til að opna SandFly-valmyndina. Strjúktu í gegnum skipanir hennar. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> lokar valmyndinni.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly-valmynd</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider-valmyndin hefur skipanir fyrir atriðið í fókus og núverandi skjá.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> til að opna Shnikrider-valmyndina. Strjúktu í gegnum skipanir hennar. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> lokar valmyndinni.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider-valmynd</string>
     <string name="sandfly_tutorial_message">Skilaboð frá Sam: Hádegismatur kl. 12?</string>
     <string name="sandfly_tutorial_message_archive">Setja í geymslu</string>
     <string name="sandfly_tutorial_message_delete">Eyða</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Tungl</string>
     <string name="sandfly_tutorial_tile_star">Stjarna</string>
     <string name="sandfly_tutorial_tile_sun">Sól</string>
-    <string name="sandfly_tutorial_title">SandFly-leiðsögn</string>
+    <string name="sandfly_tutorial_title">Shnikrider-leiðsögn</string>
     <string name="sandfly_tutorial_typing_delete">Eyddu síðasta stafnum með eyðingarlykli lyklaborðsins.</string>
     <string name="sandfly_tutorial_typing_intro">Að virkja textareit opnar lyklaborðið. Snertu lykil til að heyra hann og lyftu fingrinum til að slá hann inn.</string>
     <string name="sandfly_tutorial_typing_open">Farðu á reitinn <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> til að byrja að skrifa.</string>
     <string name="sandfly_tutorial_typing_title">Innsláttur</string>
     <string name="sandfly_tutorial_typing_type">Sláðu inn orðið <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">kisa</string>
-    <string name="sandfly_tutorial_welcome_intro">Þessi leiðsögn kennir bendingar SandFly. Hver kennslustund gefur fyrirmæli, bíður þar til þú hefur framkvæmt þau með eigin bendingum, og gefur svo þau næstu. Fyrirmælin eru fyrsta atriðið á eftir heiti kennslustundarinnar. Efnisyfirlit sýnir allar kennslustundir, og leiðsögnin opnast aftur á kennslustundinni sem þú varst í.</string>
+    <string name="sandfly_tutorial_welcome_intro">Þessi leiðsögn kennir bendingar Shnikrider. Hver kennslustund gefur fyrirmæli, bíður þar til þú hefur framkvæmt þau með eigin bendingum, og gefur svo þau næstu. Fyrirmælin eru fyrsta atriðið á eftir heiti kennslustundarinnar. Efnisyfirlit sýnir allar kennslustundir, og leiðsögnin opnast aftur á kennslustundinni sem þú varst í.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> hvar sem er á skjánum til að byrja.</string>
     <string name="sandfly_tutorial_welcome_title">Velkomin(n)</string>
 </resources>

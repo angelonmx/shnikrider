@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Okuma</string>
     <string name="sandfly_tutorial_choose_reading_control">Okuma kontrolünü değiştirmek için <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> veya <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> hareketini yapın. <xliff:g id="reading_control" example="Words">%3$s</xliff:g> seçeneğini seçin.</string>
     <string name="sandfly_tutorial_close">Eğitimi kapat</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> hareketi, SandFly\'in son söylediği metni panoya kopyalar.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> hareketi, Shnikrider\'in son söylediği metni panoya kopyalar.</string>
     <string name="sandfly_tutorial_commands_intro">Bu komutlar her ekranda çalışır.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> hareketi ekranda metin arar. Bu derste eğitim, hareketi yapmak yerine ne yaptığını söyler.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> hareketi konuşmayı kapatır, tekrar yapıldığında açar. Bu derste eğitim, hareketi yapmak yerine ne yaptığını söyler.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Faydalı komutlar</string>
     <string name="sandfly_tutorial_contents">İçindekiler</string>
     <string name="sandfly_tutorial_contents_intro">Dersler sırasıyla. Her biri ayrı ayrı açılabilir.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly, kaydırmadan odaktaki öğeden ekranın sonuna kadar okuyabilir. Ekrana dokunmak okumayı durdurur.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider, kaydırmadan odaktaki öğeden ekranın sonuna kadar okuyabilir. Ekrana dokunmak okumayı durdurur.</string>
     <string name="sandfly_tutorial_continuous_move">Tarifin ilk satırına gidin.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> hareketiyle odaktaki öğeden okuyun.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> hareketiyle SandFly menüsünü açın, ardından <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> komutunu seçin.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> hareketiyle Shnikrider menüsünü açın, ardından <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> komutunu seçin.</string>
     <string name="sandfly_tutorial_continuous_title">Sürekli okuma</string>
     <string name="sandfly_tutorial_details">Ayrıntılar</string>
     <string name="sandfly_tutorial_details_shown">Saat 19:00\'da, pencere kenarında 2 kişilik masa.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, ders <xliff:g id="number" example="3">%2$d</xliff:g> / <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Öğe <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> hareketiyle menüyü kapatın.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly menüsünde odaktaki öğe ve geçerli ekran için komutlar bulunur.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> hareketiyle SandFly menüsünü açın. Komutları arasında kaydırarak gezinin. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> hareketi menüyü kapatır.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly menüsü</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider menüsünde odaktaki öğe ve geçerli ekran için komutlar bulunur.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> hareketiyle Shnikrider menüsünü açın. Komutları arasında kaydırarak gezinin. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> hareketi menüyü kapatır.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider menüsü</string>
     <string name="sandfly_tutorial_message">Sam\'den mesaj: Öğlen yemeğe ne dersin?</string>
     <string name="sandfly_tutorial_message_archive">Arşivle</string>
     <string name="sandfly_tutorial_message_delete">Sil</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Ay</string>
     <string name="sandfly_tutorial_tile_star">Yıldız</string>
     <string name="sandfly_tutorial_tile_sun">Güneş</string>
-    <string name="sandfly_tutorial_title">SandFly eğitimi</string>
+    <string name="sandfly_tutorial_title">Shnikrider eğitimi</string>
     <string name="sandfly_tutorial_typing_delete">Son harfi klavyenin Sil tuşuyla silin.</string>
     <string name="sandfly_tutorial_typing_intro">Bir metin alanını etkinleştirmek klavyeyi açar. Bir tuşu duymak için ona dokunun, yazmak için parmağınızı kaldırın.</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> alanına gidin. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> hareketiyle yazmaya başlayın.</string>
     <string name="sandfly_tutorial_typing_title">Yazma</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> kelimesini yazın.</string>
     <string name="sandfly_tutorial_typing_word">kedi</string>
-    <string name="sandfly_tutorial_welcome_intro">Bu eğitim SandFly\'in hareketlerini öğretir. Her ders bir talimat verir, siz bunu kendi hareketlerinizle yapana kadar bekler, ardından sonrakini verir. Talimat, dersin adından sonraki ilk öğedir. İçindekiler tüm dersleri listeler; eğitim, kaldığınız dersten yeniden açılır.</string>
+    <string name="sandfly_tutorial_welcome_intro">Bu eğitim Shnikrider\'in hareketlerini öğretir. Her ders bir talimat verir, siz bunu kendi hareketlerinizle yapana kadar bekler, ardından sonrakini verir. Talimat, dersin adından sonraki ilk öğedir. İçindekiler tüm dersleri listeler; eğitim, kaldığınız dersten yeniden açılır.</string>
     <string name="sandfly_tutorial_welcome_start">Başlamak için ekranın herhangi bir yerinde <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> hareketini yapın.</string>
     <string name="sandfly_tutorial_welcome_title">Hoş geldiniz</string>
 </resources>

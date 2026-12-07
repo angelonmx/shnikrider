@@ -59,7 +59,7 @@ object ProblemReportSender {
 
   private const val TAG = "ProblemReportSender"
   // The Worker in tools/report-worker.
-  private const val SERVER = "https://sandfly-reports.aaron-graham-hewitt.workers.dev"
+  private const val SERVER = ""
   private const val REPORT_URL = "$SERVER/report"
   private const val THREADS_URL = "$SERVER/threads"
   private const val REPLY_URL = "$SERVER/reply"
@@ -319,6 +319,8 @@ object ProblemReportSender {
     success: Int,
     onBadRequest: () -> Unit,
   ): Pair<Result, JSONObject?> {
+    // Shnikrider has no report server: nothing is sent anywhere.
+    if (SERVER.isEmpty()) return Pair(Result.NOT_SENT, null)
     val connection: HttpURLConnection =
       try {
         openConnection(context, url)

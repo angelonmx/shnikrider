@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Читање</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> или <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> – менување на контролата за читање. Изберете „<xliff:g id="reading_control" example="Words">%3$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_close">Затвори го упатството</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> – копирање на последниот текст што го изговори SandFly во привремената меморија.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> – копирање на последниот текст што го изговори Shnikrider во привремената меморија.</string>
     <string name="sandfly_tutorial_commands_intro">Овие наредби работат на секој екран.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> – пребарување текст на екранот. Во оваа лекција, упатството наместо тоа кажува што прави наредбата.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> – исклучување на говорот, повторно – вклучување. Во оваа лекција, упатството наместо тоа кажува што прави наредбата.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Корисни наредби</string>
     <string name="sandfly_tutorial_contents">Содржина</string>
     <string name="sandfly_tutorial_contents_intro">Лекции по редослед. Секоја може да се отвори посебно.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly може да чита од ставката во фокус до крајот на екранот без повлекување. Допирот на екранот го запира читањето.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider може да чита од ставката во фокус до крајот на екранот без повлекување. Допирот на екранот го запира читањето.</string>
     <string name="sandfly_tutorial_continuous_move">Преминете на првиот ред од рецептот.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> – читање од ставката во фокус.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> – отворање на менито на SandFly. Потоа изберете „<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>“.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> – отворање на менито на Shnikrider. Потоа изберете „<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_continuous_title">Непрекинато читање</string>
     <string name="sandfly_tutorial_details">Детали</string>
     <string name="sandfly_tutorial_details_shown">Маса за двајца во 19:00, покрај прозорецот.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, лекција <xliff:g id="number" example="3">%2$d</xliff:g> од <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Ставка <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> – затворање на менито.</string>
-    <string name="sandfly_tutorial_menu_intro">Менито на SandFly има наредби за ставката во фокус и за тековниот екран.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> – отворање на менито на SandFly. Минете низ неговите наредби. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> го затвора менито.</string>
-    <string name="sandfly_tutorial_menu_title">Мени на SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Менито на Shnikrider има наредби за ставката во фокус и за тековниот екран.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> – отворање на менито на Shnikrider. Минете низ неговите наредби. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> го затвора менито.</string>
+    <string name="sandfly_tutorial_menu_title">Мени на Shnikrider</string>
     <string name="sandfly_tutorial_message">Порака од Сашо: Ручек на пладне?</string>
     <string name="sandfly_tutorial_message_archive">Архивирај</string>
     <string name="sandfly_tutorial_message_delete">Избриши</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Месечина</string>
     <string name="sandfly_tutorial_tile_star">Ѕвезда</string>
     <string name="sandfly_tutorial_tile_sun">Сонце</string>
-    <string name="sandfly_tutorial_title">Упатство за SandFly</string>
+    <string name="sandfly_tutorial_title">Упатство за Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Избришете ја последната буква со копчето за бришење на тастатурата.</string>
     <string name="sandfly_tutorial_typing_intro">Активирањето текстуално поле ја отвора тастатурата. Допрете копче за да го слушнете и кренете го прстот за да го напишете.</string>
     <string name="sandfly_tutorial_typing_open">Преминете на полето „<xliff:g id="field" example="Name">%2$s</xliff:g>“. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> – започнување со пишување.</string>
     <string name="sandfly_tutorial_typing_title">Пишување</string>
     <string name="sandfly_tutorial_typing_type">Напишете го зборот „<xliff:g id="word" example="cat">%1$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_typing_word">мачка</string>
-    <string name="sandfly_tutorial_welcome_intro">Ова упатство ги учи движењата на SandFly. Секоја лекција дава упатство, чека додека не го извршите со свои движења, а потоа го дава следното. Упатството е првата ставка по името на лекцијата. „Содржина“ ги наведува сите лекции, а упатството повторно се отвора на лекцијата на која сте застанале.</string>
+    <string name="sandfly_tutorial_welcome_intro">Ова упатство ги учи движењата на Shnikrider. Секоја лекција дава упатство, чека додека не го извршите со свои движења, а потоа го дава следното. Упатството е првата ставка по името на лекцијата. „Содржина“ ги наведува сите лекции, а упатството повторно се отвора на лекцијата на која сте застанале.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> каде било на екранот – започнување.</string>
     <string name="sandfly_tutorial_welcome_title">Добре дојдовте</string>
 </resources>

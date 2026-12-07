@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Læsning</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> eller <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> for at skifte indstilling for oplæsning. Vælg <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Luk vejledning</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> for at kopiere den seneste tekst, SandFly læste op, til udklipsholderen.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> for at kopiere den seneste tekst, Shnikrider læste op, til udklipsholderen.</string>
     <string name="sandfly_tutorial_commands_intro">Disse kommandoer virker på alle skærme.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> for at søge efter tekst på skærmen. I denne lektion siger vejledningen i stedet, hvad den gør.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> for at slå tale fra og igen for at slå den til. I denne lektion siger vejledningen i stedet, hvad den gør.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Nyttige kommandoer</string>
     <string name="sandfly_tutorial_contents">Indhold</string>
     <string name="sandfly_tutorial_contents_intro">Lektioner i rækkefølge. Hver lektion kan åbnes for sig.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly kan læse fra elementet i fokus til slutningen af skærmen uden at stryge. Oplæsningen stopper, når du rører ved skærmen.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider kan læse fra elementet i fokus til slutningen af skærmen uden at stryge. Oplæsningen stopper, når du rører ved skærmen.</string>
     <string name="sandfly_tutorial_continuous_move">Gå til den første linje i opskriften.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> for at læse fra elementet i fokus.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> for at åbne SandFly-menuen, og vælg derefter <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> for at åbne Shnikrider-menuen, og vælg derefter <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Sammenhængende oplæsning</string>
     <string name="sandfly_tutorial_details">Detaljer</string>
     <string name="sandfly_tutorial_details_shown">Bord til 2 kl. 19 ved vinduet.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, lektion <xliff:g id="number" example="3">%2$d</xliff:g> af <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Element <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> for at lukke menuen.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly-menuen har kommandoer til elementet i fokus og den aktuelle skærm.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> for at åbne SandFly-menuen. Stryg gennem dens kommandoer. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> lukker menuen.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly-menu</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider-menuen har kommandoer til elementet i fokus og den aktuelle skærm.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> for at åbne Shnikrider-menuen. Stryg gennem dens kommandoer. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> lukker menuen.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider-menu</string>
     <string name="sandfly_tutorial_message">Besked fra Sam: Frokost kl. 12?</string>
     <string name="sandfly_tutorial_message_archive">Arkivér</string>
     <string name="sandfly_tutorial_message_delete">Slet</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Måne</string>
     <string name="sandfly_tutorial_tile_star">Stjerne</string>
     <string name="sandfly_tutorial_tile_sun">Sol</string>
-    <string name="sandfly_tutorial_title">SandFly-vejledning</string>
+    <string name="sandfly_tutorial_title">Shnikrider-vejledning</string>
     <string name="sandfly_tutorial_typing_delete">Slet det sidste bogstav med tastaturets slettetast.</string>
     <string name="sandfly_tutorial_typing_intro">Når du aktiverer et tekstfelt, åbnes tastaturet. Rør ved en tast for at høre den, og løft fingeren for at skrive den.</string>
     <string name="sandfly_tutorial_typing_open">Gå til feltet <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> for at begynde at skrive.</string>
     <string name="sandfly_tutorial_typing_title">Indtastning</string>
     <string name="sandfly_tutorial_typing_type">Skriv ordet <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">kat</string>
-    <string name="sandfly_tutorial_welcome_intro">Denne vejledning lærer dig SandFlys bevægelser. Hver lektion giver en instruktion, venter, til du har udført den med dine egne bevægelser, og giver derefter den næste. Instruktionen er det første element efter lektionens navn. Indhold viser alle lektioner, og vejledningen åbnes igen ved den lektion, du var i gang med.</string>
+    <string name="sandfly_tutorial_welcome_intro">Denne vejledning lærer dig Shnikriders bevægelser. Hver lektion giver en instruktion, venter, til du har udført den med dine egne bevægelser, og giver derefter den næste. Instruktionen er det første element efter lektionens navn. Indhold viser alle lektioner, og vejledningen åbnes igen ved den lektion, du var i gang med.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> et vilkårligt sted på skærmen for at starte.</string>
     <string name="sandfly_tutorial_welcome_title">Velkommen</string>
 </resources>

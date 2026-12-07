@@ -1,17 +1,17 @@
 # Choosing where your app gets direct touch
 
-With direct touch, touches go straight to your app instead of to SandFly's explore by touch. An app can take direct touch on the whole screen or only on parts of it, such as a game board, while explore by touch keeps working on the rest of the screen. It can declare this in its manifest, by activity and by a state it sets, and change it while it runs.
+With direct touch, touches go straight to your app instead of to Shnikrider's explore by touch. An app can take direct touch on the whole screen or only on parts of it, such as a game board, while explore by touch keeps working on the rest of the screen. It can declare this in its manifest, by activity and by a state it sets, and change it while it runs.
 
 ## What the user controls
 
-*   Direct touch is turned on for your app the first time SandFly sees it, if your app declares where it wants direct touch or holds the permission below. The user can turn it off for your app at any time in **Touch** > **Direct touch**, and nothing your app declares or asks for has any effect then.
-*   SandFly takes touch back when a dialog appears, another app opens on top of yours, the notification shade or quick settings open, a text field takes focus, or the screen turns off. Touch goes back to your app's areas when they're gone.
-*   System windows, such as the status bar, stay with SandFly. So does the keyboard, unless the user turns on direct typing for your app. The navigation bar takes touches directly only when the user turns on **Tap to activate navigation bar buttons**.
-*   SandFly says "Direct touch on" when your app's areas start taking touches, and "Direct touch off" when they stop, unless the user turned off **Speak when direct touch changes**.
+*   Direct touch is turned on for your app the first time Shnikrider sees it, if your app declares where it wants direct touch or holds the permission below. The user can turn it off for your app at any time in **Touch** > **Direct touch**, and nothing your app declares or asks for has any effect then.
+*   Shnikrider takes touch back when a dialog appears, another app opens on top of yours, the notification shade or quick settings open, a text field takes focus, or the screen turns off. Touch goes back to your app's areas when they're gone.
+*   System windows, such as the status bar, stay with Shnikrider. So does the keyboard, unless the user turns on direct typing for your app. The navigation bar takes touches directly only when the user turns on **Tap to activate navigation bar buttons**.
+*   Shnikrider says "Direct touch on" when your app's areas start taking touches, and "Direct touch off" when they stop, unless the user turned off **Speak when direct touch changes**.
 
 ## Which areas apply
 
-While your app is in front, SandFly uses the first of these that applies:
+While your app is in front, Shnikrider uses the first of these that applies:
 
 1.  The last request your app made while it runs, until it calls `reset`.
 2.  The rules in your manifest declaration that match the current activity and state.
@@ -87,11 +87,11 @@ Every edge is measured from the window's top left corner, not from the opposite 
 
 With an edge on each side of an axis, `width` or `height` is ignored. Measurements are from your app's window, which can start below the status bar, not from the screen. Areas are cut off at the window's edges. dp scale with the display's density, and pixels don't, so pixels suit only a known screen size.
 
-When rules for the whole screen and for areas both match, the whole screen applies. Otherwise the matching areas add up. SandFly reads up to 64 rules and skips elements it doesn't know.
+When rules for the whole screen and for areas both match, the whole screen applies. Otherwise the matching areas add up. Shnikrider reads up to 64 rules and skips elements it doesn't know.
 
 An empty `<direct-touch />` gives no direct touch until your app asks for it.
 
-SandFly learns which activity is in front when the activity opens. If SandFly starts while one of your activities is already open, rules that name an activity apply from the next activity that opens. SandFly reads the declaration again when your app is updated.
+Shnikrider learns which activity is in front when the activity opens. If Shnikrider starts while one of your activities is already open, rules that name an activity apply from the next activity that opens. Shnikrider reads the declaration again when your app is updated.
 
 ## Asking while your app runs
 
@@ -101,7 +101,7 @@ Declare the permission in your manifest:
 <uses-permission android:name="io.github.aaron_gh.sandfly.permission.DIRECT_TOUCH" />
 ```
 
-On Android 11 and later, also make SandFly visible to your app:
+On Android 11 and later, also make Shnikrider visible to your app:
 
 ```xml
 <queries>
@@ -117,7 +117,7 @@ val intent =
 context.bindService(intent, connection, Context.BIND_AUTO_CREATE)
 ```
 
-Every call passes a client binder: any `Binder` your app creates once and keeps for as long as its process runs. When the process ends, SandFly drops your app's request and state.
+Every call passes a client binder: any `Binder` your app creates once and keeps for as long as its process runs. When the process ends, Shnikrider drops your app's request and state.
 
 ```kotlin
 val client = Binder()
@@ -149,6 +149,6 @@ directTouch.setState(client, null)
 | `reset(client)` | Drops the request, so that the manifest declaration applies again. |
 | `setState(client, state)` | Sets the state that the declaration's rules match. `null` clears it. |
 
-Each request replaces the one before it. Calls are one-way and return at once. They apply only while your app is in front; a request made in the background applies when your app comes to the front. Areas are limited to your app's window. Rectangles in screen pixels don't follow your layout, so send them again when it changes, or use view IDs, which SandFly looks up again as your content changes.
+Each request replaces the one before it. Calls are one-way and return at once. They apply only while your app is in front; a request made in the background applies when your app comes to the front. Areas are limited to your app's window. Rectangles in screen pixels don't follow your layout, so send them again when it changes, or use view IDs, which Shnikrider looks up again as your content changes.
 
-If SandFly restarts, the connection reports `onServiceDisconnected`, then `onServiceConnected` when SandFly is back. Send your request and state again in `onServiceConnected`.
+If Shnikrider restarts, the connection reports `onServiceDisconnected`, then `onServiceConnected` when Shnikrider is back. Send your request and state again in `onServiceConnected`.

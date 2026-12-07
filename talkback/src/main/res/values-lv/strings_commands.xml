@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> izpilda komandu <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. Vai to izmantot komandai <xliff:g id="new_command" example="Describe image">%3$s</xliff:g>?</string>
     <string name="commands_category_activation">Aktivizēšana</string>
     <string name="commands_category_media">Multivide un skaļums</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Ritināšana</string>
     <string name="commands_category_speech">Runa</string>
     <string name="commands_category_tables">Tabulas</string>
     <string name="commands_category_web">Tīmeklis</string>
     <string name="item_list_current">Pašreizējie</string>
     <string name="item_list_not_in_reading_controls">Nav lasīšanas vadīklās</string>
-    <string name="item_list_not_in_sandfly_menu">Nav SandFly izvēlnē</string>
+    <string name="item_list_not_in_sandfly_menu">Nav Shnikrider izvēlnē</string>
     <string name="item_list_options">Opcijas</string>
     <string name="sounds_category_sounds">Skaņas</string>
     <string name="sounds_category_vibration">Vibrācija</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Vai dzēst <xliff:g id="name" example="AI">%1$s</xliff:g> un visu, kas tajā ir?</string>
     <string name="menu_moved">Pārvietots uz <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Atiestatīt uz noklusējumu</string>
-    <string name="menu_reset_confirm">Vai atiestatīt SandFly izvēlni uz noklusējuma vienumiem un secību?</string>
+    <string name="menu_reset_confirm">Vai atiestatīt Shnikrider izvēlni uz noklusējuma vienumiem un secību?</string>
     <string name="menu_assign">Žesti un īsinājumtaustiņi</string>
 </resources>

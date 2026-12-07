@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> keinuak «<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>» exekutatzen du. «<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>» aginduarekin erabili nahi duzu haren ordez?</string>
     <string name="commands_category_activation">Aktibazioa</string>
     <string name="commands_category_media">Multimedia eta bolumena</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Korritzea</string>
     <string name="commands_category_speech">Hizketa</string>
     <string name="commands_category_tables">Taulak</string>
     <string name="commands_category_web">Weba</string>
     <string name="item_list_current">Unekoak</string>
     <string name="item_list_not_in_reading_controls">Irakurketa kontrolatzeko aukeretan ez daudenak</string>
-    <string name="item_list_not_in_sandfly_menu">SandFly-en menuan ez daudenak</string>
+    <string name="item_list_not_in_sandfly_menu">Shnikrider-en menuan ez daudenak</string>
     <string name="item_list_options">Aukerak</string>
     <string name="sounds_category_sounds">Soinuak</string>
     <string name="sounds_category_vibration">Dardara</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm"><xliff:g id="name" example="AI">%1$s</xliff:g> eta bere eduki guztia ezabatu nahi dituzu?</string>
     <string name="menu_moved">Hona eraman da: <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Berrezarri balio lehenetsietara</string>
-    <string name="menu_reset_confirm">SandFly-en menua bere elementu eta ordena lehenetsietara berrezarri nahi duzu?</string>
+    <string name="menu_reset_confirm">Shnikrider-en menua bere elementu eta ordena lehenetsietara berrezarri nahi duzu?</string>
     <string name="menu_assign">Keinuak eta lasterbidea</string>
 </resources>

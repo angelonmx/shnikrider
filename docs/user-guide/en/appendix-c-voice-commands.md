@@ -1,6 +1,6 @@
 ## Voice commands {#appendix-voice-commands}
 
-These are the English phrases that SandFly accepts as voice commands. Words in capitals stand for what you say in their place, such as a name or a text. Words in parentheses are optional, and a slash separates words that can take each other's place: "describe (the/this) image" is "describe image", "describe the image" or "describe this image". Case and the punctuation that the speech recognizer adds don't matter. For how to start a voice command, chain commands and make your own phrases, see [](#voice-commands).
+These are the English phrases that Shnikrider accepts as voice commands. Words in capitals stand for what you say in their place, such as a name or a text. Words in parentheses are optional, and a slash separates words that can take each other's place: "describe (the/this) image" is "describe image", "describe the image" or "describe this image". Case and the punctuation that the speech recognizer adds don't matter. For how to start a voice command, chain commands and make your own phrases, see [](#voice-commands).
 
 Besides these phrases, you can say the name of any command as the **Commands** screen shows it, such as "Read from top", "Next item" or "Describe image", including the names of macros, custom menus and script commands. Custom voice commands come before every phrase here. See [](#voice-commands-phrases).
 
@@ -41,7 +41,7 @@ Some phrases are found anywhere in what you say: they are marked "a phrase with"
 | --- | --- |
 | "Read from top" | Reads the screen from the top. |
 | "Read from focused item", or "read from cursor" | Reads the screen from the focused item. |
-| "Copy last spoken phrase" | Copies the last phrase that SandFly spoke. |
+| "Copy last spoken phrase" | Copies the last phrase that Shnikrider spoke. |
 
 ### Text editing {#appendix-voice-commands-text-editing}
 
@@ -78,14 +78,14 @@ These phrases act on the focused edit field.
 | "Recent apps", or a phrase with "overview", "recent" or "recents" | Opens the recent apps. |
 | A phrase with "assistant" | Opens the voice assistant of the device. |
 
-### SandFly {#appendix-voice-commands-sandfly}
+### Shnikrider {#appendix-voice-commands-sandfly}
 
 | Say | What happens |
 | --- | --- |
-| "SandFly settings", or "SandFly setting", "TalkBack settings" or "TalkBack setting" | Opens SandFly settings. |
+| "Shnikrider settings", or "Shnikrider setting", "TalkBack settings" or "TalkBack setting" | Opens Shnikrider settings. |
 | "Hide screen", or a phrase with "dim" or "darken" | Hides the screen. |
 | "Show screen", or "brighten screen", "restore screen" or "cancel hide screen" | Shows the screen again. |
-| "Label TEXT" | Gives the focused item the custom label. SandFly says "Label saved". |
+| "Label TEXT" | Gives the focused item the custom label. Shnikrider says "Label saved". |
 | "Help", or a phrase with "what" and "say", such as "What can I say" | Opens **Voice command overview**. |
 | "Stop", or "cancel", "quit", "never mind", "nevermind", "shut up", or a phrase with "quiet" or "pause" | Stops the voice command that is running. |
 
@@ -120,8 +120,8 @@ To "Send to NAME?", say "yes", "yeah", "yep", "send", "send it", "OK", "okay", "
 | --- | --- |
 | "Describe (the) screen", or "describe what's on (the) screen", "what's on (the/my) screen" or "what is on (the/my) screen" | Reads a description of the screen. |
 | "Describe (the/this) image", or "describe (the/this) picture", "describe (the/this) photo", "what's in (the/this) image", "what's in (the/this) picture" or "what's in (the/this) photo" | Reads a description of the focused image. |
-| "Copy it", or "copy that", "copy the description", "copy what you (just) said", "copy (the) last spoken (phrase)", "copy (the) last phrase" or "copy (the) last thing said" | Copies the description from the command before, or else the last phrase that SandFly spoke. |
-| "Send it to NAME", or "send that to NAME", "send the description to NAME", "share it with NAME" or "send it to NAME on APP" | Sends the description from the command before, or else the last phrase that SandFly spoke, as a message. |
+| "Copy it", or "copy that", "copy the description", "copy what you (just) said", "copy (the) last spoken (phrase)", "copy (the) last phrase" or "copy (the) last thing said" | Copies the description from the command before, or else the last phrase that Shnikrider spoke. |
+| "Send it to NAME", or "send that to NAME", "send the description to NAME", "share it with NAME" or "send it to NAME on APP" | Sends the description from the command before, or else the last phrase that Shnikrider spoke, as a message. |
 | "Send (the/an) image description to NAME", or "send (a) description of (the/this) image to NAME", "send (the/a) picture description to NAME", "send (a) description of (the/this) picture to NAME" or "send (a/the) photo description to NAME" | Describes the focused image and sends the description as a message. |
 | "Send (the/a) screen description to NAME", or "send (a) description of (the) screen to NAME" | Describes the screen and sends the description as a message. |
 

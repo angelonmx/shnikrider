@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> ដំណើរការ <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>។ ប្រើវាសម្រាប់ <xliff:g id="new_command" example="Describe image">%3$s</xliff:g> ជំនួសវិញឬ?</string>
     <string name="commands_category_activation">ការបើកដំណើរការ</string>
     <string name="commands_category_media">មេឌៀ និងកម្រិតសំឡេង</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">ការរំកិល</string>
     <string name="commands_category_speech">ការនិយាយ</string>
     <string name="commands_category_tables">តារាង</string>
     <string name="commands_category_web">បណ្ដាញ</string>
     <string name="item_list_current">បច្ចុប្បន្ន</string>
     <string name="item_list_not_in_reading_controls">មិននៅក្នុងការគ្រប់គ្រងការអាន</string>
-    <string name="item_list_not_in_sandfly_menu">មិននៅក្នុងម៉ឺនុយ SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">មិននៅក្នុងម៉ឺនុយ Shnikrider</string>
     <string name="item_list_options">ជម្រើស</string>
     <string name="sounds_category_sounds">សំឡេង</string>
     <string name="sounds_category_vibration">ការញ័រ</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">លុប <xliff:g id="name" example="AI">%1$s</xliff:g> និងអ្វីៗទាំងអស់ក្នុងនោះ?</string>
     <string name="menu_moved">បានផ្លាស់ទីទៅ <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">កំណត់ឡើងវិញទៅលំនាំដើម</string>
-    <string name="menu_reset_confirm">កំណត់ម៉ឺនុយ SandFly ឡើងវិញទៅធាតុ និងលំដាប់លំនាំដើម?</string>
+    <string name="menu_reset_confirm">កំណត់ម៉ឺនុយ Shnikrider ឡើងវិញទៅធាតុ និងលំដាប់លំនាំដើម?</string>
     <string name="menu_assign">ចលនា និងផ្លូវកាត់ក្ដារចុច</string>
 </resources>

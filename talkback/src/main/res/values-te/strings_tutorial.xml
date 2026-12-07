@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">చదవడం</string>
     <string name="sandfly_tutorial_choose_reading_control">రీడింగ్ కంట్రోల్‌ను మార్చడానికి <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> లేదా <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>. <xliff:g id="reading_control" example="Words">%3$s</xliff:g>ని ఎంచుకోండి.</string>
     <string name="sandfly_tutorial_close">ట్యుటోరియల్‌ను మూసివేయండి</string>
-    <string name="sandfly_tutorial_commands_copy">SandFly చివరిగా పలికిన టెక్స్ట్‌ను క్లిప్‌బోర్డ్‌కు కాపీ చేయడానికి <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_commands_copy">Shnikrider చివరిగా పలికిన టెక్స్ట్‌ను క్లిప్‌బోర్డ్‌కు కాపీ చేయడానికి <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_commands_intro">ఈ ఆదేశాలు ప్రతి స్క్రీన్‌లో పని చేస్తాయి.</string>
     <string name="sandfly_tutorial_commands_search">స్క్రీన్‌పై టెక్స్ట్ కోసం వెతకడానికి <xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>. ఈ పాఠంలో, బదులుగా అది ఏమి చేస్తుందో ట్యుటోరియల్ చెబుతుంది.</string>
     <string name="sandfly_tutorial_commands_speech_off">స్పీచ్‌ను ఆఫ్ చేయడానికి <xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>, మళ్లీ ఆన్ చేయడానికి మరోసారి. ఈ పాఠంలో, బదులుగా అది ఏమి చేస్తుందో ట్యుటోరియల్ చెబుతుంది.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">ఉపయోగకరమైన ఆదేశాలు</string>
     <string name="sandfly_tutorial_contents">విషయ సూచిక</string>
     <string name="sandfly_tutorial_contents_intro">పాఠాలు, క్రమంలో. ప్రతి దాన్ని విడిగా తెరవవచ్చు.</string>
-    <string name="sandfly_tutorial_continuous_intro">స్వైప్ చేయకుండానే ఫోకస్ చేసిన ఐటెమ్ నుండి స్క్రీన్ చివరి వరకు SandFly చదవగలదు. స్క్రీన్‌ను తాకితే చదవడం ఆగుతుంది.</string>
+    <string name="sandfly_tutorial_continuous_intro">స్వైప్ చేయకుండానే ఫోకస్ చేసిన ఐటెమ్ నుండి స్క్రీన్ చివరి వరకు Shnikrider చదవగలదు. స్క్రీన్‌ను తాకితే చదవడం ఆగుతుంది.</string>
     <string name="sandfly_tutorial_continuous_move">రెసిపీలోని మొదటి లైన్‌కు వెళ్లండి.</string>
     <string name="sandfly_tutorial_continuous_read">ఫోకస్ చేసిన ఐటెమ్ నుండి చదవడానికి <xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">SandFly మెనూను తెరవడానికి <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, ఆపై <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>ని ఎంచుకోండి.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">Shnikrider మెనూను తెరవడానికి <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, ఆపై <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>ని ఎంచుకోండి.</string>
     <string name="sandfly_tutorial_continuous_title">నిరంతరంగా చదవడం</string>
     <string name="sandfly_tutorial_details">వివరాలు</string>
     <string name="sandfly_tutorial_details_shown">2 మందికి టేబుల్, రాత్రి 7 గంటలకు, కిటికీ దగ్గర.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, పాఠం <xliff:g id="count" example="17">%3$d</xliff:g>లో <xliff:g id="number" example="3">%2$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">ఐటెమ్ <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">మెనూను మూసివేయడానికి <xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly మెనూలో ఫోకస్ చేసిన ఐటెమ్, ప్రస్తుత స్క్రీన్ కోసం ఆదేశాలు ఉంటాయి.</string>
-    <string name="sandfly_tutorial_menu_open">SandFly మెనూను తెరవడానికి <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>. దాని ఆదేశాల మధ్య స్వైప్ చేయండి. మెనూను మూసివేయడానికి <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly మెనూ</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider మెనూలో ఫోకస్ చేసిన ఐటెమ్, ప్రస్తుత స్క్రీన్ కోసం ఆదేశాలు ఉంటాయి.</string>
+    <string name="sandfly_tutorial_menu_open">Shnikrider మెనూను తెరవడానికి <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>. దాని ఆదేశాల మధ్య స్వైప్ చేయండి. మెనూను మూసివేయడానికి <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider మెనూ</string>
     <string name="sandfly_tutorial_message">సామ్ నుండి మెసేజ్: మధ్యాహ్నం 12 గంటలకు లంచ్?</string>
     <string name="sandfly_tutorial_message_archive">ఆర్కైవ్ చేయండి</string>
     <string name="sandfly_tutorial_message_delete">తొలగించండి</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">చంద్రుడు</string>
     <string name="sandfly_tutorial_tile_star">నక్షత్రం</string>
     <string name="sandfly_tutorial_tile_sun">సూర్యుడు</string>
-    <string name="sandfly_tutorial_title">SandFly ట్యుటోరియల్</string>
+    <string name="sandfly_tutorial_title">Shnikrider ట్యుటోరియల్</string>
     <string name="sandfly_tutorial_typing_delete">కీబోర్డ్‌లోని తొలగించు కీతో చివరి అక్షరాన్ని తొలగించండి.</string>
     <string name="sandfly_tutorial_typing_intro">టెక్స్ట్ ఫీల్డ్‌ను యాక్టివేట్ చేస్తే కీబోర్డ్ తెరుచుకుంటుంది. కీని వినడానికి దాన్ని తాకండి, టైప్ చేయడానికి వేలిని ఎత్తండి.</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> ఫీల్డ్‌కు వెళ్లండి. టైప్ చేయడం ప్రారంభించడానికి <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_title">టైపింగ్</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> అనే పదాన్ని టైప్ చేయండి.</string>
     <string name="sandfly_tutorial_typing_word">పాలు</string>
-    <string name="sandfly_tutorial_welcome_intro">ఈ ట్యుటోరియల్ SandFly సంజ్ఞలను నేర్పుతుంది. ప్రతి పాఠం ఒక సూచనను ఇస్తుంది, మీరు మీ సొంత సంజ్ఞలతో దాన్ని చేసే వరకు వేచి ఉంటుంది, ఆపై తర్వాతి సూచనను ఇస్తుంది. పాఠం పేరు తర్వాత ఉన్న మొదటి ఐటెమ్ సూచన. “విషయ సూచిక” ప్రతి పాఠాన్ని లిస్ట్ చేస్తుంది, మీరు ఉన్న పాఠం వద్దే ట్యుటోరియల్ మళ్లీ తెరుచుకుంటుంది.</string>
+    <string name="sandfly_tutorial_welcome_intro">ఈ ట్యుటోరియల్ Shnikrider సంజ్ఞలను నేర్పుతుంది. ప్రతి పాఠం ఒక సూచనను ఇస్తుంది, మీరు మీ సొంత సంజ్ఞలతో దాన్ని చేసే వరకు వేచి ఉంటుంది, ఆపై తర్వాతి సూచనను ఇస్తుంది. పాఠం పేరు తర్వాత ఉన్న మొదటి ఐటెమ్ సూచన. “విషయ సూచిక” ప్రతి పాఠాన్ని లిస్ట్ చేస్తుంది, మీరు ఉన్న పాఠం వద్దే ట్యుటోరియల్ మళ్లీ తెరుచుకుంటుంది.</string>
     <string name="sandfly_tutorial_welcome_start">ప్రారంభించడానికి స్క్రీన్‌పై ఎక్కడైనా <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_welcome_title">స్వాగతం</string>
 </resources>

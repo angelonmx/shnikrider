@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> keyrir „<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>“. Nota hana frekar fyrir „<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>“?</string>
     <string name="commands_category_activation">Virkjun</string>
     <string name="commands_category_media">Margmiðlun og hljóðstyrkur</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Fletting</string>
     <string name="commands_category_speech">Tal</string>
     <string name="commands_category_tables">Töflur</string>
     <string name="commands_category_web">Vefur</string>
     <string name="item_list_current">Núverandi</string>
     <string name="item_list_not_in_reading_controls">Ekki í lesstýringum</string>
-    <string name="item_list_not_in_sandfly_menu">Ekki í SandFly-valmynd</string>
+    <string name="item_list_not_in_sandfly_menu">Ekki í Shnikrider-valmynd</string>
     <string name="item_list_options">Valkostir</string>
     <string name="sounds_category_sounds">Hljóð</string>
     <string name="sounds_category_vibration">Titringur</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Eyða <xliff:g id="name" example="AI">%1$s</xliff:g> og öllu í henni?</string>
     <string name="menu_moved">Fært í <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Endurstilla á sjálfgefið</string>
-    <string name="menu_reset_confirm">Endurstilla SandFly-valmynd á sjálfgefin atriði og röð?</string>
+    <string name="menu_reset_confirm">Endurstilla Shnikrider-valmynd á sjálfgefin atriði og röð?</string>
     <string name="menu_assign">Bendingar og flýtilykill</string>
 </resources>

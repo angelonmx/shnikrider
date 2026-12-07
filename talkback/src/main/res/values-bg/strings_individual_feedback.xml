@@ -60,5 +60,5 @@
     <string name="individual_sound_keyboard_opened">Клавиатурата е отворена</string>
     <string name="individual_sound_keyboard_closed">Клавиатурата е затворена</string>
     <string name="individual_sound_model_loading">Зареждане на AI модел на устройството</string>
-    <string name="individual_sound_sandfly_notification">Известие на SandFly</string>
+    <string name="individual_sound_sandfly_notification">Известие на Shnikrider</string>
 </resources>

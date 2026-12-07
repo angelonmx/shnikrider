@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Lees</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> of <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> om die leeskontrole te verander. Kies <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Maak tutoriaal toe</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> om die laaste teks wat SandFly gesê het na die knipbord te kopieer.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> om die laaste teks wat Shnikrider gesê het na die knipbord te kopieer.</string>
     <string name="sandfly_tutorial_commands_intro">Hierdie opdragte werk op elke skerm.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> om teks op die skerm te soek. In hierdie les sê die tutoriaal eerder wat dit doen.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> om spraak af te skakel, en weer om dit aan te skakel. In hierdie les sê die tutoriaal eerder wat dit doen.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Nuttige opdragte</string>
     <string name="sandfly_tutorial_contents">Inhoud</string>
     <string name="sandfly_tutorial_contents_intro">Lesse, in volgorde. Elkeen kan afsonderlik oopgemaak word.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly kan van die gefokusde item tot aan die einde van die skerm lees sonder om te swiep. Om die skerm aan te raak, stop die lees.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider kan van die gefokusde item tot aan die einde van die skerm lees sonder om te swiep. Om die skerm aan te raak, stop die lees.</string>
     <string name="sandfly_tutorial_continuous_move">Gaan na die eerste reël van die resep.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> om vanaf die gefokusde item te lees.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> om die SandFly-kieslys oop te maak, en kies dan <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> om die Shnikrider-kieslys oop te maak, en kies dan <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Lees aaneenlopend</string>
     <string name="sandfly_tutorial_details">Besonderhede</string>
     <string name="sandfly_tutorial_details_shown">Tafel vir 2 om 19:00, by die venster.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, les <xliff:g id="number" example="3">%2$d</xliff:g> van <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Item <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> om die kieslys toe te maak.</string>
-    <string name="sandfly_tutorial_menu_intro">Die SandFly-kieslys het opdragte vir die gefokusde item en die huidige skerm.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> om die SandFly-kieslys oop te maak. Swiep deur sy opdragte. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> maak die kieslys toe.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly-kieslys</string>
+    <string name="sandfly_tutorial_menu_intro">Die Shnikrider-kieslys het opdragte vir die gefokusde item en die huidige skerm.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> om die Shnikrider-kieslys oop te maak. Swiep deur sy opdragte. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> maak die kieslys toe.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider-kieslys</string>
     <string name="sandfly_tutorial_message">Boodskap van Sam: Middagete om twaalfuur?</string>
     <string name="sandfly_tutorial_message_archive">Argiveer</string>
     <string name="sandfly_tutorial_message_delete">Vee uit</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Maan</string>
     <string name="sandfly_tutorial_tile_star">Ster</string>
     <string name="sandfly_tutorial_tile_sun">Son</string>
-    <string name="sandfly_tutorial_title">SandFly-tutoriaal</string>
+    <string name="sandfly_tutorial_title">Shnikrider-tutoriaal</string>
     <string name="sandfly_tutorial_typing_delete">Vee die laaste letter uit met die sleutelbord se Vee uit-sleutel.</string>
     <string name="sandfly_tutorial_typing_intro">Om ’n teksveld te aktiveer, maak die sleutelbord oop. Raak ’n sleutel aan om dit te hoor, en lig jou vinger om dit te tik.</string>
     <string name="sandfly_tutorial_typing_open">Gaan na die <xliff:g id="field" example="Name">%2$s</xliff:g>-veld. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> om te begin tik.</string>
     <string name="sandfly_tutorial_typing_title">Tik</string>
     <string name="sandfly_tutorial_typing_type">Tik die woord <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">kat</string>
-    <string name="sandfly_tutorial_welcome_intro">Hierdie tutoriaal leer SandFly se gebare. Elke les gee ’n opdrag, wag totdat jy dit met jou eie gebare gedoen het, en gee dan die volgende een. Die opdrag is die eerste item ná die naam van die les. Inhoud lys elke les, en die tutoriaal maak weer oop by die les waarby jy was.</string>
+    <string name="sandfly_tutorial_welcome_intro">Hierdie tutoriaal leer Shnikrider se gebare. Elke les gee ’n opdrag, wag totdat jy dit met jou eie gebare gedoen het, en gee dan die volgende een. Die opdrag is die eerste item ná die naam van die les. Inhoud lys elke les, en die tutoriaal maak weer oop by die les waarby jy was.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> enige plek op die skerm om te begin.</string>
     <string name="sandfly_tutorial_welcome_title">Welkom</string>
 </resources>

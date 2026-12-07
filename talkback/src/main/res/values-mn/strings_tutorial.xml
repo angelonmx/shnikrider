@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Унших</string>
     <string name="sandfly_tutorial_choose_reading_control">Уншилтын хяналтыг өөрчлөхийн тулд <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> эсвэл <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> зангааг хийнэ үү. <xliff:g id="reading_control" example="Words">%3$s</xliff:g>-г сонгоно уу.</string>
     <string name="sandfly_tutorial_close">Зааврыг хаах</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> зангаа нь SandFly-н сүүлд хэлсэн текстийг санах ойд хуулна.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> зангаа нь Shnikrider-н сүүлд хэлсэн текстийг санах ойд хуулна.</string>
     <string name="sandfly_tutorial_commands_intro">Эдгээр тушаал дэлгэц бүр дээр ажиллана.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> зангаа нь дэлгэц дээрх текстийг хайна. Энэ хичээлд заавар үүнийг гүйцэтгэхийн оронд юу хийдгийг хэлнэ.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> зангаа нь яриаг унтраах ба дахин хийвэл асаана. Энэ хичээлд заавар үүнийг гүйцэтгэхийн оронд юу хийдгийг хэлнэ.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Хэрэгтэй тушаалууд</string>
     <string name="sandfly_tutorial_contents">Агуулга</string>
     <string name="sandfly_tutorial_contents_intro">Хичээлүүд дарааллаараа. Тус бүрийг тусад нь нээж болно.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly шудрахгүйгээр фокустай зүйлээс дэлгэцийн төгсгөл хүртэл уншиж чадна. Дэлгэцэд хүрэхэд уншилт зогсоно.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider шудрахгүйгээр фокустай зүйлээс дэлгэцийн төгсгөл хүртэл уншиж чадна. Дэлгэцэд хүрэхэд уншилт зогсоно.</string>
     <string name="sandfly_tutorial_continuous_move">Жорын эхний мөр рүү шилжинэ үү.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> зангаагаар фокустай зүйлээс уншина уу.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> зангаагаар SandFly цэсийг нээгээд, <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>-г сонгоно уу.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> зангаагаар Shnikrider цэсийг нээгээд, <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>-г сонгоно уу.</string>
     <string name="sandfly_tutorial_continuous_title">Тасралтгүй унших</string>
     <string name="sandfly_tutorial_details">Дэлгэрэнгүй</string>
     <string name="sandfly_tutorial_details_shown">Оройн 19:00 цагт 2 хүний ширээ, цонхны дэргэд.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, хичээл <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Зүйл <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> зангаагаар цэсийг хаана уу.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly цэсэд фокустай зүйл болон одоогийн дэлгэцэд зориулсан тушаалууд бий.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> зангаагаар SandFly цэсийг нээнэ үү. Түүний тушаалуудаар шударна уу. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> зангаа цэсийг хаана.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly цэс</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider цэсэд фокустай зүйл болон одоогийн дэлгэцэд зориулсан тушаалууд бий.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> зангаагаар Shnikrider цэсийг нээнэ үү. Түүний тушаалуудаар шударна уу. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> зангаа цэсийг хаана.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider цэс</string>
     <string name="sandfly_tutorial_message">Сэмээс ирсэн мессеж: Үд дунд хамт хооллох уу?</string>
     <string name="sandfly_tutorial_message_archive">Архивлах</string>
     <string name="sandfly_tutorial_message_delete">Устгах</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Сар</string>
     <string name="sandfly_tutorial_tile_star">Од</string>
     <string name="sandfly_tutorial_tile_sun">Нар</string>
-    <string name="sandfly_tutorial_title">SandFly-н заавар</string>
+    <string name="sandfly_tutorial_title">Shnikrider-н заавар</string>
     <string name="sandfly_tutorial_typing_delete">Сүүлийн үсгийг гарын Устгах товчоор устгана уу.</string>
     <string name="sandfly_tutorial_typing_intro">Текстийн талбарыг идэвхжүүлэхэд гар нээгдэнэ. Товчийг сонсохын тулд түүнд хүрч, бичихийн тулд хуруугаа өргөнө үү.</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> талбар руу шилжинэ үү. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> зангаагаар бичиж эхэлнэ үү.</string>
     <string name="sandfly_tutorial_typing_title">Бичих</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> гэдэг үгийг бичнэ үү.</string>
     <string name="sandfly_tutorial_typing_word">муур</string>
-    <string name="sandfly_tutorial_welcome_intro">Энэ заавар SandFly-н зангааг заана. Хичээл бүр нэг заавар өгч, та өөрийн зангаагаар гүйцэтгэх хүртэл хүлээгээд, дараагийнхыг өгнө. Заавар нь хичээлийн нэрийн дараах эхний зүйл юм. «Агуулга» бүх хичээлийг жагсаах ба заавар таны зогссон хичээлээс дахин нээгдэнэ.</string>
+    <string name="sandfly_tutorial_welcome_intro">Энэ заавар Shnikrider-н зангааг заана. Хичээл бүр нэг заавар өгч, та өөрийн зангаагаар гүйцэтгэх хүртэл хүлээгээд, дараагийнхыг өгнө. Заавар нь хичээлийн нэрийн дараах эхний зүйл юм. «Агуулга» бүх хичээлийг жагсаах ба заавар таны зогссон хичээлээс дахин нээгдэнэ.</string>
     <string name="sandfly_tutorial_welcome_start">Эхлэхийн тулд дэлгэцийн хаана ч <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> зангааг хийнэ үү.</string>
     <string name="sandfly_tutorial_welcome_title">Тавтай морил</string>
 </resources>

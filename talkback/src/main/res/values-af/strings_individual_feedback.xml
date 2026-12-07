@@ -60,5 +60,5 @@
     <string name="individual_sound_keyboard_opened">Sleutelbord oopgemaak</string>
     <string name="individual_sound_keyboard_closed">Sleutelbord toegemaak</string>
     <string name="individual_sound_model_loading">KI-model op die toestel laai</string>
-    <string name="individual_sound_sandfly_notification">SandFly-kennisgewing</string>
+    <string name="individual_sound_sandfly_notification">Shnikrider-kennisgewing</string>
 </resources>

@@ -1,35 +1,35 @@
-# Speaking through SandFly from another app
+# Speaking through Shnikrider from another app
 
-An app can ask SandFly to say text in the user's own SandFly voice, with their speech engine, rate, pitch and volume. This suits games, automation apps such as Tasker, and remote-access tools that want to talk to a blind user without a speech engine of their own.
+An app can ask Shnikrider to say text in the user's own Shnikrider voice, with their speech engine, rate, pitch and volume. This suits games, automation apps such as Tasker, and remote-access tools that want to talk to a blind user without a speech engine of their own.
 
 ## What the user controls
 
 Nothing your app sends is said until the user allows it:
 
-1.  The user turns on **Speech** > **Let other apps speak** in SandFly. It's off by default.
-2.  The first time your app asks to speak, SandFly posts a notification that asks the user whether to allow it. Until they choose **Allow**, nothing your app sends is said, and requests aren't saved for later.
+1.  The user turns on **Speech** > **Let other apps speak** in Shnikrider. It's off by default.
+2.  The first time your app asks to speak, Shnikrider posts a notification that asks the user whether to allow it. Until they choose **Allow**, nothing your app sends is said, and requests aren't saved for later.
 3.  Once your app has called the service or sent a broadcast, it is listed in **Speech** > **Let other apps speak**, with or without the notification. The user can allow or block it there at any time.
 
 Even for an allowed app:
 
-*   If the user turns on **Play a sound before other apps speak**, SandFly plays a short sound before each thing your app says, so they can tell it apart from SandFly's own speech.
-*   Nothing is said while SandFly is off or paused.
+*   If the user turns on **Play a sound before other apps speak**, Shnikrider plays a short sound before each thing your app says, so they can tell it apart from Shnikrider's own speech.
+*   Nothing is said while Shnikrider is off or paused.
 *   Nothing is said while the device is locked, unless your app declares that it speaks while locked and the user allows that too. See [Speaking while the device is locked](#speaking-while-the-device-is-locked).
 *   Each app can speak a few times at once, then about once a second. Requests beyond that are dropped.
 *   Text is said as plain text, without styling.
-*   Interrupting and stopping only affect speech from other apps. Your app can never cut off SandFly's own speech.
+*   Interrupting and stopping only affect speech from other apps. Your app can never cut off Shnikrider's own speech.
 
-SandFly doesn't tell your app whether the user allowed it, or whether the text was said.
+Shnikrider doesn't tell your app whether the user allowed it, or whether the text was said.
 
 ## Permission
 
-Declare SandFly's permission in your manifest:
+Declare Shnikrider's permission in your manifest:
 
 ```xml
 <uses-permission android:name="io.github.aaron_gh.sandfly.permission.SPEAK" />
 ```
 
-On Android 11 and later, also make SandFly visible to your app:
+On Android 11 and later, also make Shnikrider visible to your app:
 
 ```xml
 <queries>
@@ -48,10 +48,10 @@ An app that needs to speak while the device is locked, such as one that reads ne
 Declaring it allows nothing by itself. It's a separate choice from **Allow**:
 
 1.  Allowing your app to speak doesn't allow it while the device is locked.
-2.  The first time your app asks to speak while the device is locked, SandFly posts a second notification that asks whether to allow that. **Allow** needs the device unlocked first, so that someone holding a locked phone can't choose it. Until the user allows it, nothing your app sends while the device is locked is said.
+2.  The first time your app asks to speak while the device is locked, Shnikrider posts a second notification that asks whether to allow that. **Allow** needs the device unlocked first, so that someone holding a locked phone can't choose it. Until the user allows it, nothing your app sends while the device is locked is said.
 3.  The user can turn it on or off at any time with the app's **while the device is locked** switch in **Speech** > **Let other apps speak**. The switch is listed only for apps that declare the permission.
 
-Apps that don't declare the permission never speak while the device is locked. The rate limit and sound apply as at any other time. A device whose SandFly is older than this feature has no such permission, and says nothing from other apps while it's locked.
+Apps that don't declare the permission never speak while the device is locked. The rate limit and sound apply as at any other time. A device whose Shnikrider is older than this feature has no such permission, and says nothing from other apps while it's locked.
 
 ## Binding to the service
 
@@ -82,13 +82,13 @@ Both calls are one-way, so they return at once.
 
 ## Keyboards
 
-The app that is the current keyboard speaks as SandFly's own keyboard echo does. It needs no permission from the user and isn't listed in **Let other apps speak**. It has no rate limit or sound, still speaks while the device is locked, and with `interrupt` it stops all speech, SandFly's own included. Without `interrupt`, its speech waits for what is being said. Only the service gives this; broadcasts from a keyboard are handled as from any other app.
+The app that is the current keyboard speaks as Shnikrider's own keyboard echo does. It needs no permission from the user and isn't listed in **Let other apps speak**. It has no rate limit or sound, still speaks while the device is locked, and with `interrupt` it stops all speech, Shnikrider's own included. Without `interrupt`, its speech waits for what is being said. Only the service gives this; broadcasts from a keyboard are handled as from any other app.
 
-A keyboard that says what is typed with it calls `setTypingSpoken(true)` when it opens, so that SandFly doesn't speak that typing too, and `setTypingSpoken(false)` when it stops speaking typing. SandFly then leaves out what it would say about the on-screen keyboard's changes to the field: typed, deleted and replaced text, and cursor moves and selections. It still speaks its own text navigation and editing, and typing and cursor keys on a physical keyboard or braille display. When the user switches to another keyboard, SandFly echoes typing again; the keyboard calls `setTypingSpoken(true)` again the next time it is the current keyboard.
+A keyboard that says what is typed with it calls `setTypingSpoken(true)` when it opens, so that Shnikrider doesn't speak that typing too, and `setTypingSpoken(false)` when it stops speaking typing. Shnikrider then leaves out what it would say about the on-screen keyboard's changes to the field: typed, deleted and replaced text, and cursor moves and selections. It still speaks its own text navigation and editing, and typing and cursor keys on a physical keyboard or braille display. When the user switches to another keyboard, Shnikrider echoes typing again; the keyboard calls `setTypingSpoken(true)` again the next time it is the current keyboard.
 
 ## Sending a broadcast
 
-A broadcast is simpler to send, for example from an automation app, but SandFly has to know which app sent it. So broadcasts work only on Android 14 and later, and only when the sender shares its identity:
+A broadcast is simpler to send, for example from an automation app, but Shnikrider has to know which app sent it. So broadcasts work only on Android 14 and later, and only when the sender shares its identity:
 
 ```kotlin
 val intent =
@@ -105,8 +105,8 @@ context.sendBroadcast(intent, null, options.toBundle())
 | `fyi.quin.backtalk.action.SPEAK` | `text` (string, required), `interrupt` (boolean), `rate`, `pitch`, `volume` (numbers, as for `speak`) |
 | `fyi.quin.backtalk.action.STOP_SPEECH` | None |
 
-SandFly ignores broadcasts that don't share their identity.
+Shnikrider ignores broadcasts that don't share their identity.
 
 ## Scripts
 
-SandFly scripts don't need any of this. They speak with `backtalk.speak`, as described in [Writing SandFly scripts](scripting.md).
+Shnikrider scripts don't need any of this. They speak with `backtalk.speak`, as described in [Writing Shnikrider scripts](scripting.md).

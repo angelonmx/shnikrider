@@ -2,7 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <!-- Title of the settings screen of voice commands: commands spoken after the voice commands gesture. [CHAR LIMIT=40] -->
     <string name="title_pref_voice_commands">Voice commands</string>
-    <!-- Switch: voice commands that SandFly doesn't understand are sent, with the names of commands and the texts of items on the screen, to the AI service in use, which turns them into commands. [CHAR LIMIT=60] -->
+    <!-- Switch: voice commands that Shnikrider doesn't understand are sent, with the names of commands and the texts of items on the screen, to the AI service in use, which turns them into commands. [CHAR LIMIT=60] -->
     <string name="title_pref_voice_commands_ai">Understand voice commands with AI</string>
     <!-- Heading of the list of voice commands the user made. [CHAR LIMIT=40] -->
     <string name="voice_commands_custom">Custom voice commands</string>
@@ -31,9 +31,9 @@
     <string name="voice_commands_no_app_for_action">No app for this action</string>
     <!-- Spoken before a call starts. name is the contact's name or the number. [CHAR LIMIT=NONE] -->
     <string name="voice_commands_calling">Calling <xliff:g id="name" example="Sam">%1$s</xliff:g></string>
-    <!-- Spoken when SandFly asks for the permission to make phone calls. [CHAR LIMIT=NONE] -->
+    <!-- Spoken when Shnikrider asks for the permission to make phone calls. [CHAR LIMIT=NONE] -->
     <string name="voice_commands_call_permission">Allow phone calls, then say the command again.</string>
-    <!-- Spoken when SandFly asks for the permission to read contacts. [CHAR LIMIT=NONE] -->
+    <!-- Spoken when Shnikrider asks for the permission to read contacts. [CHAR LIMIT=NONE] -->
     <string name="voice_commands_contacts_permission">Allow access to contacts, then say the command again.</string>
     <!-- Spoken when no contact has the name said. name is the name said. [CHAR LIMIT=NONE] -->
     <string name="voice_commands_no_contact">No contact named <xliff:g id="name" example="Sam">%1$s</xliff:g></string>
@@ -47,9 +47,9 @@
     <string name="voice_commands_message_confirm_result">Send to <xliff:g id="name" example="Sam">%1$s</xliff:g>?</string>
     <!-- Spoken when the answer to "Send to Sam?" wasn't yes. The message stays in the messaging app. [CHAR LIMIT=NONE] -->
     <string name="voice_commands_message_not_sent">Message not sent</string>
-    <!-- Spoken after SandFly pressed the Send button of the messaging app. [CHAR LIMIT=NONE] -->
+    <!-- Spoken after Shnikrider pressed the Send button of the messaging app. [CHAR LIMIT=NONE] -->
     <string name="voice_commands_send_pressed">Send pressed</string>
-    <!-- The description of the Send button in messaging apps in this language, which SandFly looks for to press it. [CHAR LIMIT=NONE] -->
+    <!-- The description of the Send button in messaging apps in this language, which Shnikrider looks for to press it. [CHAR LIMIT=NONE] -->
     <string name="voice_commands_send_button">Send</string>
     <!-- Spoken when a description for a voice command didn't arrive. [CHAR LIMIT=NONE] -->
     <string name="voice_commands_no_description">No description received</string>

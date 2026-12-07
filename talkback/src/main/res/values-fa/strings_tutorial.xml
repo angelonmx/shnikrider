@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">خواندن</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> یا <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> برای تغییر کنترل خواندن. «<xliff:g id="reading_control" example="Words">%3$s</xliff:g>» را انتخاب کنید.</string>
     <string name="sandfly_tutorial_close">بستن آموزش گام‌به‌گام</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> برای کپی کردن آخرین متنی که SandFly گفت در بریده‌دان.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> برای کپی کردن آخرین متنی که Shnikrider گفت در بریده‌دان.</string>
     <string name="sandfly_tutorial_commands_intro">این فرمان‌ها در همه صفحه‌ها کار می‌کنند.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> برای جستجوی متن در صفحه. در این درس، آموزش گام‌به‌گام به‌جای اجرای آن می‌گوید چه کاری انجام می‌دهد.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> برای خاموش کردن گفتار، و دوباره برای روشن کردن آن. در این درس، آموزش گام‌به‌گام به‌جای اجرای آن می‌گوید چه کاری انجام می‌دهد.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">فرمان‌های کاربردی</string>
     <string name="sandfly_tutorial_contents">فهرست مطالب</string>
     <string name="sandfly_tutorial_contents_intro">درس‌ها، به‌ترتیب. هر درس را می‌توان جداگانه باز کرد.</string>
-    <string name="sandfly_tutorial_continuous_intro">‏SandFly می‌تواند از مورد کانونی‌شده تا انتهای صفحه را بدون تند کشیدن بخواند. لمس صفحه خواندن را متوقف می‌کند.</string>
+    <string name="sandfly_tutorial_continuous_intro">‏Shnikrider می‌تواند از مورد کانونی‌شده تا انتهای صفحه را بدون تند کشیدن بخواند. لمس صفحه خواندن را متوقف می‌کند.</string>
     <string name="sandfly_tutorial_continuous_move">به خط اول دستور پخت بروید.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> برای خواندن از مورد کانونی‌شده.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> برای باز کردن منوی SandFly، سپس «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>» را انتخاب کنید.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> برای باز کردن منوی Shnikrider، سپس «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>» را انتخاب کنید.</string>
     <string name="sandfly_tutorial_continuous_title">خواندن پیوسته</string>
     <string name="sandfly_tutorial_details">جزئیات</string>
     <string name="sandfly_tutorial_details_shown">میز برای ۲ نفر، ساعت ۷ عصر، کنار پنجره.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>، درس <xliff:g id="number" example="3">%2$d</xliff:g> از <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">مورد <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> برای بستن منو.</string>
-    <string name="sandfly_tutorial_menu_intro">منوی SandFly فرمان‌هایی برای مورد کانونی‌شده و صفحه فعلی دارد.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> برای باز کردن منوی SandFly. فرمان‌های آن را با تند کشیدن مرور کنید. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> منو را می‌بندد.</string>
-    <string name="sandfly_tutorial_menu_title">‏منو SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">منوی Shnikrider فرمان‌هایی برای مورد کانونی‌شده و صفحه فعلی دارد.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> برای باز کردن منوی Shnikrider. فرمان‌های آن را با تند کشیدن مرور کنید. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> منو را می‌بندد.</string>
+    <string name="sandfly_tutorial_menu_title">‏منو Shnikrider</string>
     <string name="sandfly_tutorial_message">پیام از سام: ناهار ظهر؟</string>
     <string name="sandfly_tutorial_message_archive">بایگانی</string>
     <string name="sandfly_tutorial_message_delete">حذف</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">ماه</string>
     <string name="sandfly_tutorial_tile_star">ستاره</string>
     <string name="sandfly_tutorial_tile_sun">خورشید</string>
-    <string name="sandfly_tutorial_title">آموزش گام‌به‌گام SandFly</string>
+    <string name="sandfly_tutorial_title">آموزش گام‌به‌گام Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">آخرین حرف را با کلید حذف صفحه‌کلید پاک کنید.</string>
     <string name="sandfly_tutorial_typing_intro">فعال کردن فیلد متن صفحه‌کلید را باز می‌کند. کلیدی را لمس کنید تا آن را بشنوید و انگشتتان را بردارید تا تایپ شود.</string>
     <string name="sandfly_tutorial_typing_open">به فیلد «<xliff:g id="field" example="Name">%2$s</xliff:g>» بروید. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> برای شروع تایپ.</string>
     <string name="sandfly_tutorial_typing_title">تایپ کردن</string>
     <string name="sandfly_tutorial_typing_type">کلمه «<xliff:g id="word" example="cat">%1$s</xliff:g>» را تایپ کنید.</string>
     <string name="sandfly_tutorial_typing_word">گربه</string>
-    <string name="sandfly_tutorial_welcome_intro">این آموزش گام‌به‌گام اشاره‌های SandFly را آموزش می‌دهد. هر درس یک دستورالعمل می‌دهد، منتظر می‌ماند تا آن را با اشاره‌های خودتان انجام دهید، سپس دستورالعمل بعدی را می‌دهد. دستورالعمل اولین مورد پس از نام درس است. «فهرست مطالب» همه درس‌ها را فهرست می‌کند، و آموزش گام‌به‌گام در درسی که در آن بودید دوباره باز می‌شود.</string>
+    <string name="sandfly_tutorial_welcome_intro">این آموزش گام‌به‌گام اشاره‌های Shnikrider را آموزش می‌دهد. هر درس یک دستورالعمل می‌دهد، منتظر می‌ماند تا آن را با اشاره‌های خودتان انجام دهید، سپس دستورالعمل بعدی را می‌دهد. دستورالعمل اولین مورد پس از نام درس است. «فهرست مطالب» همه درس‌ها را فهرست می‌کند، و آموزش گام‌به‌گام در درسی که در آن بودید دوباره باز می‌شود.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> در هر جای صفحه برای شروع.</string>
     <string name="sandfly_tutorial_welcome_title">خوش آمدید</string>
 </resources>

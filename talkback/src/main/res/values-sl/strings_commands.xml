@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> zažene ukaz <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. Želite potezo namesto tega uporabiti za ukaz <xliff:g id="new_command" example="Describe image">%3$s</xliff:g>?</string>
     <string name="commands_category_activation">Aktiviranje</string>
     <string name="commands_category_media">Predstavnost in glasnost</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Pomikanje</string>
     <string name="commands_category_speech">Govor</string>
     <string name="commands_category_tables">Tabele</string>
     <string name="commands_category_web">Splet</string>
     <string name="item_list_current">Trenutno</string>
     <string name="item_list_not_in_reading_controls">Ni med kontrolniki za branje</string>
-    <string name="item_list_not_in_sandfly_menu">Ni v meniju SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">Ni v meniju Shnikrider</string>
     <string name="item_list_options">Možnosti</string>
     <string name="sounds_category_sounds">Zvoki</string>
     <string name="sounds_category_vibration">Vibriranje</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Želite izbrisati <xliff:g id="name" example="AI">%1$s</xliff:g> in vse v njem?</string>
     <string name="menu_moved">Premaknjeno v <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Ponastavi na privzeto</string>
-    <string name="menu_reset_confirm">Želite meni SandFly ponastaviti na privzete elemente in vrstni red?</string>
+    <string name="menu_reset_confirm">Želite meni Shnikrider ponastaviti na privzete elemente in vrstni red?</string>
     <string name="menu_assign">Poteze in bližnjična tipka</string>
 </resources>

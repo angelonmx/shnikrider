@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> hazırda <xliff:g id="old_command" example="Read from top">%2$s</xliff:g> əmrini icra edir. Əvəzində <xliff:g id="new_command" example="Describe image">%3$s</xliff:g> üçün istifadə edilsin?</string>
     <string name="commands_category_activation">Aktivləşdirmə</string>
     <string name="commands_category_media">Media və səs səviyyəsi</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Sürüşdürmə</string>
     <string name="commands_category_speech">Nitq</string>
     <string name="commands_category_tables">Cədvəllər</string>
     <string name="commands_category_web">Veb</string>
     <string name="item_list_current">Cari</string>
     <string name="item_list_not_in_reading_controls">Oxuma kontrollarında olmayanlar</string>
-    <string name="item_list_not_in_sandfly_menu">SandFly menyusunda olmayanlar</string>
+    <string name="item_list_not_in_sandfly_menu">Shnikrider menyusunda olmayanlar</string>
     <string name="item_list_options">Seçimlər</string>
     <string name="sounds_category_sounds">Səslər</string>
     <string name="sounds_category_vibration">Vibrasiya</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm"><xliff:g id="name" example="AI">%1$s</xliff:g> və içindəkilərin hamısı silinsin?</string>
     <string name="menu_moved"><xliff:g id="place" example="AI">%1$s</xliff:g> yerinə köçürüldü</string>
     <string name="menu_reset">Defolta qaytarın</string>
-    <string name="menu_reset_confirm">SandFly menyusu defolt elementlərə və ardıcıllığa qaytarılsın?</string>
+    <string name="menu_reset_confirm">Shnikrider menyusu defolt elementlərə və ardıcıllığa qaytarılsın?</string>
     <string name="menu_assign">Jestlər və klaviatura qısayolu</string>
 </resources>

@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Lugemine</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> või <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>: muutke lugemise juhtelementi. Valige <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Sulge õpetus</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: kopeerige SandFly viimati öeldud tekst lõikelauale.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: kopeerige Shnikrider viimati öeldud tekst lõikelauale.</string>
     <string name="sandfly_tutorial_commands_intro">Need käsud töötavad igal kuval.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>: otsige ekraanilt teksti. Selles õppetunnis ütleb õpetus selle asemel, mida käsk teeb.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>: lülitage kõne välja, uuesti tehes sisse. Selles õppetunnis ütleb õpetus selle asemel, mida käsk teeb.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Kasulikud käsud</string>
     <string name="sandfly_tutorial_contents">Sisukord</string>
     <string name="sandfly_tutorial_contents_intro">Õppetunnid järjekorras. Iga õppetunni saab avada eraldi.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly saab lugeda fookuses olevast üksusest ekraani lõpuni ilma pühkimata. Ekraani puudutamine peatab lugemise.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider saab lugeda fookuses olevast üksusest ekraani lõpuni ilma pühkimata. Ekraani puudutamine peatab lugemise.</string>
     <string name="sandfly_tutorial_continuous_move">Liikuge retsepti esimesele reale.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>: lugege alates fookuses olevast üksusest.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: avage SandFlyi menüü, seejärel valige <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: avage Shnikrideri menüü, seejärel valige <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Pidev lugemine</string>
     <string name="sandfly_tutorial_details">Üksikasjad</string>
     <string name="sandfly_tutorial_details_shown">Laud kahele kell 19, akna all.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, õppetund <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Üksus <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>: sulgege menüü.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFlyi menüüs on käsud fookuses oleva üksuse ja praeguse kuva jaoks.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: avage SandFlyi menüü. Pühkige läbi selle käskude. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> sulgeb menüü.</string>
-    <string name="sandfly_tutorial_menu_title">SandFlyi menüü</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrideri menüüs on käsud fookuses oleva üksuse ja praeguse kuva jaoks.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: avage Shnikrideri menüü. Pühkige läbi selle käskude. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> sulgeb menüü.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrideri menüü</string>
     <string name="sandfly_tutorial_message">Sõnum Samilt: Lõuna keskpäeval?</string>
     <string name="sandfly_tutorial_message_archive">Arhiivi</string>
     <string name="sandfly_tutorial_message_delete">Kustuta</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Kuu</string>
     <string name="sandfly_tutorial_tile_star">Täht</string>
     <string name="sandfly_tutorial_tile_sun">Päike</string>
-    <string name="sandfly_tutorial_title">SandFlyi õpetus</string>
+    <string name="sandfly_tutorial_title">Shnikrideri õpetus</string>
     <string name="sandfly_tutorial_typing_delete">Kustutage viimane täht klaviatuuri kustutusklahviga.</string>
     <string name="sandfly_tutorial_typing_intro">Tekstivälja aktiveerimine avab klaviatuuri. Puudutage klahvi, et seda kuulda, ja tõstke sõrm, et see sisestada.</string>
     <string name="sandfly_tutorial_typing_open">Liikuge väljale <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>: alustage sisestamist.</string>
     <string name="sandfly_tutorial_typing_title">Sisestamine</string>
     <string name="sandfly_tutorial_typing_type">Sisestage sõna <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">kass</string>
-    <string name="sandfly_tutorial_welcome_intro">See õpetus õpetab SandFlyi liigutusi. Iga õppetund annab juhise, ootab, kuni olete selle oma liigutustega teinud, ja annab siis järgmise. Juhis on esimene üksus pärast õppetunni nime. Sisukord loetleb kõik õppetunnid ja õpetus avaneb uuesti õppetunnis, kus pooleli jäite.</string>
+    <string name="sandfly_tutorial_welcome_intro">See õpetus õpetab Shnikrideri liigutusi. Iga õppetund annab juhise, ootab, kuni olete selle oma liigutustega teinud, ja annab siis järgmise. Juhis on esimene üksus pärast õppetunni nime. Sisukord loetleb kõik õppetunnid ja õpetus avaneb uuesti õppetunnis, kus pooleli jäite.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> ükskõik kus ekraanil: alustage.</string>
     <string name="sandfly_tutorial_welcome_title">Tere tulemast</string>
 </resources>

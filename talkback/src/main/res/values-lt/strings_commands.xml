@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> vykdo komandą „<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>“. Naudoti jį komandai „<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>“?</string>
     <string name="commands_category_activation">Suaktyvinimas</string>
     <string name="commands_category_media">Medija ir garsumas</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Slinkimas</string>
     <string name="commands_category_speech">Kalba</string>
     <string name="commands_category_tables">Lentelės</string>
     <string name="commands_category_web">Žiniatinklis</string>
     <string name="item_list_current">Dabartiniai</string>
     <string name="item_list_not_in_reading_controls">Nėra skaitymo valdikliuose</string>
-    <string name="item_list_not_in_sandfly_menu">Nėra SandFly meniu</string>
+    <string name="item_list_not_in_sandfly_menu">Nėra Shnikrider meniu</string>
     <string name="item_list_options">Parinktys</string>
     <string name="sounds_category_sounds">Garsai</string>
     <string name="sounds_category_vibration">Vibravimas</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Ištrinti „<xliff:g id="name" example="AI">%1$s</xliff:g>“ ir visa, kas jame yra?</string>
     <string name="menu_moved">Perkelta į <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Atkurti numatytuosius</string>
-    <string name="menu_reset_confirm">Atkurti numatytuosius SandFly meniu elementus ir jų tvarką?</string>
+    <string name="menu_reset_confirm">Atkurti numatytuosius Shnikrider meniu elementus ir jų tvarką?</string>
     <string name="menu_assign">Gestai ir spartusis klavišas</string>
 </resources>

@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">კითხვა</string>
     <string name="sandfly_tutorial_choose_reading_control">შეასრულეთ „<xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g>“ ან „<xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>“ კითხვის მართვის საშუალების შესაცვლელად. აირჩიეთ „<xliff:g id="reading_control" example="Words">%3$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_close">სახელმძღვანელოს დახურვა</string>
-    <string name="sandfly_tutorial_commands_copy">შეასრულეთ „<xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>“ SandFly-ის მიერ წარმოთქმული ბოლო ტექსტის გაცვლის ბუფერში დასაკოპირებლად.</string>
+    <string name="sandfly_tutorial_commands_copy">შეასრულეთ „<xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>“ Shnikrider-ის მიერ წარმოთქმული ბოლო ტექსტის გაცვლის ბუფერში დასაკოპირებლად.</string>
     <string name="sandfly_tutorial_commands_intro">ეს ბრძანებები ყველა ეკრანზე მუშაობს.</string>
     <string name="sandfly_tutorial_commands_search">შეასრულეთ „<xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>“ ეკრანზე ტექსტის მოსაძებნად. ამ გაკვეთილში სახელმძღვანელო შესრულების ნაცვლად ამბობს, რას აკეთებს ბრძანება.</string>
     <string name="sandfly_tutorial_commands_speech_off">შეასრულეთ „<xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>“ მეტყველების გამოსართავად და ხელახლა მის ჩასართავად. ამ გაკვეთილში სახელმძღვანელო შესრულების ნაცვლად ამბობს, რას აკეთებს ბრძანება.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">სასარგებლო ბრძანებები</string>
     <string name="sandfly_tutorial_contents">სარჩევი</string>
     <string name="sandfly_tutorial_contents_intro">გაკვეთილები თანმიმდევრობით. თითოეულის გახსნა ცალკე შეიძლება.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly-ს შეუძლია წაიკითხოს ფოკუსში მოქცეული ერთეულიდან ეკრანის ბოლომდე გადაფურცვლის გარეშე. ეკრანზე შეხება კითხვას აჩერებს.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider-ს შეუძლია წაიკითხოს ფოკუსში მოქცეული ერთეულიდან ეკრანის ბოლომდე გადაფურცვლის გარეშე. ეკრანზე შეხება კითხვას აჩერებს.</string>
     <string name="sandfly_tutorial_continuous_move">გადადით რეცეპტის პირველ სტრიქონზე.</string>
     <string name="sandfly_tutorial_continuous_read">შეასრულეთ „<xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>“ ფოკუსში მოქცეული ერთეულიდან წასაკითხად.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">შეასრულეთ „<xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>“ SandFly-ის მენიუს გასახსნელად, შემდეგ აირჩიეთ „<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>“.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">შეასრულეთ „<xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>“ Shnikrider-ის მენიუს გასახსნელად, შემდეგ აირჩიეთ „<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_continuous_title">უწყვეტი კითხვა</string>
     <string name="sandfly_tutorial_details">დეტალები</string>
     <string name="sandfly_tutorial_details_shown">მაგიდა 2 ადამიანზე, 19:00-ზე, ფანჯარასთან.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, გაკვეთილი <xliff:g id="number" example="3">%2$d</xliff:g> / <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">ერთეული <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">შეასრულეთ „<xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>“ მენიუს დასახურად.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly-ის მენიუში არის ბრძანებები ფოკუსში მოქცეული ერთეულისა და მიმდინარე ეკრანისთვის.</string>
-    <string name="sandfly_tutorial_menu_open">შეასრულეთ „<xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>“ SandFly-ის მენიუს გასახსნელად. გადაფურცლეთ მის ბრძანებებს შორის. „<xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>“ ხურავს მენიუს.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly-ის მენიუ</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider-ის მენიუში არის ბრძანებები ფოკუსში მოქცეული ერთეულისა და მიმდინარე ეკრანისთვის.</string>
+    <string name="sandfly_tutorial_menu_open">შეასრულეთ „<xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>“ Shnikrider-ის მენიუს გასახსნელად. გადაფურცლეთ მის ბრძანებებს შორის. „<xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>“ ხურავს მენიუს.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider-ის მენიუ</string>
     <string name="sandfly_tutorial_message">შეტყობინება სემისგან: სადილი შუადღისას?</string>
     <string name="sandfly_tutorial_message_archive">დაარქივება</string>
     <string name="sandfly_tutorial_message_delete">წაშლა</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">მთვარე</string>
     <string name="sandfly_tutorial_tile_star">ვარსკვლავი</string>
     <string name="sandfly_tutorial_tile_sun">მზე</string>
-    <string name="sandfly_tutorial_title">SandFly-ის სახელმძღვანელო</string>
+    <string name="sandfly_tutorial_title">Shnikrider-ის სახელმძღვანელო</string>
     <string name="sandfly_tutorial_typing_delete">წაშალეთ ბოლო ასო კლავიატურის წაშლის კლავიშით.</string>
     <string name="sandfly_tutorial_typing_intro">ტექსტის ველის გააქტიურება ხსნის კლავიატურას. შეეხეთ კლავიშს მის მოსასმენად და აუშვით თითი მის ასაკრეფად.</string>
     <string name="sandfly_tutorial_typing_open">გადადით ველზე „<xliff:g id="field" example="Name">%2$s</xliff:g>“. შეასრულეთ „<xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>“ აკრეფის დასაწყებად.</string>
     <string name="sandfly_tutorial_typing_title">აკრეფა</string>
     <string name="sandfly_tutorial_typing_type">აკრიფეთ სიტყვა „<xliff:g id="word" example="cat">%1$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_typing_word">კატა</string>
-    <string name="sandfly_tutorial_welcome_intro">ეს სახელმძღვანელო SandFly-ის ჟესტებს გასწავლით. თითოეული გაკვეთილი გაძლევთ მითითებას, ელოდება, სანამ მას საკუთარი ჟესტებით შეასრულებთ, შემდეგ კი შემდეგ მითითებას გაძლევთ. მითითება გაკვეთილის სახელის შემდეგ პირველი ერთეულია. „სარჩევი“ ყველა გაკვეთილს აჩვენებს, და სახელმძღვანელო ხელახლა იხსნება იმ გაკვეთილზე, რომელზეც იყავით.</string>
+    <string name="sandfly_tutorial_welcome_intro">ეს სახელმძღვანელო Shnikrider-ის ჟესტებს გასწავლით. თითოეული გაკვეთილი გაძლევთ მითითებას, ელოდება, სანამ მას საკუთარი ჟესტებით შეასრულებთ, შემდეგ კი შემდეგ მითითებას გაძლევთ. მითითება გაკვეთილის სახელის შემდეგ პირველი ერთეულია. „სარჩევი“ ყველა გაკვეთილს აჩვენებს, და სახელმძღვანელო ხელახლა იხსნება იმ გაკვეთილზე, რომელზეც იყავით.</string>
     <string name="sandfly_tutorial_welcome_start">შეასრულეთ „<xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>“ ეკრანის ნებისმიერ ადგილას დასაწყებად.</string>
     <string name="sandfly_tutorial_welcome_title">მოგესალმებით</string>
 </resources>

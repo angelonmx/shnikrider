@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">القراءة</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> أو <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> لتغيير عنصر التحكّم في القراءة. اختر «<xliff:g id="reading_control" example="Words">%3$s</xliff:g>».</string>
     <string name="sandfly_tutorial_close">إغلاق الدليل التوجيهي</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> لنسخ آخر نص قاله SandFly إلى الحافظة.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> لنسخ آخر نص قاله Shnikrider إلى الحافظة.</string>
     <string name="sandfly_tutorial_commands_intro">تعمل هذه الأوامر في كل شاشة.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> للبحث عن نص على الشاشة. في هذا الدرس، يقول الدليل التوجيهي ما يفعله الأمر بدلاً من تنفيذه.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> لإيقاف الكلام، ومرة أخرى لتفعيله. في هذا الدرس، يقول الدليل التوجيهي ما يفعله الأمر بدلاً من تنفيذه.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">أوامر مفيدة</string>
     <string name="sandfly_tutorial_contents">المحتويات</string>
     <string name="sandfly_tutorial_contents_intro">الدروس بالترتيب. يمكن فتح كل درس على حدة.</string>
-    <string name="sandfly_tutorial_continuous_intro">يمكن لـ SandFly القراءة من العنصر الذي عليه التركيز حتى نهاية الشاشة بدون تمرير. يؤدي لمس الشاشة إلى إيقاف القراءة.</string>
+    <string name="sandfly_tutorial_continuous_intro">يمكن لـ Shnikrider القراءة من العنصر الذي عليه التركيز حتى نهاية الشاشة بدون تمرير. يؤدي لمس الشاشة إلى إيقاف القراءة.</string>
     <string name="sandfly_tutorial_continuous_move">انتقِل إلى السطر الأول من الوصفة.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> للقراءة من العنصر الذي عليه التركيز.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> لفتح قائمة SandFly، ثم اختر «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>».</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> لفتح قائمة Shnikrider، ثم اختر «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>».</string>
     <string name="sandfly_tutorial_continuous_title">القراءة المتواصلة</string>
     <string name="sandfly_tutorial_details">التفاصيل</string>
     <string name="sandfly_tutorial_details_shown">طاولة لشخصين في الساعة 7 مساءً، بجانب النافذة.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>، الدرس <xliff:g id="number" example="3">%2$d</xliff:g> من <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">العنصر <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> لإغلاق القائمة.</string>
-    <string name="sandfly_tutorial_menu_intro">تحتوي قائمة SandFly على أوامر للعنصر الذي عليه التركيز وللشاشة الحالية.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> لفتح قائمة SandFly. مرِّر بين أوامرها. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> لإغلاق القائمة.</string>
-    <string name="sandfly_tutorial_menu_title">قائمة SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">تحتوي قائمة Shnikrider على أوامر للعنصر الذي عليه التركيز وللشاشة الحالية.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> لفتح قائمة Shnikrider. مرِّر بين أوامرها. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> لإغلاق القائمة.</string>
+    <string name="sandfly_tutorial_menu_title">قائمة Shnikrider</string>
     <string name="sandfly_tutorial_message">رسالة من سامي: غداء عند الظهر؟</string>
     <string name="sandfly_tutorial_message_archive">أرشفة</string>
     <string name="sandfly_tutorial_message_delete">حذف</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">قمر</string>
     <string name="sandfly_tutorial_tile_star">نجمة</string>
     <string name="sandfly_tutorial_tile_sun">شمس</string>
-    <string name="sandfly_tutorial_title">الدليل التوجيهي عن SandFly</string>
+    <string name="sandfly_tutorial_title">الدليل التوجيهي عن Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">احذف الحرف الأخير باستخدام مفتاح الحذف في لوحة المفاتيح.</string>
     <string name="sandfly_tutorial_typing_intro">يؤدي تفعيل حقل نص إلى فتح لوحة المفاتيح. المس مفتاحًا لسماعه، وارفع إصبعك لكتابته.</string>
     <string name="sandfly_tutorial_typing_open">انتقِل إلى الحقل «<xliff:g id="field" example="Name">%2$s</xliff:g>». <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> لبدء الكتابة.</string>
     <string name="sandfly_tutorial_typing_title">الكتابة</string>
     <string name="sandfly_tutorial_typing_type">اكتب الكلمة «<xliff:g id="word" example="cat">%1$s</xliff:g>».</string>
     <string name="sandfly_tutorial_typing_word">قط</string>
-    <string name="sandfly_tutorial_welcome_intro">يعلّم هذا الدليل التوجيهي إيماءات SandFly. يقدّم كل درس تعليمة، وينتظر حتى تنفّذها بإيماءاتك، ثم يقدّم التعليمة التالية. التعليمة هي أول عنصر بعد اسم الدرس. تعرض «المحتويات» كل الدروس، ويُفتح الدليل التوجيهي مرة أخرى على الدرس الذي توقّفت عنده.</string>
+    <string name="sandfly_tutorial_welcome_intro">يعلّم هذا الدليل التوجيهي إيماءات Shnikrider. يقدّم كل درس تعليمة، وينتظر حتى تنفّذها بإيماءاتك، ثم يقدّم التعليمة التالية. التعليمة هي أول عنصر بعد اسم الدرس. تعرض «المحتويات» كل الدروس، ويُفتح الدليل التوجيهي مرة أخرى على الدرس الذي توقّفت عنده.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> في أي مكان على الشاشة للبدء.</string>
     <string name="sandfly_tutorial_welcome_title">مرحبًا</string>
 </resources>

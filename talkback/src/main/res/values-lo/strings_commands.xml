@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> ໃຊ້ສຳລັບ <xliff:g id="old_command" example="Read from top">%2$s</xliff:g> ຢູ່. ໃຊ້ທ່າທາງນີ້ສຳລັບ <xliff:g id="new_command" example="Describe image">%3$s</xliff:g> ແທນບໍ?</string>
     <string name="commands_category_activation">ການເປີດນຳໃຊ້</string>
     <string name="commands_category_media">ມີເດຍ ແລະ ລະດັບສຽງ</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">ການເລື່ອນ</string>
     <string name="commands_category_speech">ການເວົ້າ</string>
     <string name="commands_category_tables">ຕາຕະລາງ</string>
     <string name="commands_category_web">ເວັບ</string>
     <string name="item_list_current">ປັດຈຸບັນ</string>
     <string name="item_list_not_in_reading_controls">ບໍ່ຢູ່ໃນຕົວຄວບຄຸມການອ່ານ</string>
-    <string name="item_list_not_in_sandfly_menu">ບໍ່ຢູ່ໃນເມນູ SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">ບໍ່ຢູ່ໃນເມນູ Shnikrider</string>
     <string name="item_list_options">ຕົວເລືອກ</string>
     <string name="sounds_category_sounds">ສຽງ</string>
     <string name="sounds_category_vibration">ການສັ່ນ</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">ລຶບ <xliff:g id="name" example="AI">%1$s</xliff:g> ແລະ ທຸກຢ່າງໃນນັ້ນ?</string>
     <string name="menu_moved">ຍ້າຍໄປ <xliff:g id="place" example="AI">%1$s</xliff:g> ແລ້ວ</string>
     <string name="menu_reset">ຣີເຊັດເປັນຄ່າເລີ່ມຕົ້ນ</string>
-    <string name="menu_reset_confirm">ຣີເຊັດເມນູ SandFly ເປັນລາຍການ ແລະ ລຳດັບເລີ່ມຕົ້ນ?</string>
+    <string name="menu_reset_confirm">ຣີເຊັດເມນູ Shnikrider ເປັນລາຍການ ແລະ ລຳດັບເລີ່ມຕົ້ນ?</string>
     <string name="menu_assign">ທ່າທາງ ແລະ ປຸ່ມລັດແປ້ນພິມ</string>
 </resources>

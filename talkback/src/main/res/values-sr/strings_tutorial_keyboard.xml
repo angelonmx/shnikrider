@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">Водич за SandFly тастатуру</string>
+    <string name="sandfly_keyboard_tutorial_title">Водич за Shnikrider тастатуру</string>
     <string name="sandfly_keyboard_tutorial_no_key">„<xliff:g id="command" example="Следећа ставка">%1$s</xliff:g>“ нема тастерску пречицу. Доделите је у одељку „Команде“ или користите „Прескочи корак“.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Action">%1$s</xliff:g> двапут</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Лекција је завршена. <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> – почетак следеће лекције.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Лекција је завршена. <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> – завршавање водича.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Веб-странице</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">Овај водич учи SandFly тастерске пречице. Већина њих користи тастер за SandFly, <xliff:g id="key" example="Action">%1$s</xliff:g>, са другим тастерима. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl зауставља говор. Свака лекција даје упутство, чека да притиснете тастере које наводи, а затим даје следеће. Упутство је прва ставка после назива лекције. „Садржај“ наводи све лекције, а водич се поново отвара на лекцији на којој сте стали.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">Овај водич учи Shnikrider тастерске пречице. Већина њих користи тастер за Shnikrider, <xliff:g id="key" example="Action">%1$s</xliff:g>, са другим тастерима. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl зауставља говор. Свака лекција даје упутство, чека да притиснете тастере које наводи, а затим даје следеће. Упутство је прва ставка после назива лекције. „Садржај“ наводи све лекције, а водич се поново отвара на лекцији на којој сте стали.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Тастер Meta је тастер Windows, поред левог тастера Alt. На Apple тастатурама то је тастер Command, поред размакнице.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start"><xliff:g id="keys" example="Action + Space">%1$s</xliff:g> – почетак.</string>
 
@@ -26,7 +26,7 @@
     <string name="sandfly_keyboard_tutorial_characters">Промените контролу читања на „<xliff:g id="reading_control" example="Знакови">%2$s</xliff:g>“. <xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g> – померање за један знак.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump"><xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g> – прелазак на следећи наслов. Пређите на „<xliff:g id="heading" example="Викенд">%2$s</xliff:g>“.</string>
 
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly може да чита од ставке у фокусу до краја екрана. Ctrl зауставља читање.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Shnikrider може да чита од ставке у фокусу до краја екрана. Ctrl зауставља читање.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read"><xliff:g id="keys" example="Action + Ctrl + R">%1$s</xliff:g> – читање од ставке у фокусу.</string>
 
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Листе приказују само део ставки одједном. Кретање после последње приказане ставке помера листу.</string>
@@ -45,15 +45,15 @@
     <string name="sandfly_keyboard_tutorial_system_overview"><xliff:g id="keys" example="Action + Tab">%1$s</xliff:g> – приказ недавних апликација. Alt + Tab прелази између апликација.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications"><xliff:g id="keys" example="Action + N">%1$s</xliff:g> – отварање обавештења.</string>
 
-    <string name="sandfly_keyboard_tutorial_menu_open"><xliff:g id="keys" example="Action + Ctrl + M">%1$s</xliff:g> – отварање SandFly менија. Прођите кроз његове команде. Esc затвара мени.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open"><xliff:g id="keys" example="Action + Ctrl + M">%1$s</xliff:g> – отварање Shnikrider менија. Прођите кроз његове команде. Esc затвара мени.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Esc – затварање менија.</string>
 
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Листа тастерских пречица</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly наводи сваку тастерску пречицу са њеном командом.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Shnikrider наводи сваку тастерску пречицу са њеном командом.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open"><xliff:g id="keys" example="Action + Shift + /">%1$s</xliff:g> – отварање листе. Esc је затвара.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Esc – затварање листе.</string>
 
-    <string name="sandfly_keyboard_tutorial_commands_copy"><xliff:g id="keys" example="Action + Ctrl + C">%1$s</xliff:g> – копирање последњег текста који је SandFly изговорио у привремену меморију.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy"><xliff:g id="keys" example="Action + Ctrl + C">%1$s</xliff:g> – копирање последњег текста који је Shnikrider изговорио у привремену меморију.</string>
     <string name="sandfly_keyboard_tutorial_commands_search"><xliff:g id="keys" example="Action + Ctrl + /">%1$s</xliff:g> – претрага текста на екрану. У овој лекцији водич уместо тога каже шта команда ради.</string>
 
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Режим прегледања</string>

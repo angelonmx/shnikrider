@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Окуу</string>
     <string name="sandfly_tutorial_choose_reading_control">Окууну башкаруу элементин өзгөртүү үчүн <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> же <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> жаңсоосун аткарыңыз. <xliff:g id="reading_control" example="Words">%3$s</xliff:g> тандаңыз.</string>
     <string name="sandfly_tutorial_close">Үйрөткүчтү жабуу</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> жаңсоосу SandFly акыркы айткан текстти алмашуу буферине көчүрөт.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> жаңсоосу Shnikrider акыркы айткан текстти алмашуу буферине көчүрөт.</string>
     <string name="sandfly_tutorial_commands_intro">Бул командалар ар бир экранда иштейт.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> жаңсоосу экрандан текст издейт. Бул сабакта үйрөткүч аны аткаруунун ордуна эмне кыларын айтат.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> жаңсоосу кепти өчүрөт, кайра аткарылса күйгүзөт. Бул сабакта үйрөткүч аны аткаруунун ордуна эмне кыларын айтат.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Пайдалуу командалар</string>
     <string name="sandfly_tutorial_contents">Мазмуну</string>
     <string name="sandfly_tutorial_contents_intro">Сабактар ирети менен. Ар бирин өзүнчө ачса болот.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly сүрбөй эле тандалган нерседен экрандын аягына чейин окуй алат. Экранга тийүү окууну токтотот.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider сүрбөй эле тандалган нерседен экрандын аягына чейин окуй алат. Экранга тийүү окууну токтотот.</string>
     <string name="sandfly_tutorial_continuous_move">Рецепттин биринчи сабына өтүңүз.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> жаңсоосу менен тандалган нерседен баштап окуңуз.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> жаңсоосу менен SandFly менюсун ачып, <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> командасын тандаңыз.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> жаңсоосу менен Shnikrider менюсун ачып, <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> командасын тандаңыз.</string>
     <string name="sandfly_tutorial_continuous_title">Үзгүлтүксүз окуу</string>
     <string name="sandfly_tutorial_details">Чоо-жайы</string>
     <string name="sandfly_tutorial_details_shown">Саат 19:00гө 2 кишилик үстөл, терезенин жанында.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, сабак <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Нерсе <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> жаңсоосу менен менюну жабыңыз.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly менюсунда тандалган нерсе жана учурдагы экран үчүн командалар бар.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> жаңсоосу менен SandFly менюсун ачыңыз. Анын командаларын сүрүп карап чыгыңыз. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> жаңсоосу менюну жабат.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly менюсу</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider менюсунда тандалган нерсе жана учурдагы экран үчүн командалар бар.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> жаңсоосу менен Shnikrider менюсун ачыңыз. Анын командаларын сүрүп карап чыгыңыз. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> жаңсоосу менюну жабат.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider менюсу</string>
     <string name="sandfly_tutorial_message">Сэмден билдирүү: Түштө тамактанабызбы?</string>
     <string name="sandfly_tutorial_message_archive">Архивдөө</string>
     <string name="sandfly_tutorial_message_delete">Өчүрүү</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Ай</string>
     <string name="sandfly_tutorial_tile_star">Жылдыз</string>
     <string name="sandfly_tutorial_tile_sun">Күн</string>
-    <string name="sandfly_tutorial_title">SandFly үйрөткүчү</string>
+    <string name="sandfly_tutorial_title">Shnikrider үйрөткүчү</string>
     <string name="sandfly_tutorial_typing_delete">Акыркы тамганы баскычтоптун Өчүрүү баскычы менен өчүрүңүз.</string>
     <string name="sandfly_tutorial_typing_intro">Текст талаасын иштетүү баскычтопту ачат. Баскычты угуу үчүн ага тийиңиз, терүү үчүн манжаңызды көтөрүңүз.</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> талаасына өтүңүз. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> жаңсоосу менен терүүнү баштаңыз.</string>
     <string name="sandfly_tutorial_typing_title">Терүү</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> сөзүн териңиз.</string>
     <string name="sandfly_tutorial_typing_word">мышык</string>
-    <string name="sandfly_tutorial_welcome_intro">Бул үйрөткүч SandFly\'дын жаңсоолорун үйрөтөт. Ар бир сабак көрсөтмө берет, сиз аны өз жаңсоолоруңуз менен аткарганыңызды күтөт, андан кийин кийинкисин берет. Көрсөтмө – сабактын аталышынан кийинки биринчи нерсе. «Мазмуну» бардык сабактарды көрсөтөт, ал эми үйрөткүч сиз токтогон сабактан кайра ачылат.</string>
+    <string name="sandfly_tutorial_welcome_intro">Бул үйрөткүч Shnikrider\'дын жаңсоолорун үйрөтөт. Ар бир сабак көрсөтмө берет, сиз аны өз жаңсоолоруңуз менен аткарганыңызды күтөт, андан кийин кийинкисин берет. Көрсөтмө – сабактын аталышынан кийинки биринчи нерсе. «Мазмуну» бардык сабактарды көрсөтөт, ал эми үйрөткүч сиз токтогон сабактан кайра ачылат.</string>
     <string name="sandfly_tutorial_welcome_start">Баштоо үчүн экрандын каалаган жеринде <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> жаңсоосун аткарыңыз.</string>
     <string name="sandfly_tutorial_welcome_title">Кош келиңиз</string>
 </resources>

@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Lukeminen</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> tai <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>: vaihda lukuasetusta. Valitse <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Sulje opetusohjelma</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: kopioi SandFlyn viimeksi sanoma teksti leikepöydälle.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: kopioi Shnikridern viimeksi sanoma teksti leikepöydälle.</string>
     <string name="sandfly_tutorial_commands_intro">Nämä komennot toimivat kaikilla näytöillä.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>: hae tekstiä näytöltä. Tällä oppitunnilla opetusohjelma kertoo sen sijaan, mitä komento tekee.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>: laita puhe pois päältä ja uudelleen tehtynä päälle. Tällä oppitunnilla opetusohjelma kertoo sen sijaan, mitä komento tekee.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Hyödyllisiä komentoja</string>
     <string name="sandfly_tutorial_contents">Sisältö</string>
     <string name="sandfly_tutorial_contents_intro">Oppitunnit järjestyksessä. Jokaisen voi avata erikseen.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly voi lukea korostetusta kohteesta näytön loppuun ilman pyyhkäisyjä. Näytön koskettaminen lopettaa lukemisen.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider voi lukea korostetusta kohteesta näytön loppuun ilman pyyhkäisyjä. Näytön koskettaminen lopettaa lukemisen.</string>
     <string name="sandfly_tutorial_continuous_move">Siirry reseptin ensimmäiselle riville.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>: lue korostetusta kohteesta alkaen.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: avaa SandFly-valikko ja valitse sitten <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: avaa Shnikrider-valikko ja valitse sitten <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Jatkuva lukeminen</string>
     <string name="sandfly_tutorial_details">Tiedot</string>
     <string name="sandfly_tutorial_details_shown">Pöytä kahdelle klo 19, ikkunan vieressä.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, oppitunti <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Kohde <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>: sulje valikko.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly-valikossa on komentoja korostetulle kohteelle ja nykyiselle näytölle.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: avaa SandFly-valikko. Pyyhkäise sen komentojen läpi. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> sulkee valikon.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly-valikko</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider-valikossa on komentoja korostetulle kohteelle ja nykyiselle näytölle.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: avaa Shnikrider-valikko. Pyyhkäise sen komentojen läpi. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> sulkee valikon.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider-valikko</string>
     <string name="sandfly_tutorial_message">Viesti Samilta: Lounas keskipäivällä?</string>
     <string name="sandfly_tutorial_message_archive">Arkistoi</string>
     <string name="sandfly_tutorial_message_delete">Poista</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Kuu</string>
     <string name="sandfly_tutorial_tile_star">Tähti</string>
     <string name="sandfly_tutorial_tile_sun">Aurinko</string>
-    <string name="sandfly_tutorial_title">SandFly-opetusohjelma</string>
+    <string name="sandfly_tutorial_title">Shnikrider-opetusohjelma</string>
     <string name="sandfly_tutorial_typing_delete">Poista viimeinen kirjain näppäimistön poistonäppäimellä.</string>
     <string name="sandfly_tutorial_typing_intro">Tekstikentän aktivointi avaa näppäimistön. Kosketa näppäintä kuullaksesi sen ja kirjoita se nostamalla sormi.</string>
     <string name="sandfly_tutorial_typing_open">Siirry kenttään <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>: aloita kirjoittaminen.</string>
     <string name="sandfly_tutorial_typing_title">Kirjoittaminen</string>
     <string name="sandfly_tutorial_typing_type">Kirjoita sana <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">kissa</string>
-    <string name="sandfly_tutorial_welcome_intro">Tämä opetusohjelma opettaa SandFlyn eleet. Jokainen oppitunti antaa ohjeen, odottaa, kunnes olet tehnyt sen omilla eleilläsi, ja antaa sitten seuraavan. Ohje on ensimmäinen kohde oppitunnin nimen jälkeen. Sisältö luettelee kaikki oppitunnit, ja opetusohjelma avautuu uudelleen siihen oppituntiin, jossa olit.</string>
+    <string name="sandfly_tutorial_welcome_intro">Tämä opetusohjelma opettaa Shnikridern eleet. Jokainen oppitunti antaa ohjeen, odottaa, kunnes olet tehnyt sen omilla eleilläsi, ja antaa sitten seuraavan. Ohje on ensimmäinen kohde oppitunnin nimen jälkeen. Sisältö luettelee kaikki oppitunnit, ja opetusohjelma avautuu uudelleen siihen oppituntiin, jossa olit.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> missä tahansa näytöllä: aloita.</string>
     <string name="sandfly_tutorial_welcome_title">Tervetuloa</string>
 </resources>

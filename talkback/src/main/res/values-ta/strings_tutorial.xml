@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">வாசித்தல்</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> அல்லது <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> மூலம் வாசிப்புக் கட்டுப்பாட்டை மாற்றவும். <xliff:g id="reading_control" example="Words">%3$s</xliff:g> என்பதைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="sandfly_tutorial_close">பயிற்சியை மூடு</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> மூலம் SandFly கடைசியாகச் சொன்ன உரையைக் கிளிப்போர்டுக்கு நகலெடுக்கலாம்.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> மூலம் Shnikrider கடைசியாகச் சொன்ன உரையைக் கிளிப்போர்டுக்கு நகலெடுக்கலாம்.</string>
     <string name="sandfly_tutorial_commands_intro">இந்தக் கட்டளைகள் எல்லாத் திரைகளிலும் வேலை செய்யும்.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> மூலம் திரையில் உரையைத் தேடலாம். இந்தப் பாடத்தில், அதைச் செய்வதற்குப் பதிலாக அது என்ன செய்யும் என்று பயிற்சி சொல்லும்.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> மூலம் பேச்சை முடக்கலாம், மீண்டும் செய்தால் இயக்கலாம். இந்தப் பாடத்தில், அதைச் செய்வதற்குப் பதிலாக அது என்ன செய்யும் என்று பயிற்சி சொல்லும்.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">பயனுள்ள கட்டளைகள்</string>
     <string name="sandfly_tutorial_contents">உள்ளடக்கம்</string>
     <string name="sandfly_tutorial_contents_intro">பாடங்கள், வரிசைப்படி. ஒவ்வொன்றையும் தனியாகத் திறக்கலாம்.</string>
-    <string name="sandfly_tutorial_continuous_intro">ஸ்வைப் செய்யாமலேயே ஃபோகஸ் செய்த உருப்படியிலிருந்து திரையின் இறுதி வரை SandFly வாசிக்கும். திரையைத் தொட்டால் வாசிப்பு நிற்கும்.</string>
+    <string name="sandfly_tutorial_continuous_intro">ஸ்வைப் செய்யாமலேயே ஃபோகஸ் செய்த உருப்படியிலிருந்து திரையின் இறுதி வரை Shnikrider வாசிக்கும். திரையைத் தொட்டால் வாசிப்பு நிற்கும்.</string>
     <string name="sandfly_tutorial_continuous_move">சமையல் குறிப்பின் முதல் வரிக்குச் செல்லவும்.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> மூலம் ஃபோகஸ் செய்த உருப்படியிலிருந்து வாசிக்கவும்.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> மூலம் SandFly மெனுவைத் திறந்து, <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> என்பதைத் தேர்ந்தெடுக்கவும்.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> மூலம் Shnikrider மெனுவைத் திறந்து, <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> என்பதைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="sandfly_tutorial_continuous_title">தொடர்ந்து வாசித்தல்</string>
     <string name="sandfly_tutorial_details">விவரங்கள்</string>
     <string name="sandfly_tutorial_details_shown">2 பேருக்கான மேசை, இரவு 7 மணி, ஜன்னல் அருகே.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, பாடம் <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">உருப்படி <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> மூலம் மெனுவை மூடவும்.</string>
-    <string name="sandfly_tutorial_menu_intro">ஃபோகஸ் செய்த உருப்படிக்கும் தற்போதைய திரைக்குமான கட்டளைகள் SandFly மெனுவில் உள்ளன.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> மூலம் SandFly மெனுவைத் திறக்கவும். அதன் கட்டளைகளுக்கு இடையே ஸ்வைப் செய்யவும். <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> மெனுவை மூடும்.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly மெனு</string>
+    <string name="sandfly_tutorial_menu_intro">ஃபோகஸ் செய்த உருப்படிக்கும் தற்போதைய திரைக்குமான கட்டளைகள் Shnikrider மெனுவில் உள்ளன.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> மூலம் Shnikrider மெனுவைத் திறக்கவும். அதன் கட்டளைகளுக்கு இடையே ஸ்வைப் செய்யவும். <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> மெனுவை மூடும்.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider மெனு</string>
     <string name="sandfly_tutorial_message">சாமிடமிருந்து மெசேஜ்: மதியம் 12 மணிக்குச் சாப்பாடு?</string>
     <string name="sandfly_tutorial_message_archive">காப்பகப்படுத்து</string>
     <string name="sandfly_tutorial_message_delete">நீக்கு</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">நிலா</string>
     <string name="sandfly_tutorial_tile_star">நட்சத்திரம்</string>
     <string name="sandfly_tutorial_tile_sun">சூரியன்</string>
-    <string name="sandfly_tutorial_title">SandFly பயிற்சி</string>
+    <string name="sandfly_tutorial_title">Shnikrider பயிற்சி</string>
     <string name="sandfly_tutorial_typing_delete">கீபோர்டின் நீக்கு விசை மூலம் கடைசி எழுத்தை நீக்கவும்.</string>
     <string name="sandfly_tutorial_typing_intro">உரைப் புலத்தைச் செயல்படுத்தினால் கீபோர்டு திறக்கும். விசையைக் கேட்க அதைத் தொடவும், டைப் செய்ய விரலை எடுக்கவும்.</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> புலத்திற்குச் செல்லவும். <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> மூலம் டைப் செய்யத் தொடங்கவும்.</string>
     <string name="sandfly_tutorial_typing_title">டைப் செய்தல்</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> என்ற சொல்லை டைப் செய்யவும்.</string>
     <string name="sandfly_tutorial_typing_word">பால்</string>
-    <string name="sandfly_tutorial_welcome_intro">இந்தப் பயிற்சி SandFly-இன் சைகைகளைக் கற்பிக்கிறது. ஒவ்வொரு பாடமும் ஒரு வழிமுறையைத் தரும், நீங்கள் உங்கள் சைகைகள் மூலம் அதைச் செய்யும் வரை காத்திருக்கும், பிறகு அடுத்ததைத் தரும். வழிமுறை என்பது பாடத்தின் பெயருக்குப் பிறகு உள்ள முதல் உருப்படி. “உள்ளடக்கம்” எல்லாப் பாடங்களையும் பட்டியலிடும், நீங்கள் இருந்த பாடத்திலேயே பயிற்சி மீண்டும் திறக்கும்.</string>
+    <string name="sandfly_tutorial_welcome_intro">இந்தப் பயிற்சி Shnikrider-இன் சைகைகளைக் கற்பிக்கிறது. ஒவ்வொரு பாடமும் ஒரு வழிமுறையைத் தரும், நீங்கள் உங்கள் சைகைகள் மூலம் அதைச் செய்யும் வரை காத்திருக்கும், பிறகு அடுத்ததைத் தரும். வழிமுறை என்பது பாடத்தின் பெயருக்குப் பிறகு உள்ள முதல் உருப்படி. “உள்ளடக்கம்” எல்லாப் பாடங்களையும் பட்டியலிடும், நீங்கள் இருந்த பாடத்திலேயே பயிற்சி மீண்டும் திறக்கும்.</string>
     <string name="sandfly_tutorial_welcome_start">திரையில் எங்கேனும் <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> மூலம் தொடங்கவும்.</string>
     <string name="sandfly_tutorial_welcome_title">வரவேற்கிறோம்</string>
 </resources>

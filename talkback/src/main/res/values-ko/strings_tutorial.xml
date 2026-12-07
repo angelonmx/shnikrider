@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">읽기</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> 또는 <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> 동작으로 읽기 제어 설정을 변경합니다. ‘<xliff:g id="reading_control" example="Words">%3$s</xliff:g>’을(를) 선택하세요.</string>
     <string name="sandfly_tutorial_close">튜토리얼 닫기</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> 동작을 하면 SandFly가 마지막으로 말한 텍스트가 클립보드에 복사됩니다.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> 동작을 하면 Shnikrider가 마지막으로 말한 텍스트가 클립보드에 복사됩니다.</string>
     <string name="sandfly_tutorial_commands_intro">이 명령은 모든 화면에서 작동합니다.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> 동작을 하면 화면에서 텍스트를 검색합니다. 이 레슨에서는 실행하는 대신 튜토리얼이 그 기능을 알려 줍니다.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> 동작을 하면 음성이 꺼지고, 다시 하면 켜집니다. 이 레슨에서는 실행하는 대신 튜토리얼이 그 기능을 알려 줍니다.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">유용한 명령</string>
     <string name="sandfly_tutorial_contents">목차</string>
     <string name="sandfly_tutorial_contents_intro">레슨이 순서대로 나열되어 있습니다. 각 레슨을 따로 열 수 있습니다.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly는 스와이프하지 않아도 포커스가 있는 항목부터 화면 끝까지 읽을 수 있습니다. 화면을 터치하면 읽기가 중지됩니다.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider는 스와이프하지 않아도 포커스가 있는 항목부터 화면 끝까지 읽을 수 있습니다. 화면을 터치하면 읽기가 중지됩니다.</string>
     <string name="sandfly_tutorial_continuous_move">조리법의 첫 줄로 이동하세요.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> 동작을 하면 포커스가 있는 항목부터 읽습니다.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> 동작으로 SandFly 메뉴를 연 다음 ‘<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>’을(를) 선택하세요.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> 동작으로 Shnikrider 메뉴를 연 다음 ‘<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>’을(를) 선택하세요.</string>
     <string name="sandfly_tutorial_continuous_title">연속으로 읽기</string>
     <string name="sandfly_tutorial_details">세부정보</string>
     <string name="sandfly_tutorial_details_shown">오후 7시, 2인석, 창가 자리.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, 레슨 <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">항목 <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> 동작을 하면 메뉴가 닫힙니다.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly 메뉴에는 포커스가 있는 항목과 현재 화면에 사용할 수 있는 명령이 있습니다.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> 동작을 하면 SandFly 메뉴가 열립니다. 스와이프하여 명령을 탐색하세요. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> 동작을 하면 메뉴가 닫힙니다.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly 메뉴</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider 메뉴에는 포커스가 있는 항목과 현재 화면에 사용할 수 있는 명령이 있습니다.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> 동작을 하면 Shnikrider 메뉴가 열립니다. 스와이프하여 명령을 탐색하세요. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> 동작을 하면 메뉴가 닫힙니다.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider 메뉴</string>
     <string name="sandfly_tutorial_message">Sam의 메시지: 정오에 점심 어때?</string>
     <string name="sandfly_tutorial_message_archive">보관처리</string>
     <string name="sandfly_tutorial_message_delete">삭제</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">달</string>
     <string name="sandfly_tutorial_tile_star">별</string>
     <string name="sandfly_tutorial_tile_sun">해</string>
-    <string name="sandfly_tutorial_title">SandFly 튜토리얼</string>
+    <string name="sandfly_tutorial_title">Shnikrider 튜토리얼</string>
     <string name="sandfly_tutorial_typing_delete">키보드의 삭제 키로 마지막 글자를 삭제하세요.</string>
     <string name="sandfly_tutorial_typing_intro">텍스트 입력란을 활성화하면 키보드가 열립니다. 키를 터치하면 키 이름을 읽어 주고, 손가락을 떼면 입력됩니다.</string>
     <string name="sandfly_tutorial_typing_open">‘<xliff:g id="field" example="Name">%2$s</xliff:g>’ 입력란으로 이동하세요. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> 동작을 하면 입력을 시작합니다.</string>
     <string name="sandfly_tutorial_typing_title">입력</string>
     <string name="sandfly_tutorial_typing_type">‘<xliff:g id="word" example="cat">%1$s</xliff:g>’을(를) 입력하세요.</string>
     <string name="sandfly_tutorial_typing_word">나무</string>
-    <string name="sandfly_tutorial_welcome_intro">이 튜토리얼에서는 SandFly의 동작을 배웁니다. 각 레슨은 안내를 제공하고, 직접 동작을 수행할 때까지 기다린 다음 다음 안내를 제공합니다. 안내는 레슨 이름 다음의 첫 번째 항목입니다. 목차에는 모든 레슨이 있으며, 튜토리얼은 마지막으로 진행한 레슨에서 다시 열립니다.</string>
+    <string name="sandfly_tutorial_welcome_intro">이 튜토리얼에서는 Shnikrider의 동작을 배웁니다. 각 레슨은 안내를 제공하고, 직접 동작을 수행할 때까지 기다린 다음 다음 안내를 제공합니다. 안내는 레슨 이름 다음의 첫 번째 항목입니다. 목차에는 모든 레슨이 있으며, 튜토리얼은 마지막으로 진행한 레슨에서 다시 열립니다.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> 동작을 하면 시작합니다. 화면 어디에서 해도 됩니다.</string>
     <string name="sandfly_tutorial_welcome_title">환영합니다</string>
 </resources>

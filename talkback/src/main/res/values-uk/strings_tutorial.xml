@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Читання</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> або <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> — змінити елемент керування читанням. Виберіть «<xliff:g id="reading_control" example="Words">%3$s</xliff:g>».</string>
     <string name="sandfly_tutorial_close">Закрити посібник</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> — скопіювати в буфер обміну останній текст, озвучений SandFly.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> — скопіювати в буфер обміну останній текст, озвучений Shnikrider.</string>
     <string name="sandfly_tutorial_commands_intro">Ці команди працюють на кожному екрані.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> — шукати текст на екрані. У цьому уроці посібник замість виконання озвучує, що робить команда.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> — вимкнути мовлення, ще раз — увімкнути його. У цьому уроці посібник замість виконання озвучує, що робить команда.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Корисні команди</string>
     <string name="sandfly_tutorial_contents">Зміст</string>
     <string name="sandfly_tutorial_contents_intro">Уроки по порядку. Кожен можна відкрити окремо.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly може читати від елемента у фокусі до кінця екрана без проведень пальцем. Дотик до екрана зупиняє читання.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider може читати від елемента у фокусі до кінця екрана без проведень пальцем. Дотик до екрана зупиняє читання.</string>
     <string name="sandfly_tutorial_continuous_move">Перейдіть до першого рядка рецепта.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> — читати від елемента у фокусі.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> — відкрити меню SandFly. Потім виберіть «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>».</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> — відкрити меню Shnikrider. Потім виберіть «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>».</string>
     <string name="sandfly_tutorial_continuous_title">Безперервне читання</string>
     <string name="sandfly_tutorial_details">Деталі</string>
     <string name="sandfly_tutorial_details_shown">Столик на 2 особи на 19:00, біля вікна.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, урок <xliff:g id="number" example="3">%2$d</xliff:g> з <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Елемент <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> — закрити меню.</string>
-    <string name="sandfly_tutorial_menu_intro">Меню SandFly містить команди для елемента у фокусі й поточного екрана.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> — відкрити меню SandFly. Переглядайте його команди проведеннями пальцем. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> — закрити меню.</string>
-    <string name="sandfly_tutorial_menu_title">Меню SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Меню Shnikrider містить команди для елемента у фокусі й поточного екрана.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> — відкрити меню Shnikrider. Переглядайте його команди проведеннями пальцем. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> — закрити меню.</string>
+    <string name="sandfly_tutorial_menu_title">Меню Shnikrider</string>
     <string name="sandfly_tutorial_message">Повідомлення від Сема: обідаємо опівдні?</string>
     <string name="sandfly_tutorial_message_archive">Архівувати</string>
     <string name="sandfly_tutorial_message_delete">Видалити</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Місяць</string>
     <string name="sandfly_tutorial_tile_star">Зірка</string>
     <string name="sandfly_tutorial_tile_sun">Сонце</string>
-    <string name="sandfly_tutorial_title">Навчальний посібник SandFly</string>
+    <string name="sandfly_tutorial_title">Навчальний посібник Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Видаліть останню літеру клавішею видалення на клавіатурі.</string>
     <string name="sandfly_tutorial_typing_intro">Активація текстового поля відкриває клавіатуру. Торкніться клавіші, щоб почути її, і підніміть палець, щоб ввести її.</string>
     <string name="sandfly_tutorial_typing_open">Перейдіть до поля «<xliff:g id="field" example="Name">%2$s</xliff:g>». <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> — почати введення.</string>
     <string name="sandfly_tutorial_typing_title">Введення тексту</string>
     <string name="sandfly_tutorial_typing_type">Введіть слово «<xliff:g id="word" example="cat">%1$s</xliff:g>».</string>
     <string name="sandfly_tutorial_typing_word">кіт</string>
-    <string name="sandfly_tutorial_welcome_intro">Цей посібник навчає жестів SandFly. Кожен урок дає інструкцію, чекає, доки ви виконаєте її своїми жестами, а потім дає наступну. Інструкція — перший елемент після назви уроку. «Зміст» містить усі уроки, а посібник знову відкривається на уроці, на якому ви зупинилися.</string>
+    <string name="sandfly_tutorial_welcome_intro">Цей посібник навчає жестів Shnikrider. Кожен урок дає інструкцію, чекає, доки ви виконаєте її своїми жестами, а потім дає наступну. Інструкція — перший елемент після назви уроку. «Зміст» містить усі уроки, а посібник знову відкривається на уроці, на якому ви зупинилися.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> будь-де на екрані — почати.</string>
     <string name="sandfly_tutorial_welcome_title">Вітаємо</string>
 </resources>

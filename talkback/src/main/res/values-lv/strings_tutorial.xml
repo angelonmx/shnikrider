@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Lasīšana</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> vai <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>: mainiet lasīšanas vadīklu. Izvēlieties <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Aizvērt mācības</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: kopējiet starpliktuvē tekstu, ko SandFly izrunāja pēdējo.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: kopējiet starpliktuvē tekstu, ko Shnikrider izrunāja pēdējo.</string>
     <string name="sandfly_tutorial_commands_intro">Šīs komandas darbojas jebkurā ekrānā.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>: meklējiet tekstu ekrānā. Šajā nodarbībā mācības tā vietā pasaka, ko komanda dara.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>: izslēdziet runu, atkārtoti — ieslēdziet. Šajā nodarbībā mācības tā vietā pasaka, ko komanda dara.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Noderīgas komandas</string>
     <string name="sandfly_tutorial_contents">Saturs</string>
     <string name="sandfly_tutorial_contents_intro">Nodarbības secībā. Katru var atvērt atsevišķi.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly var lasīt no vienuma ar fokusu līdz ekrāna beigām bez vilkšanas. Pieskaršanās ekrānam aptur lasīšanu.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider var lasīt no vienuma ar fokusu līdz ekrāna beigām bez vilkšanas. Pieskaršanās ekrānam aptur lasīšanu.</string>
     <string name="sandfly_tutorial_continuous_move">Pārejiet uz receptes pirmo rindiņu.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>: lasiet, sākot ar vienumu, kam ir fokuss.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: atveriet SandFly izvēlni, pēc tam izvēlieties <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: atveriet Shnikrider izvēlni, pēc tam izvēlieties <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Nepārtraukta lasīšana</string>
     <string name="sandfly_tutorial_details">Detalizēta informācija</string>
     <string name="sandfly_tutorial_details_shown">Galdiņš diviem plkst. 19.00 pie loga.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, <xliff:g id="number" example="3">%2$d</xliff:g>. nodarbība no <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Vienums <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>: aizveriet izvēlni.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly izvēlnē ir komandas vienumam ar fokusu un pašreizējam ekrānam.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: atveriet SandFly izvēlni. Velciet cauri tās komandām. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> aizver izvēlni.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly izvēlne</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider izvēlnē ir komandas vienumam ar fokusu un pašreizējam ekrānam.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: atveriet Shnikrider izvēlni. Velciet cauri tās komandām. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> aizver izvēlni.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider izvēlne</string>
     <string name="sandfly_tutorial_message">Ziņojums no Sema: pusdienas pusdienlaikā?</string>
     <string name="sandfly_tutorial_message_archive">Arhivēt</string>
     <string name="sandfly_tutorial_message_delete">Dzēst</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Mēness</string>
     <string name="sandfly_tutorial_tile_star">Zvaigzne</string>
     <string name="sandfly_tutorial_tile_sun">Saule</string>
-    <string name="sandfly_tutorial_title">SandFly pamācība</string>
+    <string name="sandfly_tutorial_title">Shnikrider pamācība</string>
     <string name="sandfly_tutorial_typing_delete">Izdzēsiet pēdējo burtu ar tastatūras taustiņu Dzēst.</string>
     <string name="sandfly_tutorial_typing_intro">Aktivizējot teksta lauku, tiek atvērta tastatūra. Pieskarieties taustiņam, lai to dzirdētu, un paceliet pirkstu, lai to ierakstītu.</string>
     <string name="sandfly_tutorial_typing_open">Pārejiet uz lauku <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>: sāciet rakstīt.</string>
     <string name="sandfly_tutorial_typing_title">Rakstīšana</string>
     <string name="sandfly_tutorial_typing_type">Ierakstiet vārdu <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">kaķis</string>
-    <string name="sandfly_tutorial_welcome_intro">Šīs mācības iemāca SandFly žestus. Katra nodarbība dod norādījumu, gaida, līdz jūs to izpildāt ar saviem žestiem, un tad dod nākamo. Norādījums ir pirmais vienums pēc nodarbības nosaukuma. Saturs uzskaita visas nodarbības, un mācības atkal atveras nodarbībā, kurā bijāt.</string>
+    <string name="sandfly_tutorial_welcome_intro">Šīs mācības iemāca Shnikrider žestus. Katra nodarbība dod norādījumu, gaida, līdz jūs to izpildāt ar saviem žestiem, un tad dod nākamo. Norādījums ir pirmais vienums pēc nodarbības nosaukuma. Saturs uzskaita visas nodarbības, un mācības atkal atveras nodarbībā, kurā bijāt.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> jebkurā ekrāna vietā: sāciet.</string>
     <string name="sandfly_tutorial_welcome_title">Laipni lūdzam!</string>
 </resources>

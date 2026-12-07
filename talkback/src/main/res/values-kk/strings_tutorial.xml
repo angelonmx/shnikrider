@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Оқу</string>
     <string name="sandfly_tutorial_choose_reading_control">Оқуды басқару элементін өзгерту үшін <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> не <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> қимылын жасаңыз. <xliff:g id="reading_control" example="Words">%3$s</xliff:g> таңдаңыз.</string>
     <string name="sandfly_tutorial_close">Оқулықты жабу</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> қимылы SandFly соңғы айтқан мәтінді буферге көшіреді.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> қимылы Shnikrider соңғы айтқан мәтінді буферге көшіреді.</string>
     <string name="sandfly_tutorial_commands_intro">Бұл командалар әр экранда жұмыс істейді.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> қимылы экраннан мәтін іздейді. Бұл сабақта оқулық оны орындаудың орнына не істейтінін айтады.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> қимылы дыбыстауды өшіреді, қайта жасалса қосады. Бұл сабақта оқулық оны орындаудың орнына не істейтінін айтады.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Пайдалы командалар</string>
     <string name="sandfly_tutorial_contents">Мазмұн</string>
     <string name="sandfly_tutorial_contents_intro">Сабақтар ретімен. Әрқайсысын бөлек ашуға болады.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly сырғытпай-ақ ерекшеленген элементтен экранның соңына дейін оқи алады. Экранды түрту оқуды тоқтатады.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider сырғытпай-ақ ерекшеленген элементтен экранның соңына дейін оқи алады. Экранды түрту оқуды тоқтатады.</string>
     <string name="sandfly_tutorial_continuous_move">Рецепттің бірінші жолына өтіңіз.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> қимылымен ерекшеленген элементтен бастап оқыңыз.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> қимылымен SandFly мәзірін ашып, <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> командасын таңдаңыз.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> қимылымен Shnikrider мәзірін ашып, <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> командасын таңдаңыз.</string>
     <string name="sandfly_tutorial_continuous_title">Үздіксіз оқу</string>
     <string name="sandfly_tutorial_details">Мәліметтер</string>
     <string name="sandfly_tutorial_details_shown">Сағат 19:00-ге 2 адамдық үстел, терезе жанында.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, сабақ <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Элемент <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> қимылымен мәзірді жабыңыз.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly мәзірінде ерекшеленген элемент пен ағымдағы экранға арналған командалар бар.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> қимылымен SandFly мәзірін ашыңыз. Оның командаларын сырғытып қараңыз. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> қимылы мәзірді жабады.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly мәзірі</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider мәзірінде ерекшеленген элемент пен ағымдағы экранға арналған командалар бар.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> қимылымен Shnikrider мәзірін ашыңыз. Оның командаларын сырғытып қараңыз. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> қимылы мәзірді жабады.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider мәзірі</string>
     <string name="sandfly_tutorial_message">Сэмнен хабар: Түсте түскі ас ішеміз бе?</string>
     <string name="sandfly_tutorial_message_archive">Мұрағаттау</string>
     <string name="sandfly_tutorial_message_delete">Жою</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Ай</string>
     <string name="sandfly_tutorial_tile_star">Жұлдыз</string>
     <string name="sandfly_tutorial_tile_sun">Күн</string>
-    <string name="sandfly_tutorial_title">SandFly оқулығы</string>
+    <string name="sandfly_tutorial_title">Shnikrider оқулығы</string>
     <string name="sandfly_tutorial_typing_delete">Соңғы әріпті пернетақтаның Жою пернесімен өшіріңіз.</string>
     <string name="sandfly_tutorial_typing_intro">Мәтін өрісін іске қосу пернетақтаны ашады. Пернені есту үшін оны түртіңіз, теру үшін саусағыңызды көтеріңіз.</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> өрісіне өтіңіз. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> қимылымен теруді бастаңыз.</string>
     <string name="sandfly_tutorial_typing_title">Теру</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> сөзін теріңіз.</string>
     <string name="sandfly_tutorial_typing_word">мысық</string>
-    <string name="sandfly_tutorial_welcome_intro">Бұл оқулық SandFly қимылдарын үйретеді. Әр сабақ нұсқау береді, оны өз қимылдарыңызбен орындағанша күтеді, содан кейін келесісін береді. Нұсқау – сабақ атауынан кейінгі бірінші элемент. «Мазмұн» барлық сабақтарды көрсетеді, ал оқулық сіз тоқтаған сабақтан қайта ашылады.</string>
+    <string name="sandfly_tutorial_welcome_intro">Бұл оқулық Shnikrider қимылдарын үйретеді. Әр сабақ нұсқау береді, оны өз қимылдарыңызбен орындағанша күтеді, содан кейін келесісін береді. Нұсқау – сабақ атауынан кейінгі бірінші элемент. «Мазмұн» барлық сабақтарды көрсетеді, ал оқулық сіз тоқтаған сабақтан қайта ашылады.</string>
     <string name="sandfly_tutorial_welcome_start">Бастау үшін экранның кез келген жерінде <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> қимылын жасаңыз.</string>
     <string name="sandfly_tutorial_welcome_title">Қош келдіңіз</string>
 </resources>

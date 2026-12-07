@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <!-- Name of SandFly's interactive tutorial, and the heading of its list of lessons. [CHAR LIMIT=40] -->
-    <string name="sandfly_tutorial_title">SandFly tutorial</string>
+    <!-- Name of Shnikrider's interactive tutorial, and the heading of its list of lessons. [CHAR LIMIT=40] -->
+    <string name="sandfly_tutorial_title">Shnikrider tutorial</string>
     <!-- Heading of a tutorial lesson, such as "Moving between items, lesson 3 of 17". [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, lesson <xliff:g id="number" example="3">%2$d</xliff:g> of <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <!-- Instruction of a lesson with several steps, such as "Step 1 of 2: Swipe right to move to the next item." [CHAR LIMIT=NONE] -->
@@ -20,7 +20,7 @@
     <string name="sandfly_tutorial_back_in_lesson">Back doesn\'t leave a lesson. To choose another lesson, use Contents.</string>
     <!-- Said when a gesture whose action would leave the tutorial, such as Home, is made in a lesson, which takes it. [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_not_in_lesson"><xliff:g id="action" example="Home">%1$s</xliff:g> isn\'t done in a lesson. To leave the tutorial, use Close tutorial in Contents.</string>
-    <!-- Said when a gesture that turns speech or SandFly off is made in a lesson, which takes it, such as "Turn speech on or off isn't done in a lesson." [CHAR LIMIT=NONE] -->
+    <!-- Said when a gesture that turns speech or Shnikrider off is made in a lesson, which takes it, such as "Turn speech on or off isn't done in a lesson." [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_not_in_lesson_short"><xliff:g id="action" example="Turn speech on or off">%1$s</xliff:g> isn\'t done in a lesson.</string>
     <!-- Buttons at the bottom of a lesson. [CHAR LIMIT=30] -->
     <string name="sandfly_tutorial_contents">Contents</string>
@@ -47,7 +47,7 @@
 
     <!-- Lesson: Welcome. [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_welcome_title">Welcome</string>
-    <string name="sandfly_tutorial_welcome_intro">This tutorial teaches SandFly\'s gestures. Each lesson gives an instruction, waits until you have done it with your own gestures, then gives the next one. The instruction is the first item after the name of the lesson. Contents lists every lesson, and the tutorial reopens at the lesson you were on.</string>
+    <string name="sandfly_tutorial_welcome_intro">This tutorial teaches Shnikrider\'s gestures. Each lesson gives an instruction, waits until you have done it with your own gestures, then gives the next one. The instruction is the first item after the name of the lesson. Contents lists every lesson, and the tutorial reopens at the lesson you were on.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> anywhere on the screen to start.</string>
 
     <!-- Lesson: Exploring by touch. [CHAR LIMIT=NONE] -->
@@ -120,10 +120,10 @@
 
     <!-- Lesson: Reading continuously. [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_continuous_title">Reading continuously</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly can read from the focused item to the end of the screen without swiping. Touching the screen stops reading.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider can read from the focused item to the end of the screen without swiping. Touching the screen stops reading.</string>
     <string name="sandfly_tutorial_continuous_move">Move to the first line of the recipe.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> to read from the focused item.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> to open the SandFly menu, then choose <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> to open the Shnikrider menu, then choose <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <!-- Recipe read in the Reading continuously lesson, one line per item. [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_recipe_1">Pancakes: mix flour, eggs and milk into a smooth batter.</string>
     <string name="sandfly_tutorial_recipe_2">Heat a little butter in a frying pan.</string>
@@ -176,17 +176,17 @@
     <string name="sandfly_tutorial_system_overview"><xliff:g id="gesture" example="Swipe left then up">%1$s</xliff:g> to show recent apps.</string>
     <string name="sandfly_tutorial_system_notifications"><xliff:g id="gesture" example="Swipe right then down">%1$s</xliff:g> to open notifications.</string>
 
-    <!-- Lesson: SandFly menu. [CHAR LIMIT=NONE] -->
-    <string name="sandfly_tutorial_menu_title">SandFly menu</string>
-    <string name="sandfly_tutorial_menu_intro">The SandFly menu has commands for the focused item and the current screen.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> to open the SandFly menu. Swipe through its commands. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> closes the menu.</string>
+    <!-- Lesson: Shnikrider menu. [CHAR LIMIT=NONE] -->
+    <string name="sandfly_tutorial_menu_title">Shnikrider menu</string>
+    <string name="sandfly_tutorial_menu_intro">The Shnikrider menu has commands for the focused item and the current screen.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> to open the Shnikrider menu. Swipe through its commands. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> closes the menu.</string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> to close the menu.</string>
 
     <!-- Lesson: Useful commands. [CHAR LIMIT=NONE] -->
     <string name="sandfly_tutorial_commands_title">Useful commands</string>
     <string name="sandfly_tutorial_commands_intro">These commands work on every screen.</string>
     <string name="sandfly_tutorial_commands_status"><xliff:g id="gesture" example="Triple-tap with 2 fingers">%1$s</xliff:g> to hear the time, the battery level and other status.</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> to copy the last text SandFly spoke to the clipboard.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> to copy the last text Shnikrider spoke to the clipboard.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> to search for text on the screen. In this lesson, the tutorial says what it does instead.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> to turn speech off, and again to turn it on. In this lesson, the tutorial says what it does instead.</string>
 

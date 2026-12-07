@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFly-tastaturvejledning</string>
+    <string name="sandfly_keyboard_tutorial_title">Shnikrider-tastaturvejledning</string>
     <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Næste element">%1$s</xliff:g> har ingen tastaturgenvej. Tildel en under Kommandoer, eller brug Spring trin over.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Handling">%1$s</xliff:g> to gange</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Lektion fuldført. Tryk på <xliff:g id="keys" example="Meta + Mellemrum">%1$s</xliff:g> for at starte næste lektion.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Lektion fuldført. Tryk på <xliff:g id="keys" example="Meta + Mellemrum">%1$s</xliff:g> for at afslutte vejledningen.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Websider</string>
-    <string name="sandfly_keyboard_tutorial_welcome_intro">Denne vejledning lærer dig SandFlys tastaturgenveje. De fleste af dem bruger SandFly-tasten, <xliff:g id="key" example="Action">%1$s</xliff:g>, sammen med andre taster. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl stopper talen. Hver lektion giver en instruktion, venter, til du har trykket på de taster, den nævner, og giver derefter den næste. Instruktionen er det første element efter lektionens navn. Indhold viser alle lektioner, og vejledningen åbnes igen ved den lektion, du var i gang med.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">Denne vejledning lærer dig Shnikriders tastaturgenveje. De fleste af dem bruger Shnikrider-tasten, <xliff:g id="key" example="Action">%1$s</xliff:g>, sammen med andre taster. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl stopper talen. Hver lektion giver en instruktion, venter, til du har trykket på de taster, den nævner, og giver derefter den næste. Instruktionen er det første element efter lektionens navn. Indhold viser alle lektioner, og vejledningen åbnes igen ved den lektion, du var i gang med.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta-tasten er Windows-tasten ved siden af den venstre Alt-tast. På Apple-tastaturer er det Kommando-tasten ved siden af mellemrumstasten.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">Tryk på <xliff:g id="keys" example="Meta + Mellemrum">%1$s</xliff:g> for at starte.</string>
     <string name="sandfly_keyboard_tutorial_move_intro">Næste element og Forrige element flytter gennem elementerne på skærmen i læserækkefølge.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">Tryk på <xliff:g id="keys" example="Meta + Nedpil">%1$s</xliff:g> for at gå til næste ord. Flyt tre ord.</string>
     <string name="sandfly_keyboard_tutorial_characters">Skift indstillingen for oplæsning til <xliff:g id="reading_control" example="Tegn">%2$s</xliff:g>. Tryk på <xliff:g id="keys" example="Meta + Nedpil">%1$s</xliff:g> for at flytte ét tegn.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">Tryk på <xliff:g id="keys" example="Meta + Nedpil">%1$s</xliff:g> for at hoppe til næste overskrift. Hop til <xliff:g id="heading" example="Weekend">%2$s</xliff:g>.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly kan læse fra elementet i fokus til slutningen af skærmen. Ctrl stopper oplæsningen.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Shnikrider kan læse fra elementet i fokus til slutningen af skærmen. Ctrl stopper oplæsningen.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">Tryk på <xliff:g id="keys" example="Meta + Ctrl + R">%1$s</xliff:g> for at læse fra elementet i fokus.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Lister viser kun nogle af deres elementer ad gangen. Når du flytter forbi det sidste viste element, rulles listen.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">Tryk på <xliff:g id="keys" example="Meta + Højrepil">%1$s</xliff:g>, indtil du når <xliff:g id="item" example="Element 15">%2$s</xliff:g>.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">Tryk på <xliff:g id="keys" example="Meta + H">%1$s</xliff:g> for at gå til startskærmen.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">Tryk på <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g> for at vise seneste apps. Alt + Tab skifter mellem apps.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">Tryk på <xliff:g id="keys" example="Meta + N">%1$s</xliff:g> for at åbne notifikationer.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">Tryk på <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> for at åbne SandFly-menuen. Gå gennem dens kommandoer. Esc lukker menuen.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Tryk på <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> for at åbne Shnikrider-menuen. Gå gennem dens kommandoer. Esc lukker menuen.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Tryk på Esc for at lukke menuen.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Liste over tastaturgenveje</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly viser hver tastaturgenvej med dens kommando.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Shnikrider viser hver tastaturgenvej med dens kommando.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">Tryk på <xliff:g id="keys" example="Meta + Shift + /">%1$s</xliff:g> for at åbne listen. Esc lukker den.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Tryk på Esc for at lukke listen.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">Tryk på <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> for at kopiere den seneste tekst, SandFly læste op, til udklipsholderen.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Tryk på <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> for at kopiere den seneste tekst, Shnikrider læste op, til udklipsholderen.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">Tryk på <xliff:g id="keys" example="Meta + Ctrl + /">%1$s</xliff:g> for at søge efter tekst på skærmen. I denne lektion siger vejledningen i stedet, hvad den gør.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Browsertilstand</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">I browsertilstand hopper enkelte bogstaver til næste element af en bestemt type, f.eks. H for overskrifter, K for links og B for knapper. Shift sammen med bogstavet hopper tilbage. Browsertilstand slås fra, mens du skriver i et tekstfelt.</string>

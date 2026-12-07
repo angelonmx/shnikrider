@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Skaitymas</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> arba <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>: pakeiskite skaitymo valdiklį. Pasirinkite „<xliff:g id="reading_control" example="Words">%3$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_close">Uždaryti mokymo programą</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: nukopijuokite į iškarpinę paskutinį SandFly ištartą tekstą.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: nukopijuokite į iškarpinę paskutinį Shnikrider ištartą tekstą.</string>
     <string name="sandfly_tutorial_commands_intro">Šios komandos veikia bet kuriame ekrane.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>: ieškokite teksto ekrane. Šioje pamokoje mokymo programa vietoj to pasako, ką komanda daro.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>: išjunkite kalbą, dar kartą – įjunkite. Šioje pamokoje mokymo programa vietoj to pasako, ką komanda daro.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Naudingos komandos</string>
     <string name="sandfly_tutorial_contents">Turinys</string>
     <string name="sandfly_tutorial_contents_intro">Pamokos eilės tvarka. Kiekvieną galima atidaryti atskirai.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly gali skaityti nuo sufokusuoto elemento iki ekrano pabaigos be perbraukimų. Palietus ekraną, skaitymas sustabdomas.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider gali skaityti nuo sufokusuoto elemento iki ekrano pabaigos be perbraukimų. Palietus ekraną, skaitymas sustabdomas.</string>
     <string name="sandfly_tutorial_continuous_move">Pereikite prie pirmos recepto eilutės.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>: skaitykite nuo sufokusuoto elemento.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: atidarykite SandFly meniu, tada pasirinkite „<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>“.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: atidarykite Shnikrider meniu, tada pasirinkite „<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_continuous_title">Nepertraukiamas skaitymas</string>
     <string name="sandfly_tutorial_details">Išsami informacija</string>
     <string name="sandfly_tutorial_details_shown">Staliukas dviem 19 val., prie lango.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, pamoka <xliff:g id="number" example="3">%2$d</xliff:g> iš <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Elementas <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>: uždarykite meniu.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly meniu yra komandų sufokusuotam elementui ir dabartiniam ekranui.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: atidarykite SandFly meniu. Perbraukite per jo komandas. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> uždaro meniu.</string>
-    <string name="sandfly_tutorial_menu_title">„SandFly“ meniu</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider meniu yra komandų sufokusuotam elementui ir dabartiniam ekranui.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: atidarykite Shnikrider meniu. Perbraukite per jo komandas. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> uždaro meniu.</string>
+    <string name="sandfly_tutorial_menu_title">„Shnikrider“ meniu</string>
     <string name="sandfly_tutorial_message">Samo žinutė: pietūs vidurdienį?</string>
     <string name="sandfly_tutorial_message_archive">Archyvuoti</string>
     <string name="sandfly_tutorial_message_delete">Ištrinti</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Mėnulis</string>
     <string name="sandfly_tutorial_tile_star">Žvaigždė</string>
     <string name="sandfly_tutorial_tile_sun">Saulė</string>
-    <string name="sandfly_tutorial_title">SandFly mokymo programa</string>
+    <string name="sandfly_tutorial_title">Shnikrider mokymo programa</string>
     <string name="sandfly_tutorial_typing_delete">Ištrinkite paskutinę raidę klaviatūros klavišu „Ištrinti“.</string>
     <string name="sandfly_tutorial_typing_intro">Suaktyvinus teksto lauką, atidaroma klaviatūra. Palieskite klavišą, kad jį išgirstumėte, ir pakelkite pirštą, kad jį įvestumėte.</string>
     <string name="sandfly_tutorial_typing_open">Pereikite prie lauko „<xliff:g id="field" example="Name">%2$s</xliff:g>“. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>: pradėkite rašyti.</string>
     <string name="sandfly_tutorial_typing_title">Teksto įvedimas</string>
     <string name="sandfly_tutorial_typing_type">Įveskite žodį „<xliff:g id="word" example="cat">%1$s</xliff:g>“.</string>
     <string name="sandfly_tutorial_typing_word">katė</string>
-    <string name="sandfly_tutorial_welcome_intro">Ši mokymo programa moko SandFly gestų. Kiekviena pamoka pateikia nurodymą, laukia, kol jį atliksite savo gestais, tada pateikia kitą. Nurodymas yra pirmas elementas po pamokos pavadinimo. „Turinys“ pateikia visas pamokas, o mokymo programa vėl atidaroma toje pamokoje, kurioje buvote.</string>
+    <string name="sandfly_tutorial_welcome_intro">Ši mokymo programa moko Shnikrider gestų. Kiekviena pamoka pateikia nurodymą, laukia, kol jį atliksite savo gestais, tada pateikia kitą. Nurodymas yra pirmas elementas po pamokos pavadinimo. „Turinys“ pateikia visas pamokas, o mokymo programa vėl atidaroma toje pamokoje, kurioje buvote.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> bet kurioje ekrano vietoje: pradėkite.</string>
     <string name="sandfly_tutorial_welcome_title">Sveiki</string>
 </resources>

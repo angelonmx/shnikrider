@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> käivitab käsu <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. Kas kasutada seda hoopis käsu <xliff:g id="new_command" example="Describe image">%3$s</xliff:g> jaoks?</string>
     <string name="commands_category_activation">Aktiveerimine</string>
     <string name="commands_category_media">Meedia ja helitugevus</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Kerimine</string>
     <string name="commands_category_speech">Kõne</string>
     <string name="commands_category_tables">Tabelid</string>
     <string name="commands_category_web">Veeb</string>
     <string name="item_list_current">Praegused</string>
     <string name="item_list_not_in_reading_controls">Pole lugemise juhtelementides</string>
-    <string name="item_list_not_in_sandfly_menu">Pole SandFlyi menüüs</string>
+    <string name="item_list_not_in_sandfly_menu">Pole Shnikrideri menüüs</string>
     <string name="item_list_options">Valikud</string>
     <string name="sounds_category_sounds">Helid</string>
     <string name="sounds_category_vibration">Vibreerimine</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Kustutada <xliff:g id="name" example="AI">%1$s</xliff:g> ja kõik selle sisu?</string>
     <string name="menu_moved">Teisaldatud: <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Lähtesta vaikeseadele</string>
-    <string name="menu_reset_confirm">Lähtestada SandFlyi menüü vaikeüksustele ja -järjestusele?</string>
+    <string name="menu_reset_confirm">Lähtestada Shnikrideri menüü vaikeüksustele ja -järjestusele?</string>
     <string name="menu_assign">Liigutused ja klaviatuuri otsetee</string>
 </resources>

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">Vodič za tastaturu u SandFlyu</string>
+    <string name="sandfly_keyboard_tutorial_title">Vodič za tastaturu u Shnikrideru</string>
     <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Sljedeća stavka">%1$s</xliff:g> nema prečicu na tastaturi. Dodijelite je u odjeljku Komande ili koristite Preskoči korak.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Radnja">%1$s</xliff:g> dvaput</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Lekcija završena. Pritisnite <xliff:g id="keys" example="Meta + Razmak">%1$s</xliff:g> za početak sljedeće lekcije.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Lekcija završena. Pritisnite <xliff:g id="keys" example="Meta + Razmak">%1$s</xliff:g> za završetak vodiča.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Web stranice</string>
-    <string name="sandfly_keyboard_tutorial_welcome_intro">Ovaj vodič uči prečice na tastaturi u SandFlyu. Većina njih koristi tipku za SandFly, <xliff:g id="key" example="Action">%1$s</xliff:g>, s drugim tipkama. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl zaustavlja govor. Svaka lekcija daje uputu, čeka dok ne pritisnete tipke koje navodi, a zatim daje sljedeću. Uputa je prva stavka nakon naziva lekcije. Sadržaj navodi sve lekcije, a vodič se ponovo otvara na lekciji na kojoj ste stali.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">Ovaj vodič uči prečice na tastaturi u Shnikrideru. Većina njih koristi tipku za Shnikrider, <xliff:g id="key" example="Action">%1$s</xliff:g>, s drugim tipkama. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl zaustavlja govor. Svaka lekcija daje uputu, čeka dok ne pritisnete tipke koje navodi, a zatim daje sljedeću. Uputa je prva stavka nakon naziva lekcije. Sadržaj navodi sve lekcije, a vodič se ponovo otvara na lekciji na kojoj ste stali.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Tipka Meta je tipka Windows, pored lijeve tipke Alt. Na Apple tastaturama to je tipka Command, pored razmaknice.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">Pritisnite <xliff:g id="keys" example="Meta + Razmak">%1$s</xliff:g> za početak.</string>
     <string name="sandfly_keyboard_tutorial_move_intro">Sljedeća stavka i Prethodna stavka pomiču kroz stavke na ekranu redoslijedom čitanja.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">Pritisnite <xliff:g id="keys" example="Meta + Strelica nadolje">%1$s</xliff:g> za prelazak na sljedeću riječ. Pomaknite se za tri riječi.</string>
     <string name="sandfly_keyboard_tutorial_characters">Promijenite kontrolu za čitanje u <xliff:g id="reading_control" example="Znakovi">%2$s</xliff:g>. Pritisnite <xliff:g id="keys" example="Meta + Strelica nadolje">%1$s</xliff:g> za pomak za jedan znak.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">Pritisnite <xliff:g id="keys" example="Meta + Strelica nadolje">%1$s</xliff:g> za skok na sljedeći naslov. Skočite na <xliff:g id="heading" example="Vikend">%2$s</xliff:g>.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly može čitati od fokusirane stavke do kraja ekrana. Ctrl zaustavlja čitanje.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Shnikrider može čitati od fokusirane stavke do kraja ekrana. Ctrl zaustavlja čitanje.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">Pritisnite <xliff:g id="keys" example="Meta + Ctrl + R">%1$s</xliff:g> za čitanje od fokusirane stavke.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Liste odjednom prikazuju samo neke stavke. Pomicanje preko posljednje prikazane stavke pomiče listu.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">Pritišćite <xliff:g id="keys" example="Meta + Strelica udesno">%1$s</xliff:g> dok ne dođete do stavke <xliff:g id="item" example="Stavka 15">%2$s</xliff:g>.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">Pritisnite <xliff:g id="keys" example="Meta + H">%1$s</xliff:g> za odlazak na početni ekran.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">Pritisnite <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g> za prikaz nedavnih aplikacija. Alt + Tab prebacuje između aplikacija.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">Pritisnite <xliff:g id="keys" example="Meta + N">%1$s</xliff:g> za otvaranje obavještenja.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">Pritisnite <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> za otvaranje menija SandFlya. Prođite kroz njegove komande. Esc zatvara meni.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Pritisnite <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> za otvaranje menija Shnikridera. Prođite kroz njegove komande. Esc zatvara meni.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Pritisnite Esc za zatvaranje menija.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Lista prečica na tastaturi</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly navodi svaku prečicu na tastaturi s njezinom komandom.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Shnikrider navodi svaku prečicu na tastaturi s njezinom komandom.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">Pritisnite <xliff:g id="keys" example="Meta + Shift + /">%1$s</xliff:g> za otvaranje liste. Esc je zatvara.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Pritisnite Esc za zatvaranje liste.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">Pritisnite <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> za kopiranje posljednjeg teksta koji je SandFly izgovorio u međumemoriju.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Pritisnite <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> za kopiranje posljednjeg teksta koji je Shnikrider izgovorio u međumemoriju.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">Pritisnite <xliff:g id="keys" example="Meta + Ctrl + /">%1$s</xliff:g> za pretraživanje teksta na ekranu. U ovoj lekciji vodič umjesto toga kaže šta prečica radi.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Način rada za pregledanje</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">U načinu rada za pregledanje pojedinačna slova skaču na sljedeću stavku određene vrste, na primjer H za naslove, K za linkove i B za dugmad. Shift sa slovom skače unazad. Način rada za pregledanje se isključuje dok pišete u tekstnom polju.</string>

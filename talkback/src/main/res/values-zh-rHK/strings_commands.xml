@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g>目前執行「<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>」。要改為用於「<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>」嗎？</string>
     <string name="commands_category_activation">啟用</string>
     <string name="commands_category_media">媒體和音量</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">捲動</string>
     <string name="commands_category_speech">語音</string>
     <string name="commands_category_tables">表格</string>
     <string name="commands_category_web">網頁</string>
     <string name="item_list_current">目前</string>
     <string name="item_list_not_in_reading_controls">不在朗讀控制項中</string>
-    <string name="item_list_not_in_sandfly_menu">不在 SandFly 選單中</string>
+    <string name="item_list_not_in_sandfly_menu">不在 Shnikrider 選單中</string>
     <string name="item_list_options">選項</string>
     <string name="sounds_category_sounds">音效</string>
     <string name="sounds_category_vibration">震動</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">刪除<xliff:g id="name" example="AI">%1$s</xliff:g>及其中的所有內容？</string>
     <string name="menu_moved">已移至<xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">重設為預設值</string>
-    <string name="menu_reset_confirm">將 SandFly 選單重設為預設項目和順序？</string>
+    <string name="menu_reset_confirm">將 Shnikrider 選單重設為預設項目和順序？</string>
     <string name="menu_assign">手勢和鍵盤快速鍵</string>
 </resources>

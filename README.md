@@ -21,6 +21,10 @@ SandFly started as a fork of [Backtalk](https://github.com/trypsynth/backtalk), 
 - [Build SandFly](#build-sandfly)
 - [History, license and third-party components](#history-license-and-third-party-components)
 
+## Credits and license
+
+Shnikrider is a fork of [SandFly](https://github.com/aaron-gh/SandFly) by Aaron Graham-Hewitt and contributors. SandFly is a fork of [Backtalk](https://github.com/trypsynth/backtalk) by Quin Gillespie (trypsynth) and contributors, which is a fork of [Google TalkBack](https://github.com/google/talkback). All of them are licensed under the Apache License 2.0, and so is Shnikrider. See `LICENSE`. Shnikrider is not affiliated with them. The SandFly Pro paid features, the author's report server and the author's update feed are not part of Shnikrider.
+
 ## Features
 
 Each item links to the chapter of the user guide that describes it.

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFly keyboard tutorial</string>
+    <string name="sandfly_keyboard_tutorial_title">Shnikrider keyboard tutorial</string>
     <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Next item">%1$s</xliff:g> has no keyboard shortcut. Assign one in Commands, or use Skip step.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Action">%1$s</xliff:g> twice</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Lesson complete. Press <xliff:g id="keys" example="Meta + Space">%1$s</xliff:g> to start the next lesson.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Lesson complete. Press <xliff:g id="keys" example="Meta + Space">%1$s</xliff:g> to finish the tutorial.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Web pages</string>
-    <string name="sandfly_keyboard_tutorial_welcome_intro">This tutorial teaches SandFly\'s keyboard shortcuts. Most of them use the SandFly key, <xliff:g id="key" example="Action">%1$s</xliff:g>, with other keys. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl stops speech. Each lesson gives an instruction, waits until you have pressed the keys it names, then gives the next one. The instruction is the first item after the name of the lesson. Contents lists every lesson, and the tutorial reopens at the lesson you were on.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">This tutorial teaches Shnikrider\'s keyboard shortcuts. Most of them use the Shnikrider key, <xliff:g id="key" example="Action">%1$s</xliff:g>, with other keys. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl stops speech. Each lesson gives an instruction, waits until you have pressed the keys it names, then gives the next one. The instruction is the first item after the name of the lesson. Contents lists every lesson, and the tutorial reopens at the lesson you were on.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">The Meta key is the Windows key, next to the left Alt key. On Apple keyboards, it\'s the Command key, next to the space bar.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">Press <xliff:g id="keys" example="Meta + Space">%1$s</xliff:g> to start.</string>
     <string name="sandfly_keyboard_tutorial_move_intro">Next item and Previous item move through the items on the screen in reading order.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">Press <xliff:g id="keys" example="Meta + Down arrow">%1$s</xliff:g> to move to the next word. Move three words.</string>
     <string name="sandfly_keyboard_tutorial_characters">Change the reading control to <xliff:g id="reading_control" example="Characters">%2$s</xliff:g>. Press <xliff:g id="keys" example="Meta + Down arrow">%1$s</xliff:g> to move by one character.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">Press <xliff:g id="keys" example="Meta + Down arrow">%1$s</xliff:g> to jump to the next heading. Jump to <xliff:g id="heading" example="Weekend">%2$s</xliff:g>.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly can read from the focused item to the end of the screen. Ctrl stops reading.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Shnikrider can read from the focused item to the end of the screen. Ctrl stops reading.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">Press <xliff:g id="keys" example="Meta + Ctrl + R">%1$s</xliff:g> to read from the focused item.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Lists show only some of their items at a time. Moving past the last item shown scrolls the list.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">Press <xliff:g id="keys" example="Meta + Right arrow">%1$s</xliff:g> until you reach <xliff:g id="item" example="Item 15">%2$s</xliff:g>.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">Press <xliff:g id="keys" example="Meta + H">%1$s</xliff:g> to go to the Home screen.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">Press <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g> to show recent apps. Alt + Tab switches between apps.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">Press <xliff:g id="keys" example="Meta + N">%1$s</xliff:g> to open notifications.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">Press <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> to open the SandFly menu. Move through its commands. Esc closes the menu.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Press <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> to open the Shnikrider menu. Move through its commands. Esc closes the menu.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Press Esc to close the menu.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Keyboard shortcut list</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly lists every keyboard shortcut with its command.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Shnikrider lists every keyboard shortcut with its command.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">Press <xliff:g id="keys" example="Meta + Shift + /">%1$s</xliff:g> to open the list. Esc closes it.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Press Esc to close the list.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">Press <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> to copy the last text SandFly spoke to the clipboard.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Press <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> to copy the last text Shnikrider spoke to the clipboard.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">Press <xliff:g id="keys" example="Meta + Ctrl + /">%1$s</xliff:g> to search for text on the screen. In this lesson, the tutorial says what it does instead.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Browse mode</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">In browse mode, single letters jump to the next item of a kind, such as H for headings, K for links and B for buttons. Shift with the letter jumps back. Browse mode turns off while you type in a text field.</string>

@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Oʻqish</string>
     <string name="sandfly_tutorial_choose_reading_control">Oʻqish boshqaruvini oʻzgartirish uchun <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> yoki <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> imo-ishorasini bajaring. <xliff:g id="reading_control" example="Words">%3$s</xliff:g> tanlang.</string>
     <string name="sandfly_tutorial_close">Darslikni yopish</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> imo-ishorasi SandFly oxirgi aytgan matnni vaqtinchalik xotiraga nusxalaydi.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> imo-ishorasi Shnikrider oxirgi aytgan matnni vaqtinchalik xotiraga nusxalaydi.</string>
     <string name="sandfly_tutorial_commands_intro">Bu buyruqlar har bir ekranda ishlaydi.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> imo-ishorasi ekrandan matn qidiradi. Bu darsda darslik uni bajarish oʻrniga nima qilishini aytadi.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> imo-ishorasi nutqni oʻchiradi, qayta bajarilsa yoqadi. Bu darsda darslik uni bajarish oʻrniga nima qilishini aytadi.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Foydali buyruqlar</string>
     <string name="sandfly_tutorial_contents">Mundarija</string>
     <string name="sandfly_tutorial_contents_intro">Darslar tartib bilan. Har birini alohida ochish mumkin.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly surmasdan fokusdagi elementdan ekran oxirigacha oʻqiy oladi. Ekranga tegish oʻqishni toʻxtatadi.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider surmasdan fokusdagi elementdan ekran oxirigacha oʻqiy oladi. Ekranga tegish oʻqishni toʻxtatadi.</string>
     <string name="sandfly_tutorial_continuous_move">Retseptning birinchi qatoriga oʻting.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> imo-ishorasi bilan fokusdagi elementdan oʻqing.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> imo-ishorasi bilan SandFly menyusini oching, keyin <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> buyrugʻini tanlang.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> imo-ishorasi bilan Shnikrider menyusini oching, keyin <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> buyrugʻini tanlang.</string>
     <string name="sandfly_tutorial_continuous_title">Uzluksiz oʻqish</string>
     <string name="sandfly_tutorial_details">Tafsilotlar</string>
     <string name="sandfly_tutorial_details_shown">Soat 19:00 ga 2 kishilik stol, deraza yonida.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, dars <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Element <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> imo-ishorasi bilan menyuni yoping.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly menyusida fokusdagi element va joriy ekran uchun buyruqlar bor.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> imo-ishorasi bilan SandFly menyusini oching. Uning buyruqlari boʻylab suring. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> imo-ishorasi menyuni yopadi.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly menyusi</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider menyusida fokusdagi element va joriy ekran uchun buyruqlar bor.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> imo-ishorasi bilan Shnikrider menyusini oching. Uning buyruqlari boʻylab suring. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> imo-ishorasi menyuni yopadi.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider menyusi</string>
     <string name="sandfly_tutorial_message">Semdan xabar: Tushda tushlik qilamizmi?</string>
     <string name="sandfly_tutorial_message_archive">Arxivlash</string>
     <string name="sandfly_tutorial_message_delete">Oʻchirish</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Oy</string>
     <string name="sandfly_tutorial_tile_star">Yulduz</string>
     <string name="sandfly_tutorial_tile_sun">Quyosh</string>
-    <string name="sandfly_tutorial_title">SandFly darsligi</string>
+    <string name="sandfly_tutorial_title">Shnikrider darsligi</string>
     <string name="sandfly_tutorial_typing_delete">Oxirgi harfni klaviaturaning Oʻchirish tugmasi bilan oʻchiring.</string>
     <string name="sandfly_tutorial_typing_intro">Matn maydonini faollashtirish klaviaturani ochadi. Tugmani eshitish uchun unga teging, yozish uchun barmogʻingizni koʻtaring.</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> maydoniga oʻting. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> imo-ishorasi bilan yozishni boshlang.</string>
     <string name="sandfly_tutorial_typing_title">Yozish</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> soʻzini yozing.</string>
     <string name="sandfly_tutorial_typing_word">mushuk</string>
-    <string name="sandfly_tutorial_welcome_intro">Bu darslik SandFly imo-ishoralarini oʻrgatadi. Har bir dars koʻrsatma beradi, uni oʻz imo-ishoralaringiz bilan bajarguningizcha kutadi, keyin keyingisini beradi. Koʻrsatma – dars nomidan keyingi birinchi element. “Mundarija” barcha darslarni koʻrsatadi, darslik esa siz toʻxtagan darsdan qayta ochiladi.</string>
+    <string name="sandfly_tutorial_welcome_intro">Bu darslik Shnikrider imo-ishoralarini oʻrgatadi. Har bir dars koʻrsatma beradi, uni oʻz imo-ishoralaringiz bilan bajarguningizcha kutadi, keyin keyingisini beradi. Koʻrsatma – dars nomidan keyingi birinchi element. “Mundarija” barcha darslarni koʻrsatadi, darslik esa siz toʻxtagan darsdan qayta ochiladi.</string>
     <string name="sandfly_tutorial_welcome_start">Boshlash uchun ekranning istalgan joyida <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> imo-ishorasini bajaring.</string>
     <string name="sandfly_tutorial_welcome_title">Xush kelibsiz</string>
 </resources>

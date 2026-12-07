@@ -60,5 +60,5 @@
     <string name="individual_sound_keyboard_opened">Tastiera aperta</string>
     <string name="individual_sound_keyboard_closed">Tastiera chiusa</string>
     <string name="individual_sound_model_loading">Caricamento del modello AI sul dispositivo</string>
-    <string name="individual_sound_sandfly_notification">Notifica di SandFly</string>
+    <string name="individual_sound_sandfly_notification">Notifica di Shnikrider</string>
 </resources>

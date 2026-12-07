@@ -21,14 +21,14 @@
     <string name="command_replace_gesture">התנועה \"<xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g>\" מפעילה את \"<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>\". להשתמש בה במקום זאת עבור \"<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>\"?</string>
     <string name="commands_category_activation">הפעלה</string>
     <string name="commands_category_media">מדיה ועוצמת קול</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">גלילה</string>
     <string name="commands_category_speech">דיבור</string>
     <string name="commands_category_tables">טבלאות</string>
     <string name="commands_category_web">אינטרנט</string>
     <string name="item_list_current">נוכחיים</string>
     <string name="item_list_not_in_reading_controls">לא בכפתורי ההקראה</string>
-    <string name="item_list_not_in_sandfly_menu">לא בתפריט SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">לא בתפריט Shnikrider</string>
     <string name="item_list_options">אפשרויות</string>
     <string name="sounds_category_sounds">צלילים</string>
     <string name="sounds_category_vibration">רטט</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">למחוק את \"<xliff:g id="name" example="AI">%1$s</xliff:g>\" ואת כל מה שבתוכו?</string>
     <string name="menu_moved">הועבר אל \"<xliff:g id="place" example="AI">%1$s</xliff:g>\"</string>
     <string name="menu_reset">איפוס לברירת המחדל</string>
-    <string name="menu_reset_confirm">לאפס את תפריט SandFly לפריטים ולסדר שהם ברירת המחדל?</string>
+    <string name="menu_reset_confirm">לאפס את תפריט Shnikrider לפריטים ולסדר שהם ברירת המחדל?</string>
     <string name="menu_assign">תנועות וקיצור מקלדת</string>
 </resources>

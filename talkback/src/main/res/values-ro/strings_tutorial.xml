@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Citire</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> sau <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> pentru a schimba comanda pentru citire. Alege <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Închide tutorialul</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> pentru a copia în clipboard ultimul text rostit de SandFly.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> pentru a copia în clipboard ultimul text rostit de Shnikrider.</string>
     <string name="sandfly_tutorial_commands_intro">Aceste comenzi funcționează pe orice ecran.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> pentru a căuta text pe ecran. În această lecție, tutorialul spune ce face comanda în loc s-o execute.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> pentru a dezactiva vorbirea și încă o dată pentru a o activa. În această lecție, tutorialul spune ce face comanda în loc s-o execute.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Comenzi utile</string>
     <string name="sandfly_tutorial_contents">Cuprins</string>
     <string name="sandfly_tutorial_contents_intro">Lecțiile, în ordine. Fiecare poate fi deschisă separat.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly poate citi de la elementul focalizat până la sfârșitul ecranului fără să glisezi. Atingerea ecranului oprește citirea.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider poate citi de la elementul focalizat până la sfârșitul ecranului fără să glisezi. Atingerea ecranului oprește citirea.</string>
     <string name="sandfly_tutorial_continuous_move">Mergi la primul rând al rețetei.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> pentru a citi de la elementul focalizat.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> pentru a deschide meniul SandFly. Apoi alege <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> pentru a deschide meniul Shnikrider. Apoi alege <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Citirea continuă</string>
     <string name="sandfly_tutorial_details">Detalii</string>
     <string name="sandfly_tutorial_details_shown">Masă pentru 2 la ora 19:00, lângă fereastră.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, lecția <xliff:g id="number" example="3">%2$d</xliff:g> din <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Elementul <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> pentru a închide meniul.</string>
-    <string name="sandfly_tutorial_menu_intro">Meniul SandFly are comenzi pentru elementul focalizat și pentru ecranul curent.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> pentru a deschide meniul SandFly. Glisează prin comenzile lui. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> închide meniul.</string>
-    <string name="sandfly_tutorial_menu_title">Meniul SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Meniul Shnikrider are comenzi pentru elementul focalizat și pentru ecranul curent.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> pentru a deschide meniul Shnikrider. Glisează prin comenzile lui. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> închide meniul.</string>
+    <string name="sandfly_tutorial_menu_title">Meniul Shnikrider</string>
     <string name="sandfly_tutorial_message">Mesaj de la Sam: prânzul la ora 12?</string>
     <string name="sandfly_tutorial_message_archive">Arhivează</string>
     <string name="sandfly_tutorial_message_delete">Șterge</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Lună</string>
     <string name="sandfly_tutorial_tile_star">Stea</string>
     <string name="sandfly_tutorial_tile_sun">Soare</string>
-    <string name="sandfly_tutorial_title">Tutorial SandFly</string>
+    <string name="sandfly_tutorial_title">Tutorial Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Șterge ultima literă cu tasta Ștergere a tastaturii.</string>
     <string name="sandfly_tutorial_typing_intro">Activarea unui câmp de text deschide tastatura. Atinge o tastă pentru a o auzi și ridică degetul pentru a o introduce.</string>
     <string name="sandfly_tutorial_typing_open">Mergi la câmpul <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> pentru a începe să scrii.</string>
     <string name="sandfly_tutorial_typing_title">Introducere text</string>
     <string name="sandfly_tutorial_typing_type">Scrie cuvântul <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">pisica</string>
-    <string name="sandfly_tutorial_welcome_intro">Acest tutorial te învață gesturile SandFly. Fiecare lecție dă o instrucțiune, așteaptă până o execuți cu propriile gesturi, apoi o dă pe următoarea. Instrucțiunea este primul element după numele lecției. Cuprins listează toate lecțiile, iar tutorialul se redeschide la lecția la care ai rămas.</string>
+    <string name="sandfly_tutorial_welcome_intro">Acest tutorial te învață gesturile Shnikrider. Fiecare lecție dă o instrucțiune, așteaptă până o execuți cu propriile gesturi, apoi o dă pe următoarea. Instrucțiunea este primul element după numele lecției. Cuprins listează toate lecțiile, iar tutorialul se redeschide la lecția la care ai rămas.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> oriunde pe ecran pentru a începe.</string>
     <string name="sandfly_tutorial_welcome_title">Bun venit</string>
 </resources>

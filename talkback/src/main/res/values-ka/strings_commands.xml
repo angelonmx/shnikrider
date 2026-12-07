@@ -21,14 +21,14 @@
     <string name="command_replace_gesture">ჟესტი „<xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g>“ ასრულებს ბრძანებას „<xliff:g id="old_command" example="Read from top">%2$s</xliff:g>“. გამოვიყენოთ ის ბრძანებისთვის „<xliff:g id="new_command" example="Describe image">%3$s</xliff:g>“?</string>
     <string name="commands_category_activation">გააქტიურება</string>
     <string name="commands_category_media">მედია და ხმის დონე</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">გადახვევა</string>
     <string name="commands_category_speech">მეტყველება</string>
     <string name="commands_category_tables">ცხრილები</string>
     <string name="commands_category_web">ვები</string>
     <string name="item_list_current">მიმდინარე</string>
     <string name="item_list_not_in_reading_controls">არ არის კითხვის მართვაში</string>
-    <string name="item_list_not_in_sandfly_menu">არ არის SandFly-ის მენიუში</string>
+    <string name="item_list_not_in_sandfly_menu">არ არის Shnikrider-ის მენიუში</string>
     <string name="item_list_options">ვარიანტები</string>
     <string name="sounds_category_sounds">ხმები</string>
     <string name="sounds_category_vibration">ვიბრაცია</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">წაიშალოს „<xliff:g id="name" example="AI">%1$s</xliff:g>“ და ყველაფერი, რაც მასშია?</string>
     <string name="menu_moved">გადატანილია: <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">ნაგულისხმევზე დაბრუნება</string>
-    <string name="menu_reset_confirm">დაბრუნდეს SandFly-ის მენიუ ნაგულისხმევ ელემენტებსა და თანმიმდევრობაზე?</string>
+    <string name="menu_reset_confirm">დაბრუნდეს Shnikrider-ის მენიუ ნაგულისხმევ ელემენტებსა და თანმიმდევრობაზე?</string>
     <string name="menu_assign">ჟესტები და კლავიატურის მალსახმობი</string>
 </resources>

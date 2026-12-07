@@ -60,5 +60,5 @@
     <string name="individual_sound_keyboard_opened">Пернетақта ашылды</string>
     <string name="individual_sound_keyboard_closed">Пернетақта жабылды</string>
     <string name="individual_sound_model_loading">Құрылғыдағы AI моделі жүктелуде</string>
-    <string name="individual_sound_sandfly_notification">SandFly хабарландыруы</string>
+    <string name="individual_sound_sandfly_notification">Shnikrider хабарландыруы</string>
 </resources>

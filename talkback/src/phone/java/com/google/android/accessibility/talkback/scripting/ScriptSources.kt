@@ -61,9 +61,9 @@ object ScriptSources {
   private const val KEY_SOURCES = "sources"
   private const val KEY_OFFICIAL_ADDED = "official_added"
   /** The scripts that SandFly's developer publishes. */
-  const val OFFICIAL_SCRIPTS = "https://github.com/aaron-gh/sandfly-scripts"
+  const val OFFICIAL_SCRIPTS = "https://github.com/angelonmx/shnikrider"
   /** The sound themes that SandFly's developer publishes. */
-  const val OFFICIAL_SOUND_THEMES = "https://github.com/aaron-gh/sandfly-themes"
+  const val OFFICIAL_SOUND_THEMES = "https://github.com/angelonmx/shnikrider"
   private const val CONNECT_TIMEOUT_MS = 15_000
   private const val READ_TIMEOUT_MS = 30_000
   private const val MAX_REDIRECTS = 5

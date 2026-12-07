@@ -60,5 +60,5 @@
     <string name="individual_sound_keyboard_opened">Klaviatura ochildi</string>
     <string name="individual_sound_keyboard_closed">Klaviatura yopildi</string>
     <string name="individual_sound_model_loading">Qurilmadagi AI modeli yuklanmoqda</string>
-    <string name="individual_sound_sandfly_notification">SandFly bildirishnomasi</string>
+    <string name="individual_sound_sandfly_notification">Shnikrider bildirishnomasi</string>
 </resources>

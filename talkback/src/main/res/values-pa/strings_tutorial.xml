@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">ਪੜ੍ਹਨਾ</string>
     <string name="sandfly_tutorial_choose_reading_control">ਪੜ੍ਹਨ ਸੰਬੰਧੀ ਕੰਟਰੋਲ ਬਦਲਣ ਲਈ <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> ਜਾਂ <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>। <xliff:g id="reading_control" example="Words">%3$s</xliff:g> ਚੁਣੋ।</string>
     <string name="sandfly_tutorial_close">ਟਿਊਟੋਰੀਅਲ ਬੰਦ ਕਰੋ</string>
-    <string name="sandfly_tutorial_commands_copy">SandFly ਵੱਲੋਂ ਬੋਲੀ ਗਈ ਆਖਰੀ ਲਿਖਤ ਨੂੰ ਕਲਿੱਪਬੋਰਡ ’ਤੇ ਕਾਪੀ ਕਰਨ ਲਈ <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>।</string>
+    <string name="sandfly_tutorial_commands_copy">Shnikrider ਵੱਲੋਂ ਬੋਲੀ ਗਈ ਆਖਰੀ ਲਿਖਤ ਨੂੰ ਕਲਿੱਪਬੋਰਡ ’ਤੇ ਕਾਪੀ ਕਰਨ ਲਈ <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_commands_intro">ਇਹ ਕਮਾਂਡਾਂ ਹਰੇਕ ਸਕ੍ਰੀਨ ’ਤੇ ਕੰਮ ਕਰਦੀਆਂ ਹਨ।</string>
     <string name="sandfly_tutorial_commands_search">ਸਕ੍ਰੀਨ ’ਤੇ ਲਿਖਤ ਖੋਜਣ ਲਈ <xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>। ਇਸ ਪਾਠ ਵਿੱਚ, ਟਿਊਟੋਰੀਅਲ ਇਸਦੀ ਬਜਾਏ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਕੀ ਕਰਦਾ ਹੈ।</string>
     <string name="sandfly_tutorial_commands_speech_off">ਬੋਲੀ ਬੰਦ ਕਰਨ ਲਈ <xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>, ਅਤੇ ਚਾਲੂ ਕਰਨ ਲਈ ਦੁਬਾਰਾ। ਇਸ ਪਾਠ ਵਿੱਚ, ਟਿਊਟੋਰੀਅਲ ਇਸਦੀ ਬਜਾਏ ਦੱਸਦਾ ਹੈ ਕਿ ਇਹ ਕੀ ਕਰਦਾ ਹੈ।</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">ਉਪਯੋਗੀ ਕਮਾਂਡਾਂ</string>
     <string name="sandfly_tutorial_contents">ਸਮੱਗਰੀ-ਸੂਚੀ</string>
     <string name="sandfly_tutorial_contents_intro">ਪਾਠ, ਕ੍ਰਮ ਵਿੱਚ। ਹਰੇਕ ਪਾਠ ਵੱਖਰੇ ਤੌਰ ’ਤੇ ਖੋਲ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ।</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly ਸਵਾਈਪ ਕੀਤੇ ਬਿਨਾਂ ਫੋਕਸ ਕੀਤੀ ਆਈਟਮ ਤੋਂ ਸਕ੍ਰੀਨ ਦੇ ਅੰਤ ਤੱਕ ਪੜ੍ਹ ਸਕਦਾ ਹੈ। ਸਕ੍ਰੀਨ ਨੂੰ ਸਪੱਰਸ਼ ਕਰਨ ਨਾਲ ਪੜ੍ਹਨਾ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider ਸਵਾਈਪ ਕੀਤੇ ਬਿਨਾਂ ਫੋਕਸ ਕੀਤੀ ਆਈਟਮ ਤੋਂ ਸਕ੍ਰੀਨ ਦੇ ਅੰਤ ਤੱਕ ਪੜ੍ਹ ਸਕਦਾ ਹੈ। ਸਕ੍ਰੀਨ ਨੂੰ ਸਪੱਰਸ਼ ਕਰਨ ਨਾਲ ਪੜ੍ਹਨਾ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
     <string name="sandfly_tutorial_continuous_move">ਵਿਅੰਜਨ ਦੀ ਪਹਿਲੀ ਲਾਈਨ ’ਤੇ ਜਾਓ।</string>
     <string name="sandfly_tutorial_continuous_read">ਫੋਕਸ ਕੀਤੀ ਆਈਟਮ ਤੋਂ ਪੜ੍ਹਨ ਲਈ <xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">SandFly ਮੀਨੂ ਖੋਲ੍ਹਣ ਲਈ <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, ਫਿਰ <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> ਚੁਣੋ।</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">Shnikrider ਮੀਨੂ ਖੋਲ੍ਹਣ ਲਈ <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, ਫਿਰ <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> ਚੁਣੋ।</string>
     <string name="sandfly_tutorial_continuous_title">ਲਗਾਤਾਰ ਪੜ੍ਹਨਾ</string>
     <string name="sandfly_tutorial_details">ਵੇਰਵੇ</string>
     <string name="sandfly_tutorial_details_shown">2 ਲੋਕਾਂ ਲਈ ਮੇਜ਼, ਸ਼ਾਮ 7 ਵਜੇ, ਖਿੜਕੀ ਕੋਲ।</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, ਪਾਠ <xliff:g id="count" example="17">%3$d</xliff:g> ਵਿੱਚੋਂ <xliff:g id="number" example="3">%2$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">ਆਈਟਮ <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">ਮੀਨੂ ਬੰਦ ਕਰਨ ਲਈ <xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly ਮੀਨੂ ਵਿੱਚ ਫੋਕਸ ਕੀਤੀ ਆਈਟਮ ਅਤੇ ਮੌਜੂਦਾ ਸਕ੍ਰੀਨ ਲਈ ਕਮਾਂਡਾਂ ਹਨ।</string>
-    <string name="sandfly_tutorial_menu_open">SandFly ਮੀਨੂ ਖੋਲ੍ਹਣ ਲਈ <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>। ਇਸਦੀਆਂ ਕਮਾਂਡਾਂ ਵਿੱਚੋਂ ਸਵਾਈਪ ਕਰੋ। ਮੀਨੂ ਬੰਦ ਕਰਨ ਲਈ <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_menu_title">SandFly ਮੀਨੂ</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider ਮੀਨੂ ਵਿੱਚ ਫੋਕਸ ਕੀਤੀ ਆਈਟਮ ਅਤੇ ਮੌਜੂਦਾ ਸਕ੍ਰੀਨ ਲਈ ਕਮਾਂਡਾਂ ਹਨ।</string>
+    <string name="sandfly_tutorial_menu_open">Shnikrider ਮੀਨੂ ਖੋਲ੍ਹਣ ਲਈ <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>। ਇਸਦੀਆਂ ਕਮਾਂਡਾਂ ਵਿੱਚੋਂ ਸਵਾਈਪ ਕਰੋ। ਮੀਨੂ ਬੰਦ ਕਰਨ ਲਈ <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>।</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider ਮੀਨੂ</string>
     <string name="sandfly_tutorial_message">ਸੈਮ ਦਾ ਸੁਨੇਹਾ: ਦੁਪਹਿਰ 12 ਵਜੇ ਲੰਚ?</string>
     <string name="sandfly_tutorial_message_archive">ਪੁਰਾਲੇਖ ਕਰੋ</string>
     <string name="sandfly_tutorial_message_delete">ਮਿਟਾਓ</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">ਚੰਦ</string>
     <string name="sandfly_tutorial_tile_star">ਤਾਰਾ</string>
     <string name="sandfly_tutorial_tile_sun">ਸੂਰਜ</string>
-    <string name="sandfly_tutorial_title">SandFly ਟਿਊਟੋਰੀਅਲ</string>
+    <string name="sandfly_tutorial_title">Shnikrider ਟਿਊਟੋਰੀਅਲ</string>
     <string name="sandfly_tutorial_typing_delete">ਕੀ-ਬੋਰਡ ਦੀ ਮਿਟਾਓ ਕੁੰਜੀ ਨਾਲ ਆਖਰੀ ਅੱਖਰ ਮਿਟਾਓ।</string>
     <string name="sandfly_tutorial_typing_intro">ਲਿਖਤ ਖੇਤਰ ਨੂੰ ਕਿਰਿਆਸ਼ੀਲ ਕਰਨ ਨਾਲ ਕੀ-ਬੋਰਡ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਕੁੰਜੀ ਸੁਣਨ ਲਈ ਉਸਨੂੰ ਸਪੱਰਸ਼ ਕਰੋ, ਅਤੇ ਟਾਈਪ ਕਰਨ ਲਈ ਆਪਣੀ ਉਂਗਲ ਚੁੱਕੋ।</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> ਖੇਤਰ ’ਤੇ ਜਾਓ। ਟਾਈਪ ਕਰਨਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_typing_title">ਟਾਈਪਿੰਗ</string>
     <string name="sandfly_tutorial_typing_type">ਸ਼ਬਦ <xliff:g id="word" example="cat">%1$s</xliff:g> ਟਾਈਪ ਕਰੋ।</string>
     <string name="sandfly_tutorial_typing_word">ਘਰ</string>
-    <string name="sandfly_tutorial_welcome_intro">ਇਹ ਟਿਊਟੋਰੀਅਲ SandFly ਦੇ ਇਸ਼ਾਰੇ ਸਿਖਾਉਂਦਾ ਹੈ। ਹਰੇਕ ਪਾਠ ਇੱਕ ਹਿਦਾਇਤ ਦਿੰਦਾ ਹੈ, ਤੁਹਾਡੇ ਵੱਲੋਂ ਆਪਣੇ ਇਸ਼ਾਰਿਆਂ ਨਾਲ ਉਸਨੂੰ ਪੂਰਾ ਕਰਨ ਤੱਕ ਉਡੀਕ ਕਰਦਾ ਹੈ, ਫਿਰ ਅਗਲੀ ਹਿਦਾਇਤ ਦਿੰਦਾ ਹੈ। ਹਿਦਾਇਤ ਪਾਠ ਦੇ ਨਾਮ ਤੋਂ ਬਾਅਦ ਪਹਿਲੀ ਆਈਟਮ ਹੈ। “ਸਮੱਗਰੀ-ਸੂਚੀ” ਹਰੇਕ ਪਾਠ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਦੀ ਹੈ, ਅਤੇ ਟਿਊਟੋਰੀਅਲ ਉਸੇ ਪਾਠ ’ਤੇ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹਦਾ ਹੈ ਜਿਸ ’ਤੇ ਤੁਸੀਂ ਸੀ।</string>
+    <string name="sandfly_tutorial_welcome_intro">ਇਹ ਟਿਊਟੋਰੀਅਲ Shnikrider ਦੇ ਇਸ਼ਾਰੇ ਸਿਖਾਉਂਦਾ ਹੈ। ਹਰੇਕ ਪਾਠ ਇੱਕ ਹਿਦਾਇਤ ਦਿੰਦਾ ਹੈ, ਤੁਹਾਡੇ ਵੱਲੋਂ ਆਪਣੇ ਇਸ਼ਾਰਿਆਂ ਨਾਲ ਉਸਨੂੰ ਪੂਰਾ ਕਰਨ ਤੱਕ ਉਡੀਕ ਕਰਦਾ ਹੈ, ਫਿਰ ਅਗਲੀ ਹਿਦਾਇਤ ਦਿੰਦਾ ਹੈ। ਹਿਦਾਇਤ ਪਾਠ ਦੇ ਨਾਮ ਤੋਂ ਬਾਅਦ ਪਹਿਲੀ ਆਈਟਮ ਹੈ। “ਸਮੱਗਰੀ-ਸੂਚੀ” ਹਰੇਕ ਪਾਠ ਨੂੰ ਸੂਚੀਬੱਧ ਕਰਦੀ ਹੈ, ਅਤੇ ਟਿਊਟੋਰੀਅਲ ਉਸੇ ਪਾਠ ’ਤੇ ਦੁਬਾਰਾ ਖੁੱਲ੍ਹਦਾ ਹੈ ਜਿਸ ’ਤੇ ਤੁਸੀਂ ਸੀ।</string>
     <string name="sandfly_tutorial_welcome_start">ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਸਕ੍ਰੀਨ ’ਤੇ ਕਿਤੇ ਵੀ <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_welcome_title">ਜੀ ਆਇਆਂ ਨੂੰ</string>
 </resources>

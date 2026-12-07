@@ -1,14 +1,14 @@
 ## Type and edit text {#typing}
 
-SandFly reads the on-screen keyboard as you explore it, types the key under your finger, and reads what you type. You can also dictate text, write it by hand on the screen, or type in braille. This chapter describes the **Typing** settings, typing on the on-screen keyboard, moving the cursor, selecting and copying text, the clipboard history, granular editing, dictation and the handwriting keyboard.
+Shnikrider reads the on-screen keyboard as you explore it, types the key under your finger, and reads what you type. You can also dictate text, write it by hand on the screen, or type in braille. This chapter describes the **Typing** settings, typing on the on-screen keyboard, moving the cursor, selecting and copying text, the clipboard history, granular editing, dictation and the handwriting keyboard.
 
-The braille keyboard is described in [](#braille), and physical keyboards and the SandFly keyboard input method in [](#keyboards).
+The braille keyboard is described in [](#braille), and physical keyboards and the Shnikrider keyboard input method in [](#keyboards).
 
 ### Typing settings {#typing-settings}
 
-To open the typing settings, go to **Typing** in SandFly settings. The screen has:
+To open the typing settings, go to **Typing** in Shnikrider settings. The screen has:
 
-- **Keyboard echo**: what SandFly reads as you type with each kind of keyboard. See [](#typing-keyboard-echo).
+- **Keyboard echo**: what Shnikrider reads as you type with each kind of keyboard. See [](#typing-keyboard-echo).
 - **Double-tap moves cursor to start or end**. See [](#typing-double-tap-cursor).
 - **On-screen keyboard**: **Typing method**, **Touch and hold delay when typing**, **Hold keys down after the touch and hold delay**, **Typing focus delay** and **Announce keyboard keys faster**. See [](#typing-on-screen-keyboard).
 - **Physical keyboard**: shown only while a physical keyboard is connected. See [](#typing-physical-keyboard).
@@ -16,16 +16,16 @@ To open the typing settings, go to **Typing** in SandFly settings. The screen ha
 
 ### Type on the on-screen keyboard {#typing-on-screen-keyboard}
 
-Touch the keyboard and slide your finger over the keys. SandFly reads each key under your finger. How a key is typed depends on the typing method.
+Touch the keyboard and slide your finger over the keys. Shnikrider reads each key under your finger. How a key is typed depends on the typing method.
 
 #### Choose a typing method {#typing-method}
 
 1. Go to **Typing** > **Typing method**.
 2. Choose one of the methods:
-   - **Hold finger to select any key, then double-tap**: lift your finger, then double-tap anywhere to type the key that SandFly read last.
+   - **Hold finger to select any key, then double-tap**: lift your finger, then double-tap anywhere to type the key that Shnikrider read last.
    - **Hold finger to select letter key, then lift. Double-tap for other keys.**: lifting your finger types a letter key. Other keys, such as Delete or Enter, need a double-tap. This is the default.
    - **Hold finger to select any key, then lift**: lifting your finger types any key. This method has the lowest delay.
-   - **Hold finger to select any key, then lift. Double-tap for Enter, Done, or Send.**: lifting your finger types any key except the key that sends or submits, such as Enter, Done, Send, Search or Go, which needs a double-tap. SandFly recognizes this key in Gboard. In other keyboards, every key types when you lift your finger.
+   - **Hold finger to select any key, then lift. Double-tap for Enter, Done, or Send.**: lifting your finger types any key except the key that sends or submits, such as Enter, Done, Send, Search or Go, which needs a double-tap. Shnikrider recognizes this key in Gboard. In other keyboards, every key types when you lift your finger.
    - **Tap any key to type it, or hold finger to select any key, then lift**: a quick tap on a key types it at once, so quick double letters type twice. Holding a finger on the keyboard explores the keys, and lifting types the key under the finger. This method is available on Android 13 and later.
 
 With any method, you can also use split-tap: hold one finger on a key, and tap the screen with another finger to type it.
@@ -34,23 +34,23 @@ On Android 13 and later, choosing one of the last three methods sets **Typing fo
 
 #### Touch and hold a key {#typing-touch-and-hold}
 
-**Typing** > **Touch and hold delay when typing** sets how long you keep your finger on a key before SandFly long-presses it, for example to open the alternative characters of a key. The choices are 0.5, 1, 2, 3 and 5 seconds; the default is 3 seconds. The setting isn't available with the typing method **Hold finger to select any key, then double-tap**.
+**Typing** > **Touch and hold delay when typing** sets how long you keep your finger on a key before Shnikrider long-presses it, for example to open the alternative characters of a key. The choices are 0.5, 1, 2, 3 and 5 seconds; the default is 3 seconds. The setting isn't available with the typing method **Hold finger to select any key, then double-tap**.
 
-With **Typing** > **Hold keys down after the touch and hold delay** on, SandFly presses the key down at the end of the delay and passes the rest of the touch to the keyboard, as a double-tap and hold does. The keyboard then handles the touch as a long press of its own, such as a Delete key that repeats while held. This applies with the lift-to-type methods, on keyboards other than Gboard. It's off by default.
+With **Typing** > **Hold keys down after the touch and hold delay** on, Shnikrider presses the key down at the end of the delay and passes the rest of the touch to the keyboard, as a double-tap and hold does. The keyboard then handles the touch as a long press of its own, such as a Delete key that repeats while held. This applies with the lift-to-type methods, on keyboards other than Gboard. It's off by default.
 
 #### Alternative characters in Gboard {#typing-gboard-alternatives}
 
-When you hold a key in Gboard, SandFly long-presses it after the touch and hold delay, and Gboard opens a popup of alternative characters. SandFly reads the selected character, such as "Comma", as soon as the popup opens. Slide your finger to the other characters to hear them, and lift your finger to type the one you're on.
+When you hold a key in Gboard, Shnikrider long-presses it after the touch and hold delay, and Gboard opens a popup of alternative characters. Shnikrider reads the selected character, such as "Comma", as soon as the popup opens. Slide your finger to the other characters to hear them, and lift your finger to type the one you're on.
 
-On Android 11 and later, SandFly explores touches on Gboard, and on Pixelboard, which is built from it, by itself instead of through touch exploration. While the popup is open, your finger selects one of its characters wherever it is, the nearest one when your finger is outside the popup, and lifting types it and closes the popup. When your finger leaves the keyboard with no popup open, touch exploration takes over for the rest of the screen, and lifting your finger there types nothing. This doesn't apply with the typing method **Hold finger to select any key, then double-tap**.
+On Android 11 and later, Shnikrider explores touches on Gboard, and on Pixelboard, which is built from it, by itself instead of through touch exploration. While the popup is open, your finger selects one of its characters wherever it is, the nearest one when your finger is outside the popup, and lifting types it and closes the popup. When your finger leaves the keyboard with no popup open, touch exploration takes over for the rest of the screen, and lifting your finger there types nothing. This doesn't apply with the typing method **Hold finger to select any key, then double-tap**.
 
 #### Gboard key vibration {#typing-gboard-vibration}
 
-Gboard plays its key feedback, such as a vibration, only when a key receives hover events, which a touch that SandFly explores by itself doesn't send. When Shizuku or root is set up for SandFly, SandFly sends these hover events to Gboard, so that Gboard plays the feedback set in its own settings, such as **Vibrate on keypress**. Without Shizuku or root, Gboard plays no key feedback while SandFly explores the keyboard. There is no setting for this. To set up Shizuku or root, see [](#updates).
+Gboard plays its key feedback, such as a vibration, only when a key receives hover events, which a touch that Shnikrider explores by itself doesn't send. When Shizuku or root is set up for Shnikrider, Shnikrider sends these hover events to Gboard, so that Gboard plays the feedback set in its own settings, such as **Vibrate on keypress**. Without Shizuku or root, Gboard plays no key feedback while Shnikrider explores the keyboard. There is no setting for this. To set up Shizuku or root, see [](#updates).
 
 #### Change the typing focus delay {#typing-focus-delay}
 
-**Typing** > **Typing focus delay** sets how soon SandFly reads a key after you touch the keyboard: 0.15, 0.2, 0.25 or 0.3 seconds. The default is 0.3 seconds. A shorter delay reads keys sooner. The setting is available on Android 13 and later.
+**Typing** > **Typing focus delay** sets how soon Shnikrider reads a key after you touch the keyboard: 0.15, 0.2, 0.25 or 0.3 seconds. The default is 0.3 seconds. A shorter delay reads keys sooner. The setting is available on Android 13 and later.
 
 You can also change the delay while you type with the **Typing focus delay** reading control, in the **Touch** group of **Reading controls**. See [](#commands).
 
@@ -64,19 +64,19 @@ Swipes from an app, the status bar or the navigation bar never move focus into t
 
 ### Keyboard echo {#typing-keyboard-echo}
 
-Keyboard echo sets what SandFly reads as you type. Each kind of keyboard has its own setting.
+Keyboard echo sets what Shnikrider reads as you type. Each kind of keyboard has its own setting.
 
 1. Go to **Typing** > **Keyboard echo**.
 2. Choose a keyboard: **On-screen keyboard**, **Physical keyboard**, **Braille keyboard**, **Braille display** or **Handwriting keyboard**.
 3. Choose **None**, **Characters**, **Words** or **Characters and words**. The default for each is **Characters and words**.
 
-Word echo reads the whole word as it is in the field, back to the last space. Words with apostrophes or hyphens, such as "don't", are one word, and a web or email address is one word. When a keyboard adds a word, its punctuation and a space at once, as the braille keyboard does in contracted braille, SandFly reads the word.
+Word echo reads the whole word as it is in the field, back to the last space. Words with apostrophes or hyphens, such as "don't", are one word, and a web or email address is one word. When a keyboard adds a word, its punctuation and a space at once, as the braille keyboard does in contracted braille, Shnikrider reads the word.
 
-Each echo setting is also a reading control and a SandFly menu item: **On-screen keyboard echo**, **Physical keyboard echo**, **Braille keyboard echo**, **Braille display echo** and **Handwriting keyboard echo**. They are off by default. To add them, go to **Reading controls** or **SandFly menu** and turn them on in the **Keyboard echo** group. See [](#commands).
+Each echo setting is also a reading control and a Shnikrider menu item: **On-screen keyboard echo**, **Physical keyboard echo**, **Braille keyboard echo**, **Braille display echo** and **Handwriting keyboard echo**. They are off by default. To add them, go to **Reading controls** or **Shnikrider menu** and turn them on in the **Keyboard echo** group. See [](#commands).
 
 ### Move the cursor {#typing-move-cursor}
 
-When focus is on a text field, the reading controls **Characters**, **Words**, **Lines**, **Sentences** and **Paragraphs** move the cursor through the text, and SandFly reads the text it passes. With the default gestures:
+When focus is on a text field, the reading controls **Characters**, **Words**, **Lines**, **Sentences** and **Paragraphs** move the cursor through the text, and Shnikrider reads the text it passes. With the default gestures:
 
 1. Swipe up then down, or down then up, to choose a reading control. You can also swipe up or down with three fingers.
 2. Swipe down to move the cursor forward, or swipe up to move it back.
@@ -89,8 +89,8 @@ For the default gestures, see [](#appendix-gestures). For reading controls, see 
 
 With **Typing** > **Double-tap moves cursor to start or end** on, a double-tap on the text field that you are typing in moves the cursor:
 
-- When the cursor isn't at the start, a double-tap moves it to the start of the text, and SandFly announces "Beginning of field".
-- When the cursor is at the start, a double-tap moves it to the end, and SandFly announces "End of field".
+- When the cursor isn't at the start, a double-tap moves it to the start of the text, and Shnikrider announces "Beginning of field".
+- When the cursor is at the start, a double-tap moves it to the end, and Shnikrider announces "End of field".
 
 In any other control, or in a text field without input focus and a shown keyboard, a double-tap activates the item as usual. The setting is off by default, and is available on Android 13 and later.
 
@@ -99,13 +99,13 @@ In any other control, or in a text field without input focus and a shown keyboar
 #### Select text {#typing-select-text}
 
 1. Move the cursor to where the selection starts.
-2. Run **Start or end selection mode**. SandFly announces "Selection mode on".
+2. Run **Start or end selection mode**. Shnikrider announces "Selection mode on".
 3. Move the cursor with a reading control, such as **Characters** or **Words**. The text that the cursor passes is selected.
 4. Run **Start or end selection mode** again to end selection mode.
 
 **Select all** selects all the text in the field, and **Clear selection** removes the selection.
 
-Selection mode also works in text that isn't in a text field, such as a message or a web page, and across items. SandFly keeps this selection itself: only the text that the cursor passes is selected, and moving to another item starts another range there. **Copy** then copies all the ranges, one range to a line.
+Selection mode also works in text that isn't in a text field, such as a message or a web page, and across items. Shnikrider keeps this selection itself: only the text that the cursor passes is selected, and moving to another item starts another range there. **Copy** then copies all the ranges, one range to a line.
 
 #### Copy, cut and paste {#typing-copy-cut-paste}
 
@@ -118,7 +118,7 @@ By default, a three-finger double-tap and hold runs **Cut**, and a three-finger 
 
 #### Editing actions and the editing menu {#typing-editing-actions}
 
-When focus is on a text field, the **Actions** reading control and the **Actions** item of the SandFly menu include editing actions: **Move cursor to beginning**, **Move cursor to end**, **Start or end selection mode**, **Cut**, **Copy**, **Paste**, **Select all** and **Granular editing**. **Granular editing** isn't offered in password fields.
+When focus is on a text field, the **Actions** reading control and the **Actions** item of the Shnikrider menu include editing actions: **Move cursor to beginning**, **Move cursor to end**, **Start or end selection mode**, **Cut**, **Copy**, **Paste**, **Select all** and **Granular editing**. **Granular editing** isn't offered in password fields.
 
 The **Editing menu** command opens a menu of **Clipboard history**, **Copy**, **Add to clipboard**, **Cut**, **Paste**, **Clear text**, **Select all** and **Start or end selection mode**.
 
@@ -133,13 +133,13 @@ The **Text editing** group of **Commands** also has:
 - **Spelling / grammar suggestions**: opens the suggestions for the typo at the cursor. The **Proofread** reading control moves between typos.
 - **Dictate**: see [](#typing-dictate).
 - **Switch keyboard**: changes to the next keyboard. Available on Android 11 and later.
-- **Search emoji**, **Choose a symbol** and **Turn editing mode on or off**: commands of the SandFly keyboard. See [](#keyboards).
+- **Search emoji**, **Choose a symbol** and **Turn editing mode on or off**: commands of the Shnikrider keyboard. See [](#keyboards).
 
 None of these commands has a gesture by default. To give one a gesture, see [](#commands).
 
 ### Clipboard history {#typing-clipboard-history}
 
-SandFly keeps a history of up to 50 texts copied, newest first. The history holds the texts that SandFly copies, and the texts that other apps copy while a window of SandFly has focus. Android doesn't let apps read the clipboard in the background, so with Shizuku or root, the switch **Add copies from other apps** at the top of the history adds every text that other apps copy. The history is kept apart from the settings and isn't included in a settings backup.
+Shnikrider keeps a history of up to 50 texts copied, newest first. The history holds the texts that Shnikrider copies, and the texts that other apps copy while a window of Shnikrider has focus. Android doesn't let apps read the clipboard in the background, so with Shizuku or root, the switch **Add copies from other apps** at the top of the history adds every text that other apps copy. The history is kept apart from the settings and isn't included in a settings backup.
 
 To open the history, run **Clipboard history**, from the **Text editing** commands or the **Editing menu**. The history opens over the current screen.
 
@@ -147,13 +147,13 @@ To open the history, run **Clipboard history**, from the **Text editing** comman
 - **Export to file** saves the whole history as a text file.
 - **Clear history** removes all the texts.
 
-To paste without opening the history, add the **Clipboard history** reading control, in the **Actions for current item** group of **Reading controls**. In a text field, swipe up or down to go through the texts in the history, and double-tap to paste the text that SandFly read last. The reading control is off by default. See [](#commands).
+To paste without opening the history, add the **Clipboard history** reading control, in the **Actions for current item** group of **Reading controls**. In a text field, swipe up or down to go through the texts in the history, and double-tap to paste the text that Shnikrider read last. The reading control is off by default. See [](#commands).
 
 ### Copy text from the screen {#typing-copy-from-screen}
 
 These commands are in the **Text editing** group of **Commands**:
 
-- **Copy last spoken phrase**: copies the last text that SandFly read. By default, a three-finger triple-tap runs it.
+- **Copy last spoken phrase**: copies the last text that Shnikrider read. By default, a three-finger triple-tap runs it.
 - **Select last spoken phrase word by word**: opens a list of the words of the last phrase, to check the words to copy.
 - **Copy text from screen**: opens a list of the text on the screen, split into addresses and numbers, characters, words or paragraphs, to check the parts to copy.
 - **Continuous copy**: moves focus from the focused item through every item after it, without speech, scrolling lists and pages on the way, and collects the text of each item. Touch the screen, press a key or run another command to stop. At the end, the texts are shown with a check box each; check the ones to copy and choose **Save**. Continuous copy stops after 2,000 items or 10 minutes.
@@ -164,7 +164,7 @@ In these lists, the actions **Start selection** and **End selection** of an item
 
 Granular editing opens the text of the focused text field, or of any focused item with text, in a screen of its own, split into pieces. To open it, choose **Granular editing** in the actions of a text field, or run the **Granular editing** command from the **Text editing** group of **Commands**. Password fields can't be opened.
 
-- **Split by** chooses the pieces: **Characters**, **Words**, **Sentences**, **Lines** or **Paragraphs**. The default is **Words**, and SandFly keeps your last choice.
+- **Split by** chooses the pieces: **Characters**, **Words**, **Sentences**, **Lines** or **Paragraphs**. The default is **Words**, and Shnikrider keeps your last choice.
 - Double-tap a piece to edit it. Leaving it empty deletes it.
 - The actions of a piece are **Select**, **Insert before**, **Insert after** and **Delete**. Double-tap and hold a piece to open them in a dialog. **Start selection** and **End selection** select every piece between two pieces.
 - Spaces, tabs and line breaks between pieces are pieces of their own, such as "2 spaces" or "New line", and a blank line is read as "Blank line".
@@ -182,9 +182,9 @@ Text that isn't in a text field, such as a message, can be edited and copied but
 The **Dictate** command types what you say into the focused text field, at the cursor.
 
 1. Move focus to a text field.
-2. Run **Dictate**. A chime plays, and recording starts. Speech is silenced while SandFly records.
+2. Run **Dictate**. A chime plays, and recording starts. Speech is silenced while Shnikrider records.
 3. Speak. Recording goes on through pauses.
-4. Run **Dictate** again. A second chime plays, and SandFly types the text.
+4. Run **Dictate** again. A second chime plays, and Shnikrider types the text.
 
 Recording stops by itself after 15 minutes, or after a time of silence that you set. See [](#typing-dictation-settings).
 
@@ -194,7 +194,7 @@ By default, a two-finger double-tap runs **Dictate, play or pause media**. It st
 
 Go to **Typing** > **Dictation** > **Speech recognition**, and choose one of the following:
 
-- **Automatic**: the default. SandFly uses Google on-device speech recognition when it is installed and has the language of the phone; otherwise Rambler, when there is a Gemini API key and Rambler supports the language; otherwise Whisper, when a model is downloaded; otherwise Android speech recognition. The screen shows which one is in use, such as "Automatic: Rambler".
+- **Automatic**: the default. Shnikrider uses Google on-device speech recognition when it is installed and has the language of the phone; otherwise Rambler, when there is a Gemini API key and Rambler supports the language; otherwise Whisper, when a model is downloaded; otherwise Android speech recognition. The screen shows which one is in use, such as "Automatic: Rambler".
 - **Google on-device speech recognition**: the recognizer of the Speech Recognition & Synthesis app, with its offline language packs, in the language of the phone. On Android 13 and later, it adds punctuation and capital letters. When the language of the phone has no language pack, the row **Download** (language) **for on-device recognition** opens the download screen of Speech Recognition & Synthesis.
 - **Rambler (Gemini API)**: the Gemini 3.5 Transcribe model, through the Gemini API key set in AI services. It removes filler words, resolves self-corrections, and formats punctuation, numbers and lists. See [](#descriptions) for the Gemini API key.
 - **Whisper**: recognition on the phone, with a downloaded Whisper model. See [](#typing-whisper-models).
@@ -202,7 +202,7 @@ Go to **Typing** > **Dictation** > **Speech recognition**, and choose one of the
 
 A choice that can't be used falls back to the same order as **Automatic**. Google on-device and Android speech recognition start again after each pause until you stop dictation. If Rambler doesn't respond, the recording is transcribed with Whisper when a model is downloaded.
 
-With **Rambler live transcription** on, SandFly streams the recording while you speak, and receives the text of each phrase when you pause, so the text is typed sooner after you stop. If the stream fails, SandFly sends the whole recording when you stop. It's on by default, and shown only when there is a Gemini API key.
+With **Rambler live transcription** on, Shnikrider streams the recording while you speak, and receives the text of each phrase when you pause, so the text is typed sooner after you stop. If the stream fails, Shnikrider sends the whole recording when you stop. It's on by default, and shown only when there is a Gemini API key.
 
 Note: The recording is sent to Google with Rambler. With a free-tier Gemini API key, Google may use the audio and text to improve its products; with a paid-tier key, it doesn't.
 
@@ -215,7 +215,7 @@ Whisper recognizes speech on the phone, so the recording stays on the phone. **T
 
 To use a model:
 
-1. Choose a model. SandFly downloads it, after a confirmation on mobile data.
+1. Choose a model. Shnikrider downloads it, after a confirmation on mobile data.
 2. To change to another downloaded model, choose it, then choose **Use**. To remove a model, choose it, then choose **Delete**.
 
 The first model that you download is used. Whisper uses the language of the phone when it is known, and otherwise detects the language.
@@ -226,35 +226,35 @@ The first model that you download is used. Whisper uses the language of the phon
 
 #### Correct dictation with AI {#typing-dictation-correction}
 
-With **Typing** > **Dictation** > **Correct dictation with AI** on, SandFly sends the text from Google on-device, Whisper or Android speech recognition to an AI service before typing it, with up to 300 characters of the text before the cursor. The service removes filler words, stutters and false starts, resolves self-corrections ("two, no, three" becomes "three"), adds punctuation and capital letters, corrects misheard words, and formats numbers, dates and lists. It's on by default. Text from Rambler isn't sent again, and dictation into a password field isn't sent.
+With **Typing** > **Dictation** > **Correct dictation with AI** on, Shnikrider sends the text from Google on-device, Whisper or Android speech recognition to an AI service before typing it, with up to 300 characters of the text before the cursor. The service removes filler words, stutters and false starts, resolves self-corrections ("two, no, three" becomes "three"), adds punctuation and capital letters, corrects misheard words, and formats numbers, dates and lists. It's on by default. Text from Rambler isn't sent again, and dictation into a password field isn't sent.
 
 - **AI service for dictation**: **Same as AI services** (the default), any AI service that is set up, or **On-device AI** when its model is downloaded. With On-device AI, all of dictation stays on the phone. See [](#descriptions).
 - **Correction prompt**: the instructions that the AI service receives, such as a language or style. The field starts with the built-in prompt. Saving it unchanged or empty keeps the built-in prompt.
 
-If the service doesn't respond within 20 seconds (60 seconds for On-device AI), or returns text much longer than the speech, SandFly types the text as recognized. Running **Dictate** before the service responds does the same at once.
+If the service doesn't respond within 20 seconds (60 seconds for On-device AI), or returns text much longer than the speech, Shnikrider types the text as recognized. Running **Dictate** before the service responds does the same at once.
 
 #### Other dictation settings {#typing-dictation-settings}
 
 In **Typing** > **Dictation**:
 
 - **Auto stop after silence**: stops recording after 3, 5, 10, 15 or 30 seconds, or 1 minute, without speech. The default is **Off**.
-- **Speak dictated text**: reads the text after SandFly types it, except in password fields. Off by default.
-- **Keep recognition models loaded**: how long a Whisper model and the On-device AI model stay in memory after use: **Unload after use** (the default), 5, 15 or 30 minutes, or **Until SandFly stops**. A loaded model starts sooner and uses memory.
+- **Speak dictated text**: reads the text after Shnikrider types it, except in password fields. Off by default.
+- **Keep recognition models loaded**: how long a Whisper model and the On-device AI model stay in memory after use: **Unload after use** (the default), 5, 15 or 30 minutes, or **Until Shnikrider stops**. A loaded model starts sooner and uses memory.
 - **Model download server**: where models are downloaded from, **Hugging Face** (the default) or **hf-mirror.com**.
 
 ### Handwriting keyboard {#typing-handwriting}
 
-SandFly handwriting is a keyboard that types what you write on the screen with one finger. It is available on phones and tablets with Android 11 or later. The keyboard fills the screen, and while SandFly is on, touches on it go straight to it instead of through touch exploration.
+Shnikrider handwriting is a keyboard that types what you write on the screen with one finger. It is available on phones and tablets with Android 11 or later. The keyboard fills the screen, and while Shnikrider is on, touches on it go straight to it instead of through touch exploration.
 
 #### Turn on the handwriting keyboard {#typing-handwriting-turn-on}
 
 1. Go to **Typing** > **Handwriting keyboard**. Android keyboard settings open.
-2. Turn on **SandFly handwriting**.
-3. In a text field, choose **SandFly handwriting** as the keyboard, such as with the **Switch keyboard** command or the keyboard switcher of Android.
+2. Turn on **Shnikrider handwriting**.
+3. In a text field, choose **Shnikrider handwriting** as the keyboard, such as with the **Switch keyboard** command or the keyboard switcher of Android.
 
 The first time the keyboard opens, a tutorial goes through writing a letter, a word and each gesture, and goes on when you do each step. Nothing is typed into the field during the tutorial. To end it early, swipe down with three fingers. To open it again, tap with three fingers.
 
-Handwriting is recognized on the phone by Google ML Kit, in the language of the phone. The first time, SandFly shows a dialog to download the recognition model, about 20 MB, and announces when it has downloaded.
+Handwriting is recognized on the phone by Google ML Kit, in the language of the phone. The first time, Shnikrider shows a dialog to download the recognition model, about 20 MB, and announces when it has downloaded.
 
 #### Write with the handwriting keyboard {#typing-handwriting-write}
 
@@ -273,10 +273,10 @@ Write a letter, several letters or a whole word anywhere on the screen. Strokes 
 | Three-finger swipe right or left | Change to the next or previous keyboard (Android 9 and later) |
 | Three-finger tap | Open the tutorial |
 
-**Typing** > **Keyboard echo** > **Handwriting keyboard** sets what the keyboard reads as you type: each piece of writing, each word when a space or new line ends it, both, or nothing. Deleted characters and the readings that replace the last writing are read whatever the echo. In text fields of SandFly, the text before the cursor isn't read, and a deletion is read only as "Deleted".
+**Typing** > **Keyboard echo** > **Handwriting keyboard** sets what the keyboard reads as you type: each piece of writing, each word when a space or new line ends it, both, or nothing. Deleted characters and the readings that replace the last writing are read whatever the echo. In text fields of Shnikrider, the text before the cursor isn't read, and a deletion is read only as "Deleted".
 
 While the handwriting keyboard is shown, only commands that open no window run, such as navigation and reading controls.
 
 ### Physical keyboards {#typing-physical-keyboard}
 
-While a physical keyboard is connected, the **Physical keyboard** group of **Typing** has **Letter keys press keypad buttons**, **Enter sends messages**, **SandFly keyboard**, **Held keys type** and **Android physical keyboard settings**. These settings are described in [](#keyboards).
+While a physical keyboard is connected, the **Physical keyboard** group of **Typing** has **Letter keys press keypad buttons**, **Enter sends messages**, **Shnikrider keyboard**, **Held keys type** and **Android physical keyboard settings**. These settings are described in [](#keyboards).

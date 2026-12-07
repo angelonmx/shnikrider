@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Pagbabasa</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> o <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> para baguhin ang kontrol sa pagbabasa. Piliin ang <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Isara ang tutorial</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> para kopyahin sa clipboard ang huling text na sinabi ng SandFly.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> para kopyahin sa clipboard ang huling text na sinabi ng Shnikrider.</string>
     <string name="sandfly_tutorial_commands_intro">Gumagana ang mga command na ito sa bawat screen.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> para maghanap ng text sa screen. Sa araling ito, sinasabi ng tutorial ang ginagawa nito sa halip.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> para i-off ang pagsasalita, at ulitin para i-on ito. Sa araling ito, sinasabi ng tutorial ang ginagawa nito sa halip.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Mga kapaki-pakinabang na command</string>
     <string name="sandfly_tutorial_contents">Nilalaman</string>
     <string name="sandfly_tutorial_contents_intro">Mga aralin, ayon sa pagkakasunod-sunod. Puwedeng buksan nang hiwalay ang bawat isa.</string>
-    <string name="sandfly_tutorial_continuous_intro">Kayang magbasa ng SandFly mula sa naka-focus na item hanggang sa dulo ng screen nang hindi nagsu-swipe. Humihinto ang pagbabasa kapag pinindot ang screen.</string>
+    <string name="sandfly_tutorial_continuous_intro">Kayang magbasa ng Shnikrider mula sa naka-focus na item hanggang sa dulo ng screen nang hindi nagsu-swipe. Humihinto ang pagbabasa kapag pinindot ang screen.</string>
     <string name="sandfly_tutorial_continuous_move">Pumunta sa unang linya ng recipe.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> para magbasa mula sa naka-focus na item.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> para buksan ang menu ng SandFly, pagkatapos ay piliin ang <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> para buksan ang menu ng Shnikrider, pagkatapos ay piliin ang <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Tuloy-tuloy na pagbabasa</string>
     <string name="sandfly_tutorial_details">Mga Detalye</string>
     <string name="sandfly_tutorial_details_shown">Mesa para sa 2 nang 7 PM, sa tabi ng bintana.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, aralin <xliff:g id="number" example="3">%2$d</xliff:g> sa <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Item <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> para isara ang menu.</string>
-    <string name="sandfly_tutorial_menu_intro">May mga command ang menu ng SandFly para sa naka-focus na item at sa kasalukuyang screen.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> para buksan ang menu ng SandFly. Mag-swipe sa mga command nito. Isinasara ng <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> ang menu.</string>
-    <string name="sandfly_tutorial_menu_title">Menu ng SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">May mga command ang menu ng Shnikrider para sa naka-focus na item at sa kasalukuyang screen.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> para buksan ang menu ng Shnikrider. Mag-swipe sa mga command nito. Isinasara ng <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> ang menu.</string>
+    <string name="sandfly_tutorial_menu_title">Menu ng Shnikrider</string>
     <string name="sandfly_tutorial_message">Mensahe mula kay Sam: Tanghalian nang 12?</string>
     <string name="sandfly_tutorial_message_archive">I-archive</string>
     <string name="sandfly_tutorial_message_delete">I-delete</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Buwan</string>
     <string name="sandfly_tutorial_tile_star">Bituin</string>
     <string name="sandfly_tutorial_tile_sun">Araw</string>
-    <string name="sandfly_tutorial_title">Tutorial sa SandFly</string>
+    <string name="sandfly_tutorial_title">Tutorial sa Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">I-delete ang huling titik gamit ang Delete key ng keyboard.</string>
     <string name="sandfly_tutorial_typing_intro">Kapag na-activate ang text field, magbubukas ang keyboard. Pindutin ang isang key para marinig ito, at iangat ang iyong daliri para i-type ito.</string>
     <string name="sandfly_tutorial_typing_open">Pumunta sa field na <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> para magsimulang mag-type.</string>
     <string name="sandfly_tutorial_typing_title">Pagta-type</string>
     <string name="sandfly_tutorial_typing_type">I-type ang salitang <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">pusa</string>
-    <string name="sandfly_tutorial_welcome_intro">Itinuturo ng tutorial na ito ang mga galaw ng SandFly. Nagbibigay ng tagubilin ang bawat aralin, naghihintay hanggang magawa mo ito gamit ang sarili mong mga galaw, at saka ibibigay ang susunod. Ang tagubilin ang unang item pagkatapos ng pangalan ng aralin. Inililista ng Nilalaman ang bawat aralin, at muling bumubukas ang tutorial sa araling huli mong ginawa.</string>
+    <string name="sandfly_tutorial_welcome_intro">Itinuturo ng tutorial na ito ang mga galaw ng Shnikrider. Nagbibigay ng tagubilin ang bawat aralin, naghihintay hanggang magawa mo ito gamit ang sarili mong mga galaw, at saka ibibigay ang susunod. Ang tagubilin ang unang item pagkatapos ng pangalan ng aralin. Inililista ng Nilalaman ang bawat aralin, at muling bumubukas ang tutorial sa araling huli mong ginawa.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> kahit saan sa screen para magsimula.</string>
     <string name="sandfly_tutorial_welcome_title">Welcome</string>
 </resources>

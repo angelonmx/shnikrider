@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">വായന</string>
     <string name="sandfly_tutorial_choose_reading_control">വായനാ നിയന്ത്രണം മാറ്റാൻ <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> അല്ലെങ്കിൽ <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>. <xliff:g id="reading_control" example="Words">%3$s</xliff:g> തിരഞ്ഞെടുക്കുക.</string>
     <string name="sandfly_tutorial_close">ട്യൂട്ടോറിയൽ അടയ്ക്കുക</string>
-    <string name="sandfly_tutorial_commands_copy">SandFly അവസാനം പറഞ്ഞ ടെക്സ്റ്റ് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്താൻ <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_commands_copy">Shnikrider അവസാനം പറഞ്ഞ ടെക്സ്റ്റ് ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്താൻ <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_commands_intro">ഈ കമാൻഡുകൾ എല്ലാ സ്ക്രീനിലും പ്രവർത്തിക്കുന്നു.</string>
     <string name="sandfly_tutorial_commands_search">സ്ക്രീനിൽ ടെക്സ്റ്റ് തിരയാൻ <xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>. ഈ പാഠത്തിൽ, പകരം അത് എന്ത് ചെയ്യുമെന്ന് ട്യൂട്ടോറിയൽ പറയുന്നു.</string>
     <string name="sandfly_tutorial_commands_speech_off">സംഭാഷണം ഓഫാക്കാൻ <xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>, ഓണാക്കാൻ വീണ്ടും. ഈ പാഠത്തിൽ, പകരം അത് എന്ത് ചെയ്യുമെന്ന് ട്യൂട്ടോറിയൽ പറയുന്നു.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">ഉപയോഗപ്രദമായ കമാൻഡുകൾ</string>
     <string name="sandfly_tutorial_contents">ഉള്ളടക്കം</string>
     <string name="sandfly_tutorial_contents_intro">പാഠങ്ങൾ, ക്രമത്തിൽ. ഓരോന്നും പ്രത്യേകം തുറക്കാം.</string>
-    <string name="sandfly_tutorial_continuous_intro">സ്വൈപ്പ് ചെയ്യാതെ തന്നെ ഫോക്കസ് ചെയ്ത ഇനം മുതൽ സ്ക്രീനിന്റെ അവസാനം വരെ SandFly-ക്ക് വായിക്കാനാകും. സ്ക്രീനിൽ തൊട്ടാൽ വായന നിർത്തും.</string>
+    <string name="sandfly_tutorial_continuous_intro">സ്വൈപ്പ് ചെയ്യാതെ തന്നെ ഫോക്കസ് ചെയ്ത ഇനം മുതൽ സ്ക്രീനിന്റെ അവസാനം വരെ Shnikrider-ക്ക് വായിക്കാനാകും. സ്ക്രീനിൽ തൊട്ടാൽ വായന നിർത്തും.</string>
     <string name="sandfly_tutorial_continuous_move">പാചകക്കുറിപ്പിന്റെ ആദ്യ വരിയിലേക്ക് നീങ്ങുക.</string>
     <string name="sandfly_tutorial_continuous_read">ഫോക്കസ് ചെയ്ത ഇനത്തിൽ നിന്ന് വായിക്കാൻ <xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">SandFly മെനു തുറക്കാൻ <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, തുടർന്ന് <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> തിരഞ്ഞെടുക്കുക.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">Shnikrider മെനു തുറക്കാൻ <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, തുടർന്ന് <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> തിരഞ്ഞെടുക്കുക.</string>
     <string name="sandfly_tutorial_continuous_title">തുടർച്ചയായി വായിക്കൽ</string>
     <string name="sandfly_tutorial_details">വിശദാംശങ്ങൾ</string>
     <string name="sandfly_tutorial_details_shown">2 പേർക്കുള്ള മേശ, രാത്രി 7 മണിക്ക്, ജനലിനരികിൽ.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, പാഠം <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">ഇനം <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">മെനു അടയ്ക്കാൻ <xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>.</string>
-    <string name="sandfly_tutorial_menu_intro">ഫോക്കസ് ചെയ്ത ഇനത്തിനും നിലവിലെ സ്ക്രീനിനുമുള്ള കമാൻഡുകൾ SandFly മെനുവിലുണ്ട്.</string>
-    <string name="sandfly_tutorial_menu_open">SandFly മെനു തുറക്കാൻ <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>. അതിന്റെ കമാൻഡുകളിലൂടെ സ്വൈപ്പ് ചെയ്യുക. മെനു അടയ്ക്കാൻ <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly മെനു</string>
+    <string name="sandfly_tutorial_menu_intro">ഫോക്കസ് ചെയ്ത ഇനത്തിനും നിലവിലെ സ്ക്രീനിനുമുള്ള കമാൻഡുകൾ Shnikrider മെനുവിലുണ്ട്.</string>
+    <string name="sandfly_tutorial_menu_open">Shnikrider മെനു തുറക്കാൻ <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>. അതിന്റെ കമാൻഡുകളിലൂടെ സ്വൈപ്പ് ചെയ്യുക. മെനു അടയ്ക്കാൻ <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider മെനു</string>
     <string name="sandfly_tutorial_message">സാമിൽ നിന്നുള്ള സന്ദേശം: ഉച്ചയ്ക്ക് 12 മണിക്ക് ഊണ്?</string>
     <string name="sandfly_tutorial_message_archive">ആർക്കൈവ് ചെയ്യുക</string>
     <string name="sandfly_tutorial_message_delete">ഇല്ലാതാക്കുക</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">ചന്ദ്രൻ</string>
     <string name="sandfly_tutorial_tile_star">നക്ഷത്രം</string>
     <string name="sandfly_tutorial_tile_sun">സൂര്യൻ</string>
-    <string name="sandfly_tutorial_title">SandFly ട്യൂട്ടോറിയൽ</string>
+    <string name="sandfly_tutorial_title">Shnikrider ട്യൂട്ടോറിയൽ</string>
     <string name="sandfly_tutorial_typing_delete">കീബോർഡിന്റെ ഇല്ലാതാക്കൽ കീ ഉപയോഗിച്ച് അവസാന അക്ഷരം ഇല്ലാതാക്കുക.</string>
     <string name="sandfly_tutorial_typing_intro">ഒരു ടെക്സ്റ്റ് ഫീൽഡ് സജീവമാക്കുമ്പോൾ കീബോർഡ് തുറക്കുന്നു. ഒരു കീ കേൾക്കാൻ അതിൽ തൊടുക, ടൈപ്പ് ചെയ്യാൻ വിരൽ ഉയർത്തുക.</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> ഫീൽഡിലേക്ക് നീങ്ങുക. ടൈപ്പ് ചെയ്യാൻ തുടങ്ങാൻ <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_title">ടൈപ്പ് ചെയ്യൽ</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> എന്ന വാക്ക് ടൈപ്പ് ചെയ്യുക.</string>
     <string name="sandfly_tutorial_typing_word">പാൽ</string>
-    <string name="sandfly_tutorial_welcome_intro">ഈ ട്യൂട്ടോറിയൽ SandFly-യുടെ ജെസ്‌ച്ചറുകൾ പഠിപ്പിക്കുന്നു. ഓരോ പാഠവും ഒരു നിർദ്ദേശം നൽകുന്നു, നിങ്ങളുടെ സ്വന്തം ജെസ്‌ച്ചറുകൾ ഉപയോഗിച്ച് നിങ്ങൾ അത് ചെയ്യുന്നത് വരെ കാത്തിരിക്കുന്നു, തുടർന്ന് അടുത്തത് നൽകുന്നു. പാഠത്തിന്റെ പേരിന് ശേഷമുള്ള ആദ്യ ഇനമാണ് നിർദ്ദേശം. “ഉള്ളടക്കം” എല്ലാ പാഠങ്ങളും ലിസ്റ്റ് ചെയ്യുന്നു, നിങ്ങൾ ഉണ്ടായിരുന്ന പാഠത്തിൽ തന്നെ ട്യൂട്ടോറിയൽ വീണ്ടും തുറക്കുന്നു.</string>
+    <string name="sandfly_tutorial_welcome_intro">ഈ ട്യൂട്ടോറിയൽ Shnikrider-യുടെ ജെസ്‌ച്ചറുകൾ പഠിപ്പിക്കുന്നു. ഓരോ പാഠവും ഒരു നിർദ്ദേശം നൽകുന്നു, നിങ്ങളുടെ സ്വന്തം ജെസ്‌ച്ചറുകൾ ഉപയോഗിച്ച് നിങ്ങൾ അത് ചെയ്യുന്നത് വരെ കാത്തിരിക്കുന്നു, തുടർന്ന് അടുത്തത് നൽകുന്നു. പാഠത്തിന്റെ പേരിന് ശേഷമുള്ള ആദ്യ ഇനമാണ് നിർദ്ദേശം. “ഉള്ളടക്കം” എല്ലാ പാഠങ്ങളും ലിസ്റ്റ് ചെയ്യുന്നു, നിങ്ങൾ ഉണ്ടായിരുന്ന പാഠത്തിൽ തന്നെ ട്യൂട്ടോറിയൽ വീണ്ടും തുറക്കുന്നു.</string>
     <string name="sandfly_tutorial_welcome_start">ആരംഭിക്കാൻ സ്ക്രീനിൽ എവിടെയെങ്കിലും <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_welcome_title">സ്വാഗതം</string>
 </resources>

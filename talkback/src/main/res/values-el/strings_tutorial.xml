@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Ανάγνωση</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> ή <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>: αλλάξτε το στοιχείο ελέγχου ανάγνωσης. Επιλέξτε «<xliff:g id="reading_control" example="Words">%3$s</xliff:g>».</string>
     <string name="sandfly_tutorial_close">Κλείσιμο οδηγού</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: αντιγράψτε στο πρόχειρο το τελευταίο κείμενο που εκφώνησε το SandFly.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>: αντιγράψτε στο πρόχειρο το τελευταίο κείμενο που εκφώνησε το Shnikrider.</string>
     <string name="sandfly_tutorial_commands_intro">Αυτές οι εντολές λειτουργούν σε κάθε οθόνη.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>: αναζητήστε κείμενο στην οθόνη. Σε αυτό το μάθημα, ο οδηγός λέει τι κάνει αντί να το κάνει.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>: απενεργοποιήστε την ομιλία και ξανά για να την ενεργοποιήσετε. Σε αυτό το μάθημα, ο οδηγός λέει τι κάνει αντί να το κάνει.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Χρήσιμες εντολές</string>
     <string name="sandfly_tutorial_contents">Περιεχόμενα</string>
     <string name="sandfly_tutorial_contents_intro">Τα μαθήματα, με τη σειρά. Κάθε μάθημα ανοίγει και μεμονωμένα.</string>
-    <string name="sandfly_tutorial_continuous_intro">Το SandFly μπορεί να διαβάζει από το εστιασμένο στοιχείο έως το τέλος της οθόνης χωρίς σύρσιμο. Το άγγιγμα της οθόνης σταματά την ανάγνωση.</string>
+    <string name="sandfly_tutorial_continuous_intro">Το Shnikrider μπορεί να διαβάζει από το εστιασμένο στοιχείο έως το τέλος της οθόνης χωρίς σύρσιμο. Το άγγιγμα της οθόνης σταματά την ανάγνωση.</string>
     <string name="sandfly_tutorial_continuous_move">Μεταβείτε στην πρώτη γραμμή της συνταγής.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>: διαβάστε από το εστιασμένο στοιχείο.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: ανοίξτε το μενού SandFly και μετά επιλέξτε «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>».</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: ανοίξτε το μενού Shnikrider και μετά επιλέξτε «<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>».</string>
     <string name="sandfly_tutorial_continuous_title">Συνεχής ανάγνωση</string>
     <string name="sandfly_tutorial_details">Λεπτομέρειες</string>
     <string name="sandfly_tutorial_details_shown">Τραπέζι για 2 στις 7 μ.μ., δίπλα στο παράθυρο.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, μάθημα <xliff:g id="number" example="3">%2$d</xliff:g> από <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Στοιχείο <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>: κλείστε το μενού.</string>
-    <string name="sandfly_tutorial_menu_intro">Το μενού SandFly έχει εντολές για το εστιασμένο στοιχείο και την τρέχουσα οθόνη.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: ανοίξτε το μενού SandFly. Σύρετε για να περάσετε από τις εντολές του. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>: κλείνει το μενού.</string>
-    <string name="sandfly_tutorial_menu_title">Μενού SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Το μενού Shnikrider έχει εντολές για το εστιασμένο στοιχείο και την τρέχουσα οθόνη.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>: ανοίξτε το μενού Shnikrider. Σύρετε για να περάσετε από τις εντολές του. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>: κλείνει το μενού.</string>
+    <string name="sandfly_tutorial_menu_title">Μενού Shnikrider</string>
     <string name="sandfly_tutorial_message">Μήνυμα από τον Σάμη: Μεσημεριανό στις 12;</string>
     <string name="sandfly_tutorial_message_archive">Αρχειοθέτηση</string>
     <string name="sandfly_tutorial_message_delete">Διαγραφή</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Φεγγάρι</string>
     <string name="sandfly_tutorial_tile_star">Αστέρι</string>
     <string name="sandfly_tutorial_tile_sun">Ήλιος</string>
-    <string name="sandfly_tutorial_title">Οδηγός SandFly</string>
+    <string name="sandfly_tutorial_title">Οδηγός Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Διαγράψτε το τελευταίο γράμμα με το πλήκτρο Διαγραφή του πληκτρολογίου.</string>
     <string name="sandfly_tutorial_typing_intro">Η ενεργοποίηση ενός πεδίου κειμένου ανοίγει το πληκτρολόγιο. Αγγίξτε ένα πλήκτρο για να το ακούσετε και σηκώστε το δάχτυλο για να το πληκτρολογήσετε.</string>
     <string name="sandfly_tutorial_typing_open">Μεταβείτε στο πεδίο «<xliff:g id="field" example="Name">%2$s</xliff:g>». <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>: ξεκινήστε την πληκτρολόγηση.</string>
     <string name="sandfly_tutorial_typing_title">Πληκτρολόγηση</string>
     <string name="sandfly_tutorial_typing_type">Πληκτρολογήστε τη λέξη «<xliff:g id="word" example="cat">%1$s</xliff:g>».</string>
     <string name="sandfly_tutorial_typing_word">γάτα</string>
-    <string name="sandfly_tutorial_welcome_intro">Αυτός ο οδηγός διδάσκει τις κινήσεις του SandFly. Κάθε μάθημα δίνει μια οδηγία, περιμένει μέχρι να την εκτελέσετε με τις δικές σας κινήσεις και μετά δίνει την επόμενη. Η οδηγία είναι το πρώτο στοιχείο μετά το όνομα του μαθήματος. Τα Περιεχόμενα παραθέτουν κάθε μάθημα, και ο οδηγός ανοίγει ξανά στο μάθημα όπου βρισκόσασταν.</string>
+    <string name="sandfly_tutorial_welcome_intro">Αυτός ο οδηγός διδάσκει τις κινήσεις του Shnikrider. Κάθε μάθημα δίνει μια οδηγία, περιμένει μέχρι να την εκτελέσετε με τις δικές σας κινήσεις και μετά δίνει την επόμενη. Η οδηγία είναι το πρώτο στοιχείο μετά το όνομα του μαθήματος. Τα Περιεχόμενα παραθέτουν κάθε μάθημα, και ο οδηγός ανοίγει ξανά στο μάθημα όπου βρισκόσασταν.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> οπουδήποτε στην οθόνη: ξεκινήστε.</string>
     <string name="sandfly_tutorial_welcome_title">Καλώς ορίσατε</string>
 </resources>

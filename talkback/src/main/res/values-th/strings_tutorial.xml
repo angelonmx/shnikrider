@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">การอ่าน</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> หรือ <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> เพื่อเปลี่ยนการควบคุมการอ่าน เลือก <xliff:g id="reading_control" example="Words">%3$s</xliff:g></string>
     <string name="sandfly_tutorial_close">ปิดบทแนะนำ</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> เพื่อคัดลอกข้อความล่าสุดที่ SandFly พูดไปยังคลิปบอร์ด</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> เพื่อคัดลอกข้อความล่าสุดที่ Shnikrider พูดไปยังคลิปบอร์ด</string>
     <string name="sandfly_tutorial_commands_intro">คำสั่งเหล่านี้ใช้ได้ในทุกหน้าจอ</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> เพื่อค้นหาข้อความบนหน้าจอ ในบทเรียนนี้ บทแนะนำจะบอกว่าคำสั่งทำอะไรแทนการทำงานจริง</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> เพื่อปิดเสียงพูด และทำอีกครั้งเพื่อเปิด ในบทเรียนนี้ บทแนะนำจะบอกว่าคำสั่งทำอะไรแทนการทำงานจริง</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">คำสั่งที่มีประโยชน์</string>
     <string name="sandfly_tutorial_contents">สารบัญ</string>
     <string name="sandfly_tutorial_contents_intro">บทเรียนตามลำดับ เปิดแต่ละบทแยกกันได้</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly อ่านจากรายการที่โฟกัสไปจนถึงท้ายหน้าจอได้โดยไม่ต้องปัด การแตะหน้าจอจะหยุดการอ่าน</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider อ่านจากรายการที่โฟกัสไปจนถึงท้ายหน้าจอได้โดยไม่ต้องปัด การแตะหน้าจอจะหยุดการอ่าน</string>
     <string name="sandfly_tutorial_continuous_move">ไปที่บรรทัดแรกของสูตรอาหาร</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> เพื่ออ่านจากรายการที่โฟกัส</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> เพื่อเปิดเมนู SandFly แล้วเลือก <xliff:g id="command" example="Read from focused item">%2$s</xliff:g></string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> เพื่อเปิดเมนู Shnikrider แล้วเลือก <xliff:g id="command" example="Read from focused item">%2$s</xliff:g></string>
     <string name="sandfly_tutorial_continuous_title">การอ่านต่อเนื่อง</string>
     <string name="sandfly_tutorial_details">รายละเอียด</string>
     <string name="sandfly_tutorial_details_shown">โต๊ะสำหรับ 2 คน เวลา 19:00 น. ริมหน้าต่าง</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, บทเรียนที่ <xliff:g id="number" example="3">%2$d</xliff:g> จาก <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">รายการ <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> เพื่อปิดเมนู</string>
-    <string name="sandfly_tutorial_menu_intro">เมนู SandFly มีคำสั่งสำหรับรายการที่โฟกัสและหน้าจอปัจจุบัน</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> เพื่อเปิดเมนู SandFly ปัดไล่ดูคำสั่งในเมนู <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> จะปิดเมนู</string>
-    <string name="sandfly_tutorial_menu_title">เมนู SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">เมนู Shnikrider มีคำสั่งสำหรับรายการที่โฟกัสและหน้าจอปัจจุบัน</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> เพื่อเปิดเมนู Shnikrider ปัดไล่ดูคำสั่งในเมนู <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> จะปิดเมนู</string>
+    <string name="sandfly_tutorial_menu_title">เมนู Shnikrider</string>
     <string name="sandfly_tutorial_message">ข้อความจาก Sam: กินข้าวกลางวันตอนเที่ยงไหม</string>
     <string name="sandfly_tutorial_message_archive">เก็บถาวร</string>
     <string name="sandfly_tutorial_message_delete">ลบ</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">ดวงจันทร์</string>
     <string name="sandfly_tutorial_tile_star">ดาว</string>
     <string name="sandfly_tutorial_tile_sun">ดวงอาทิตย์</string>
-    <string name="sandfly_tutorial_title">บทแนะนำของ SandFly</string>
+    <string name="sandfly_tutorial_title">บทแนะนำของ Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">ลบตัวอักษรตัวสุดท้ายด้วยแป้นลบของแป้นพิมพ์</string>
     <string name="sandfly_tutorial_typing_intro">การเปิดใช้งานช่องข้อความจะเปิดแป้นพิมพ์ แตะแป้นเพื่อฟังแป้นนั้น แล้วยกนิ้วขึ้นเพื่อพิมพ์</string>
     <string name="sandfly_tutorial_typing_open">ไปที่ช่อง <xliff:g id="field" example="Name">%2$s</xliff:g> <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> เพื่อเริ่มพิมพ์</string>
     <string name="sandfly_tutorial_typing_title">การพิมพ์</string>
     <string name="sandfly_tutorial_typing_type">พิมพ์คำว่า <xliff:g id="word" example="cat">%1$s</xliff:g></string>
     <string name="sandfly_tutorial_typing_word">แมว</string>
-    <string name="sandfly_tutorial_welcome_intro">บทแนะนำนี้สอนท่าทางสัมผัสของ SandFly แต่ละบทเรียนจะให้คำแนะนำ รอจนกว่าคุณทำตามด้วยท่าทางสัมผัสของคุณเอง แล้วจึงให้คำแนะนำถัดไป คำแนะนำคือรายการแรกต่อจากชื่อบทเรียน สารบัญแสดงทุกบทเรียน และบทแนะนำจะเปิดอีกครั้งที่บทเรียนที่คุณเรียนอยู่</string>
+    <string name="sandfly_tutorial_welcome_intro">บทแนะนำนี้สอนท่าทางสัมผัสของ Shnikrider แต่ละบทเรียนจะให้คำแนะนำ รอจนกว่าคุณทำตามด้วยท่าทางสัมผัสของคุณเอง แล้วจึงให้คำแนะนำถัดไป คำแนะนำคือรายการแรกต่อจากชื่อบทเรียน สารบัญแสดงทุกบทเรียน และบทแนะนำจะเปิดอีกครั้งที่บทเรียนที่คุณเรียนอยู่</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> ที่ใดก็ได้บนหน้าจอเพื่อเริ่ม</string>
     <string name="sandfly_tutorial_welcome_title">ยินดีต้อนรับ</string>
 </resources>

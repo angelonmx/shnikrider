@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">ንባብ</string>
     <string name="sandfly_tutorial_choose_reading_control">የንባብ መቆጣጠሪያውን ለመቀየር <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> ወይም <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>። <xliff:g id="reading_control" example="Words">%3$s</xliff:g>ን ይምረጡ።</string>
     <string name="sandfly_tutorial_close">አጋዥ ሥልጠናን ዝጋ</string>
-    <string name="sandfly_tutorial_commands_copy">SandFly የተናገረውን የመጨረሻ ጽሑፍ ወደ ቅንጥብ ሰሌዳው ለመቅዳት <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>።</string>
+    <string name="sandfly_tutorial_commands_copy">Shnikrider የተናገረውን የመጨረሻ ጽሑፍ ወደ ቅንጥብ ሰሌዳው ለመቅዳት <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>።</string>
     <string name="sandfly_tutorial_commands_intro">እነዚህ ትዕዛዞች በእያንዳንዱ ማያ ገጽ ላይ ይሠራሉ።</string>
     <string name="sandfly_tutorial_commands_search">በማያ ገጹ ላይ ጽሑፍ ለመፈለግ <xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>። በዚህ ትምህርት ውስጥ፣ አጋዥ ሥልጠናው በምትኩ የሚያደርገውን ይናገራል።</string>
     <string name="sandfly_tutorial_commands_speech_off">ንግግርን ለማጥፋት <xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>፣ እና ለማብራት እንደገና። በዚህ ትምህርት ውስጥ፣ አጋዥ ሥልጠናው በምትኩ የሚያደርገውን ይናገራል።</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">ጠቃሚ ትዕዛዞች</string>
     <string name="sandfly_tutorial_contents">ማውጫ</string>
     <string name="sandfly_tutorial_contents_intro">ትምህርቶች፣ በቅደም ተከተል። እያንዳንዱ ለብቻው ሊከፈት ይችላል።</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly ሳያንሸራትቱ ትኩረት ካለው ንጥል እስከ ማያ ገጹ መጨረሻ ድረስ ማንበብ ይችላል። ማያ ገጹን መንካት ንባብን ያቆማል።</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider ሳያንሸራትቱ ትኩረት ካለው ንጥል እስከ ማያ ገጹ መጨረሻ ድረስ ማንበብ ይችላል። ማያ ገጹን መንካት ንባብን ያቆማል።</string>
     <string name="sandfly_tutorial_continuous_move">ወደ የምግብ አዘገጃጀቱ የመጀመሪያ መስመር ይሂዱ።</string>
     <string name="sandfly_tutorial_continuous_read">ትኩረት ካለው ንጥል ጀምሮ ለማንበብ <xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>።</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">የSandFly ምናሌን ለመክፈት <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>፣ ከዚያ <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>ን ይምረጡ።</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">የShnikrider ምናሌን ለመክፈት <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>፣ ከዚያ <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>ን ይምረጡ።</string>
     <string name="sandfly_tutorial_continuous_title">ያለማቋረጥ ማንበብ</string>
     <string name="sandfly_tutorial_details">ዝርዝሮች</string>
     <string name="sandfly_tutorial_details_shown">ለ2 ሰዎች ጠረጴዛ ምሽት 1 ሰዓት፣ በመስኮቱ አጠገብ።</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>፣ ትምህርት <xliff:g id="number" example="3">%2$d</xliff:g> ከ<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">ንጥል <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">ምናሌውን ለመዝጋት <xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>።</string>
-    <string name="sandfly_tutorial_menu_intro">የSandFly ምናሌ ትኩረት ላለው ንጥል እና ለአሁኑ ማያ ገጽ ትዕዛዞች አሉት።</string>
-    <string name="sandfly_tutorial_menu_open">የSandFly ምናሌን ለመክፈት <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>። በትዕዛዞቹ ውስጥ ያንሸራትቱ። <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> ምናሌውን ይዘጋል።</string>
-    <string name="sandfly_tutorial_menu_title">የSandFly ምናሌ</string>
+    <string name="sandfly_tutorial_menu_intro">የShnikrider ምናሌ ትኩረት ላለው ንጥል እና ለአሁኑ ማያ ገጽ ትዕዛዞች አሉት።</string>
+    <string name="sandfly_tutorial_menu_open">የShnikrider ምናሌን ለመክፈት <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>። በትዕዛዞቹ ውስጥ ያንሸራትቱ። <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> ምናሌውን ይዘጋል።</string>
+    <string name="sandfly_tutorial_menu_title">የShnikrider ምናሌ</string>
     <string name="sandfly_tutorial_message">ከሳም መልዕክት፦ ምሳ በ6 ሰዓት?</string>
     <string name="sandfly_tutorial_message_archive">በማህደር አስቀምጥ</string>
     <string name="sandfly_tutorial_message_delete">ሰርዝ</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">ጨረቃ</string>
     <string name="sandfly_tutorial_tile_star">ኮከብ</string>
     <string name="sandfly_tutorial_tile_sun">ፀሐይ</string>
-    <string name="sandfly_tutorial_title">SandFly አጋዥ ስልጠና</string>
+    <string name="sandfly_tutorial_title">Shnikrider አጋዥ ስልጠና</string>
     <string name="sandfly_tutorial_typing_delete">የመጨረሻውን ፊደል በቁልፍ ሰሌዳው የሰርዝ ቁልፍ ይሰርዙ።</string>
     <string name="sandfly_tutorial_typing_intro">የጽሑፍ መስክን ማግበር የቁልፍ ሰሌዳውን ይከፍታል። ለመስማት ቁልፍን ይንኩ፣ እና ለመተየብ ጣትዎን ያንሱ።</string>
     <string name="sandfly_tutorial_typing_open">ወደ <xliff:g id="field" example="Name">%2$s</xliff:g> መስክ ይሂዱ። መተየብ ለመጀመር <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>።</string>
     <string name="sandfly_tutorial_typing_title">መተየብ</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> የሚለውን ቃል ይተይቡ።</string>
     <string name="sandfly_tutorial_typing_word">ድመት</string>
-    <string name="sandfly_tutorial_welcome_intro">ይህ አጋዥ ሥልጠና የSandFlyን የእጅ ምልክቶች ያስተምራል። እያንዳንዱ ትምህርት መመሪያ ይሰጣል፣ በራስዎ የእጅ ምልክቶች እስኪያደርጉት ድረስ ይጠብቃል፣ ከዚያ ቀጣዩን ይሰጣል። መመሪያው ከትምህርቱ ስም በኋላ ያለው የመጀመሪያው ንጥል ነው። ማውጫ እያንዳንዱን ትምህርት ይዘረዝራል፣ እና አጋዥ ሥልጠናው በነበሩበት ትምህርት ላይ እንደገና ይከፈታል።</string>
+    <string name="sandfly_tutorial_welcome_intro">ይህ አጋዥ ሥልጠና የShnikriderን የእጅ ምልክቶች ያስተምራል። እያንዳንዱ ትምህርት መመሪያ ይሰጣል፣ በራስዎ የእጅ ምልክቶች እስኪያደርጉት ድረስ ይጠብቃል፣ ከዚያ ቀጣዩን ይሰጣል። መመሪያው ከትምህርቱ ስም በኋላ ያለው የመጀመሪያው ንጥል ነው። ማውጫ እያንዳንዱን ትምህርት ይዘረዝራል፣ እና አጋዥ ሥልጠናው በነበሩበት ትምህርት ላይ እንደገና ይከፈታል።</string>
     <string name="sandfly_tutorial_welcome_start">ለመጀመር በማያ ገጹ ላይ የትም ቦታ <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>።</string>
     <string name="sandfly_tutorial_welcome_title">እንኳን ደህና መጡ</string>
 </resources>

@@ -45,7 +45,7 @@ import org.json.JSONObject
  */
 object AddonUpdater {
   private const val TAG = "SandFlyAddonUpdate"
-  private const val RELEASE_URL = "https://api.github.com/repos/aaron-gh/SandFly/releases/latest"
+  private const val RELEASE_URL = "https://api.github.com/repos/angelonmx/shnikrider/releases/latest"
   private const val APK_NAME = "sandfly-addon.apk"
   private const val PREFS = "updates"
   private const val KEY_LAST_CHECK = "last_check"

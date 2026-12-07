@@ -81,7 +81,7 @@
             android:title="@string/title_summarize_view"
             app:singleLineTitle="false"
             android:summary="@string/summary_screen_overview_no_actions"/>
-        <!-- SandFly Pro's items, titled by the module and hidden in builds without it. -->
+        <!-- Shnikrider Pro's items, titled by the module and hidden in builds without it. -->
         <com.google.android.accessibility.material.preference.AccessibilitySuiteCheckBoxPreference
             android:layout="@layout/listitem_2texts"
             android:defaultValue="@bool/pref_show_context_menu_recognize_screen_default"

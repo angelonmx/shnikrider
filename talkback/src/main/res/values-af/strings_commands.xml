@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> voer <xliff:g id="old_command" example="Read from top">%2$s</xliff:g> uit. Gebruik dit eerder vir <xliff:g id="new_command" example="Describe image">%3$s</xliff:g>?</string>
     <string name="commands_category_activation">Aktivering</string>
     <string name="commands_category_media">Media en volume</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Rollees</string>
     <string name="commands_category_speech">Spraak</string>
     <string name="commands_category_tables">Tabelle</string>
     <string name="commands_category_web">Web</string>
     <string name="item_list_current">Huidig</string>
     <string name="item_list_not_in_reading_controls">Nie in leeskontroles nie</string>
-    <string name="item_list_not_in_sandfly_menu">Nie in SandFly-kieslys nie</string>
+    <string name="item_list_not_in_sandfly_menu">Nie in Shnikrider-kieslys nie</string>
     <string name="item_list_options">Opsies</string>
     <string name="sounds_category_sounds">Klanke</string>
     <string name="sounds_category_vibration">Vibrasie</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Vee <xliff:g id="name" example="AI">%1$s</xliff:g> en alles daarin uit?</string>
     <string name="menu_moved">Geskuif na <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Herstel na verstek</string>
-    <string name="menu_reset_confirm">Herstel die SandFly-kieslys na sy verstekitems en -volgorde?</string>
+    <string name="menu_reset_confirm">Herstel die Shnikrider-kieslys na sy verstekitems en -volgorde?</string>
     <string name="menu_assign">Gebare en sleutelbordkortpad</string>
 </resources>

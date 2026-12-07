@@ -60,5 +60,5 @@
     <string name="individual_sound_keyboard_opened">Klavye açıldı</string>
     <string name="individual_sound_keyboard_closed">Klavye kapandı</string>
     <string name="individual_sound_model_loading">Cihaz içi yapay zeka modeli yükleniyor</string>
-    <string name="individual_sound_sandfly_notification">SandFly bildirimi</string>
+    <string name="individual_sound_sandfly_notification">Shnikrider bildirimi</string>
 </resources>

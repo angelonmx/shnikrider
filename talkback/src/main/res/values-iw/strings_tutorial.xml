@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">קריאה</string>
     <string name="sandfly_tutorial_choose_reading_control">מבצעים <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> או <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> כדי לשנות את כפתור ההקראה. בוחרים \"<xliff:g id="reading_control" example="Words">%3$s</xliff:g>\".</string>
     <string name="sandfly_tutorial_close">סגירת המדריך</string>
-    <string name="sandfly_tutorial_commands_copy">מבצעים <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> כדי להעתיק ללוח את הטקסט האחרון ש-SandFly הקריאה.</string>
+    <string name="sandfly_tutorial_commands_copy">מבצעים <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> כדי להעתיק ללוח את הטקסט האחרון ש-Shnikrider הקריאה.</string>
     <string name="sandfly_tutorial_commands_intro">הפקודות האלה פועלות בכל מסך.</string>
     <string name="sandfly_tutorial_commands_search">מבצעים <xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> כדי לחפש טקסט במסך. בשיעור הזה, המדריך אומר מה הפקודה עושה במקום לבצע אותה.</string>
     <string name="sandfly_tutorial_commands_speech_off">מבצעים <xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> כדי להשבית את הדיבור, ושוב כדי להפעיל אותו. בשיעור הזה, המדריך אומר מה הפקודה עושה במקום לבצע אותה.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">פקודות שימושיות</string>
     <string name="sandfly_tutorial_contents">תוכן העניינים</string>
     <string name="sandfly_tutorial_contents_intro">השיעורים, לפי הסדר. אפשר לפתוח כל שיעור בנפרד.</string>
-    <string name="sandfly_tutorial_continuous_intro">‏SandFly יכולה להקריא מהפריט המודגש ועד סוף המסך בלי החלקות. נגיעה במסך עוצרת את ההקראה.</string>
+    <string name="sandfly_tutorial_continuous_intro">‏Shnikrider יכולה להקריא מהפריט המודגש ועד סוף המסך בלי החלקות. נגיעה במסך עוצרת את ההקראה.</string>
     <string name="sandfly_tutorial_continuous_move">עוברים לשורה הראשונה של המתכון.</string>
     <string name="sandfly_tutorial_continuous_read">מבצעים <xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> כדי להקריא מהפריט המודגש.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">מבצעים <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> כדי לפתוח את תפריט SandFly, ואז בוחרים \"<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>\".</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">מבצעים <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> כדי לפתוח את תפריט Shnikrider, ואז בוחרים \"<xliff:g id="command" example="Read from focused item">%2$s</xliff:g>\".</string>
     <string name="sandfly_tutorial_continuous_title">הקראה רציפה</string>
     <string name="sandfly_tutorial_details">פרטים</string>
     <string name="sandfly_tutorial_details_shown">שולחן ל-2 בשעה 19:00, ליד החלון.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, שיעור <xliff:g id="number" example="3">%2$d</xliff:g> מתוך <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">פריט <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">מבצעים <xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> כדי לסגור את התפריט.</string>
-    <string name="sandfly_tutorial_menu_intro">בתפריט SandFly יש פקודות לפריט המודגש ולמסך הנוכחי.</string>
-    <string name="sandfly_tutorial_menu_open">מבצעים <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> כדי לפתוח את תפריט SandFly. מחליקים בין הפקודות שלו. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> סוגרת את התפריט.</string>
-    <string name="sandfly_tutorial_menu_title">תפריט SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">בתפריט Shnikrider יש פקודות לפריט המודגש ולמסך הנוכחי.</string>
+    <string name="sandfly_tutorial_menu_open">מבצעים <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> כדי לפתוח את תפריט Shnikrider. מחליקים בין הפקודות שלו. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> סוגרת את התפריט.</string>
+    <string name="sandfly_tutorial_menu_title">תפריט Shnikrider</string>
     <string name="sandfly_tutorial_message">הודעה מסם: ארוחת צהריים ב-12?</string>
     <string name="sandfly_tutorial_message_archive">העברה לארכיון</string>
     <string name="sandfly_tutorial_message_delete">מחיקה</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">ירח</string>
     <string name="sandfly_tutorial_tile_star">כוכב</string>
     <string name="sandfly_tutorial_tile_sun">שמש</string>
-    <string name="sandfly_tutorial_title">המדריך של SandFly</string>
+    <string name="sandfly_tutorial_title">המדריך של Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">מוחקים את האות האחרונה בעזרת מקש המחיקה במקלדת.</string>
     <string name="sandfly_tutorial_typing_intro">הפעלה של שדה טקסט פותחת את המקלדת. נוגעים במקש כדי לשמוע אותו, ומרימים את האצבע כדי להקליד אותו.</string>
     <string name="sandfly_tutorial_typing_open">עוברים לשדה \"<xliff:g id="field" example="Name">%2$s</xliff:g>\". מבצעים <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> כדי להתחיל להקליד.</string>
     <string name="sandfly_tutorial_typing_title">הקלדה</string>
     <string name="sandfly_tutorial_typing_type">מקלידים את המילה \"<xliff:g id="word" example="cat">%1$s</xliff:g>\".</string>
     <string name="sandfly_tutorial_typing_word">חתול</string>
-    <string name="sandfly_tutorial_welcome_intro">המדריך הזה מלמד את התנועות של SandFly. כל שיעור נותן הוראה, מחכה עד שמבצעים אותה בתנועות שלך, ואז נותן את ההוראה הבאה. ההוראה היא הפריט הראשון אחרי שם השיעור. ב\"תוכן העניינים\" מופיעים כל השיעורים, והמדריך נפתח מחדש בשיעור שבו הפסקת.</string>
+    <string name="sandfly_tutorial_welcome_intro">המדריך הזה מלמד את התנועות של Shnikrider. כל שיעור נותן הוראה, מחכה עד שמבצעים אותה בתנועות שלך, ואז נותן את ההוראה הבאה. ההוראה היא הפריט הראשון אחרי שם השיעור. ב\"תוכן העניינים\" מופיעים כל השיעורים, והמדריך נפתח מחדש בשיעור שבו הפסקת.</string>
     <string name="sandfly_tutorial_welcome_start">מבצעים <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> בכל מקום במסך כדי להתחיל.</string>
     <string name="sandfly_tutorial_welcome_title">ברוכים הבאים</string>
 </resources>

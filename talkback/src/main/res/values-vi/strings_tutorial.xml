@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Đọc</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> hoặc <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> để thay đổi chế độ điều khiển chức năng đọc. Chọn <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Đóng hướng dẫn</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> để sao chép văn bản gần đây nhất mà SandFly đọc vào bảng nhớ tạm.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> để sao chép văn bản gần đây nhất mà Shnikrider đọc vào bảng nhớ tạm.</string>
     <string name="sandfly_tutorial_commands_intro">Các lệnh này hoạt động trên mọi màn hình.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> để tìm văn bản trên màn hình. Trong bài học này, hướng dẫn cho biết lệnh làm gì thay vì thực hiện lệnh.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> để tắt lời nói, làm lại để bật. Trong bài học này, hướng dẫn cho biết lệnh làm gì thay vì thực hiện lệnh.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Lệnh hữu ích</string>
     <string name="sandfly_tutorial_contents">Mục lục</string>
     <string name="sandfly_tutorial_contents_intro">Các bài học theo thứ tự. Có thể mở riêng từng bài.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly có thể đọc từ mục được đặt tiêu điểm đến cuối màn hình mà không cần vuốt. Chạm vào màn hình sẽ dừng đọc.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider có thể đọc từ mục được đặt tiêu điểm đến cuối màn hình mà không cần vuốt. Chạm vào màn hình sẽ dừng đọc.</string>
     <string name="sandfly_tutorial_continuous_move">Di chuyển đến dòng đầu tiên của công thức nấu ăn.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> để đọc từ mục được đặt tiêu điểm.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> để mở Trình đơn SandFly, sau đó chọn <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> để mở Trình đơn Shnikrider, sau đó chọn <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Đọc liên tục</string>
     <string name="sandfly_tutorial_details">Chi tiết</string>
     <string name="sandfly_tutorial_details_shown">Bàn cho 2 người lúc 7 giờ tối, cạnh cửa sổ.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, bài <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Mục <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> để đóng trình đơn.</string>
-    <string name="sandfly_tutorial_menu_intro">Trình đơn SandFly có các lệnh cho mục được đặt tiêu điểm và màn hình hiện tại.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> để mở Trình đơn SandFly. Vuốt qua các lệnh trong trình đơn. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> sẽ đóng trình đơn.</string>
-    <string name="sandfly_tutorial_menu_title">Trình đơn SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Trình đơn Shnikrider có các lệnh cho mục được đặt tiêu điểm và màn hình hiện tại.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> để mở Trình đơn Shnikrider. Vuốt qua các lệnh trong trình đơn. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> sẽ đóng trình đơn.</string>
+    <string name="sandfly_tutorial_menu_title">Trình đơn Shnikrider</string>
     <string name="sandfly_tutorial_message">Tin nhắn từ Sam: Ăn trưa lúc 12 giờ nhé?</string>
     <string name="sandfly_tutorial_message_archive">Lưu trữ</string>
     <string name="sandfly_tutorial_message_delete">Xoá</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Mặt trăng</string>
     <string name="sandfly_tutorial_tile_star">Ngôi sao</string>
     <string name="sandfly_tutorial_tile_sun">Mặt trời</string>
-    <string name="sandfly_tutorial_title">Hướng dẫn về SandFly</string>
+    <string name="sandfly_tutorial_title">Hướng dẫn về Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Xoá chữ cái cuối cùng bằng phím Xoá của bàn phím.</string>
     <string name="sandfly_tutorial_typing_intro">Kích hoạt một trường văn bản sẽ mở bàn phím. Chạm vào một phím để nghe phím đó, nhấc ngón tay lên để nhập.</string>
     <string name="sandfly_tutorial_typing_open">Di chuyển đến trường <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> để bắt đầu nhập.</string>
     <string name="sandfly_tutorial_typing_title">Nhập</string>
     <string name="sandfly_tutorial_typing_type">Nhập từ <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">mèo</string>
-    <string name="sandfly_tutorial_welcome_intro">Hướng dẫn này dạy các cử chỉ của SandFly. Mỗi bài học đưa ra một chỉ dẫn, chờ đến khi bạn thực hiện bằng cử chỉ của chính mình, rồi đưa ra chỉ dẫn tiếp theo. Chỉ dẫn là mục đầu tiên sau tên bài học. Mục lục liệt kê mọi bài học, và hướng dẫn mở lại ở bài học bạn đang học.</string>
+    <string name="sandfly_tutorial_welcome_intro">Hướng dẫn này dạy các cử chỉ của Shnikrider. Mỗi bài học đưa ra một chỉ dẫn, chờ đến khi bạn thực hiện bằng cử chỉ của chính mình, rồi đưa ra chỉ dẫn tiếp theo. Chỉ dẫn là mục đầu tiên sau tên bài học. Mục lục liệt kê mọi bài học, và hướng dẫn mở lại ở bài học bạn đang học.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> ở bất kỳ đâu trên màn hình để bắt đầu.</string>
     <string name="sandfly_tutorial_welcome_title">Chào mừng</string>
 </resources>

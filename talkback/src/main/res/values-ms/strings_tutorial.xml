@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Membaca</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> atau <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> untuk menukar kawalan bacaan. Pilih <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Tutup tutorial</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> untuk menyalin teks terakhir yang dituturkan oleh SandFly ke papan keratan.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> untuk menyalin teks terakhir yang dituturkan oleh Shnikrider ke papan keratan.</string>
     <string name="sandfly_tutorial_commands_intro">Perintah ini berfungsi pada setiap skrin.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> untuk mencari teks pada skrin. Dalam pelajaran ini, tutorial menyebut fungsinya sebagai ganti.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> untuk mematikan pertuturan, dan sekali lagi untuk menghidupkannya. Dalam pelajaran ini, tutorial menyebut fungsinya sebagai ganti.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Perintah berguna</string>
     <string name="sandfly_tutorial_contents">Kandungan</string>
     <string name="sandfly_tutorial_contents_intro">Pelajaran, mengikut susunan. Setiap pelajaran boleh dibuka secara berasingan.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly boleh membaca daripada item yang difokuskan hingga ke hujung skrin tanpa meleret. Menyentuh skrin menghentikan bacaan.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider boleh membaca daripada item yang difokuskan hingga ke hujung skrin tanpa meleret. Menyentuh skrin menghentikan bacaan.</string>
     <string name="sandfly_tutorial_continuous_move">Alih ke baris pertama resipi.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> untuk membaca daripada item yang difokuskan.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> untuk membuka menu SandFly, kemudian pilih <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> untuk membuka menu Shnikrider, kemudian pilih <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Membaca secara berterusan</string>
     <string name="sandfly_tutorial_details">Butiran</string>
     <string name="sandfly_tutorial_details_shown">Meja untuk 2 orang pada pukul 7 malam, di tepi tingkap.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, pelajaran <xliff:g id="number" example="3">%2$d</xliff:g> daripada <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Item <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> untuk menutup menu.</string>
-    <string name="sandfly_tutorial_menu_intro">Menu SandFly mempunyai perintah untuk item yang difokuskan dan skrin semasa.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> untuk membuka menu SandFly. Leret melalui perintahnya. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> menutup menu.</string>
-    <string name="sandfly_tutorial_menu_title">Menu SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Menu Shnikrider mempunyai perintah untuk item yang difokuskan dan skrin semasa.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> untuk membuka menu Shnikrider. Leret melalui perintahnya. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> menutup menu.</string>
+    <string name="sandfly_tutorial_menu_title">Menu Shnikrider</string>
     <string name="sandfly_tutorial_message">Mesej daripada Sam: Makan tengah hari pukul 12?</string>
     <string name="sandfly_tutorial_message_archive">Arkib</string>
     <string name="sandfly_tutorial_message_delete">Padam</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Bulan</string>
     <string name="sandfly_tutorial_tile_star">Bintang</string>
     <string name="sandfly_tutorial_tile_sun">Matahari</string>
-    <string name="sandfly_tutorial_title">Tutorial SandFly</string>
+    <string name="sandfly_tutorial_title">Tutorial Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Padam huruf terakhir dengan kekunci Padam pada papan kekunci.</string>
     <string name="sandfly_tutorial_typing_intro">Mengaktifkan medan teks membuka papan kekunci. Sentuh kekunci untuk mendengarnya, dan angkat jari anda untuk menaipnya.</string>
     <string name="sandfly_tutorial_typing_open">Alih ke medan <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> untuk mula menaip.</string>
     <string name="sandfly_tutorial_typing_title">Menaip</string>
     <string name="sandfly_tutorial_typing_type">Taip perkataan <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">kucing</string>
-    <string name="sandfly_tutorial_welcome_intro">Tutorial ini mengajar gerak isyarat SandFly. Setiap pelajaran memberikan arahan, menunggu sehingga anda melakukannya dengan gerak isyarat anda sendiri, kemudian memberikan arahan seterusnya. Arahan ialah item pertama selepas nama pelajaran. Kandungan menyenaraikan setiap pelajaran, dan tutorial dibuka semula pada pelajaran terakhir anda.</string>
+    <string name="sandfly_tutorial_welcome_intro">Tutorial ini mengajar gerak isyarat Shnikrider. Setiap pelajaran memberikan arahan, menunggu sehingga anda melakukannya dengan gerak isyarat anda sendiri, kemudian memberikan arahan seterusnya. Arahan ialah item pertama selepas nama pelajaran. Kandungan menyenaraikan setiap pelajaran, dan tutorial dibuka semula pada pelajaran terakhir anda.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> di mana-mana pada skrin untuk bermula.</string>
     <string name="sandfly_tutorial_welcome_title">Selamat datang</string>
 </resources>

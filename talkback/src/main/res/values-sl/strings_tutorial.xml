@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Branje</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> ali <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> za spremembo kontrolnika za branje. Izberite <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Zapri vadnico</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> za kopiranje zadnjega besedila, ki ga je izgovoril SandFly, v odložišče.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> za kopiranje zadnjega besedila, ki ga je izgovoril Shnikrider, v odložišče.</string>
     <string name="sandfly_tutorial_commands_intro">Ti ukazi delujejo na vsakem zaslonu.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> za iskanje besedila na zaslonu. V tej lekciji vadnica namesto tega pove, kaj poteza naredi.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> za izklop govora, ponovno za vklop. V tej lekciji vadnica namesto tega pove, kaj poteza naredi.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Uporabni ukazi</string>
     <string name="sandfly_tutorial_contents">Vsebina</string>
     <string name="sandfly_tutorial_contents_intro">Lekcije po vrsti. Vsako lahko odprete posebej.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly lahko bere od elementa v fokusu do konca zaslona brez vlečenja. Dotik zaslona ustavi branje.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider lahko bere od elementa v fokusu do konca zaslona brez vlečenja. Dotik zaslona ustavi branje.</string>
     <string name="sandfly_tutorial_continuous_move">Premaknite se na prvo vrstico recepta.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> za branje od elementa v fokusu.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> za odpiranje menija SandFly, nato izberite <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> za odpiranje menija Shnikrider, nato izberite <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Neprekinjeno branje</string>
     <string name="sandfly_tutorial_details">Podrobnosti</string>
     <string name="sandfly_tutorial_details_shown">Miza za 2 ob 19.00, ob oknu.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, lekcija <xliff:g id="number" example="3">%2$d</xliff:g> od <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Element <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> za zapiranje menija.</string>
-    <string name="sandfly_tutorial_menu_intro">Meni SandFly vsebuje ukaze za element v fokusu in trenutni zaslon.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> za odpiranje menija SandFly. Z vlečenjem pregledujte njegove ukaze. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> za zapiranje menija.</string>
-    <string name="sandfly_tutorial_menu_title">Meni SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Meni Shnikrider vsebuje ukaze za element v fokusu in trenutni zaslon.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> za odpiranje menija Shnikrider. Z vlečenjem pregledujte njegove ukaze. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> za zapiranje menija.</string>
+    <string name="sandfly_tutorial_menu_title">Meni Shnikrider</string>
     <string name="sandfly_tutorial_message">Sporočilo od Sama: Kosilo opoldne?</string>
     <string name="sandfly_tutorial_message_archive">Arhiviraj</string>
     <string name="sandfly_tutorial_message_delete">Izbriši</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Luna</string>
     <string name="sandfly_tutorial_tile_star">Zvezda</string>
     <string name="sandfly_tutorial_tile_sun">Sonce</string>
-    <string name="sandfly_tutorial_title">Vadnica za SandFly</string>
+    <string name="sandfly_tutorial_title">Vadnica za Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Zadnjo črko izbrišite s tipko za brisanje na tipkovnici.</string>
     <string name="sandfly_tutorial_typing_intro">Aktiviranje besedilnega polja odpre tipkovnico. Dotaknite se tipke, da jo slišite, in dvignite prst, da jo vnesete.</string>
     <string name="sandfly_tutorial_typing_open">Premaknite se na polje <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> za začetek tipkanja.</string>
     <string name="sandfly_tutorial_typing_title">Tipkanje</string>
     <string name="sandfly_tutorial_typing_type">Vtipkajte besedo <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">mak</string>
-    <string name="sandfly_tutorial_welcome_intro">Ta vadnica uči poteze SandFly. Vsaka lekcija da navodilo, počaka, da ga izvedete s svojimi potezami, nato da naslednje. Navodilo je prvi element za imenom lekcije. Vsebina navaja vse lekcije, vadnica pa se znova odpre pri lekciji, pri kateri ste ostali.</string>
+    <string name="sandfly_tutorial_welcome_intro">Ta vadnica uči poteze Shnikrider. Vsaka lekcija da navodilo, počaka, da ga izvedete s svojimi potezami, nato da naslednje. Navodilo je prvi element za imenom lekcije. Vsebina navaja vse lekcije, vadnica pa se znova odpre pri lekciji, pri kateri ste ostali.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> kjer koli na zaslonu za začetek.</string>
     <string name="sandfly_tutorial_welcome_title">Dobrodošli</string>
 </resources>

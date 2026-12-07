@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFly යතුරු පුවරු නිබන්ධනය</string>
+    <string name="sandfly_keyboard_tutorial_title">Shnikrider යතුරු පුවරු නිබන්ධනය</string>
     <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="ඊළඟ අයිතමය">%1$s</xliff:g> සඳහා යතුරු පුවරු කෙටිමඟක් නැත. “විධාන” තුළ එකක් පවරන්න, නැතහොත් “පියවර මඟ හරින්න” භාවිත කරන්න.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Action">%1$s</xliff:g> දෙවරක්</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">පාඩම සම්පූර්ණයි. ඊළඟ පාඩම ආරම්භ කිරීමට <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> ඔබන්න.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">පාඩම සම්පූර්ණයි. නිබන්ධනය අවසන් කිරීමට <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> ඔබන්න.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">වෙබ් පිටු</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">මෙම නිබන්ධනය SandFly හි යතුරු පුවරු කෙටිමං උගන්වයි. ඒවායින් බොහොමයක් SandFly යතුර, <xliff:g id="key" example="Action">%1$s</xliff:g>, වෙනත් යතුරු සමඟ භාවිත කරයි. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl කථනය නවත්වයි. සෑම පාඩමක්ම උපදෙසක් ලබා දී, එහි සඳහන් යතුරු ඔබ ඔබන තෙක් රැඳී, ඉන්පසු ඊළඟ උපදෙස ලබා දෙයි. උපදෙස පාඩමේ නමෙන් පසු පළමු අයිතමයයි. “පටුන” සෑම පාඩමක්ම ලැයිස්තුගත කරයි, නිබන්ධනය ඔබ සිටි පාඩමෙන් නැවත විවෘත වේ.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">මෙම නිබන්ධනය Shnikrider හි යතුරු පුවරු කෙටිමං උගන්වයි. ඒවායින් බොහොමයක් Shnikrider යතුර, <xliff:g id="key" example="Action">%1$s</xliff:g>, වෙනත් යතුරු සමඟ භාවිත කරයි. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl කථනය නවත්වයි. සෑම පාඩමක්ම උපදෙසක් ලබා දී, එහි සඳහන් යතුරු ඔබ ඔබන තෙක් රැඳී, ඉන්පසු ඊළඟ උපදෙස ලබා දෙයි. උපදෙස පාඩමේ නමෙන් පසු පළමු අයිතමයයි. “පටුන” සෑම පාඩමක්ම ලැයිස්තුගත කරයි, නිබන්ධනය ඔබ සිටි පාඩමෙන් නැවත විවෘත වේ.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta යතුර යනු වම් Alt යතුර අසල ඇති Windows යතුරයි. Apple යතුරු පුවරුවල, එය ඉඩ යතුර අසල ඇති Command යතුරයි.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">ආරම්භ කිරීමට <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> ඔබන්න.</string>
 
@@ -26,7 +26,7 @@
     <string name="sandfly_keyboard_tutorial_characters">කියවීම් පාලනය <xliff:g id="reading_control" example="අනුලකුණු">%2$s</xliff:g> ලෙස වෙනස් කරන්න. එක් අනුලකුණකින් ගමන් කිරීමට <xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g> ඔබන්න.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">ඊළඟ සිරස්තලයට පැනීමට <xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g> ඔබන්න. <xliff:g id="heading" example="සති අන්තය">%2$s</xliff:g> වෙත පනින්න.</string>
 
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly හට අවධානය යොමු කළ අයිතමයේ සිට තිරයේ අවසානය දක්වා කියවිය හැක. Ctrl කියවීම නවත්වයි.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Shnikrider හට අවධානය යොමු කළ අයිතමයේ සිට තිරයේ අවසානය දක්වා කියවිය හැක. Ctrl කියවීම නවත්වයි.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">අවධානය යොමු කළ අයිතමයේ සිට කියවීමට <xliff:g id="keys" example="Action + Ctrl + R">%1$s</xliff:g> ඔබන්න.</string>
 
     <string name="sandfly_keyboard_tutorial_scrolling_intro">ලැයිස්තු වරකට ඒවායේ අයිතමවලින් සමහරක් පමණක් පෙන්වයි. පෙන්වා ඇති අවසන් අයිතමය පසු කර ගමන් කිරීම ලැයිස්තුව අනුචලනය කරයි.</string>
@@ -45,15 +45,15 @@
     <string name="sandfly_keyboard_tutorial_system_overview">මෑත යෙදුම් පෙන්වීමට <xliff:g id="keys" example="Action + Tab">%1$s</xliff:g> ඔබන්න. Alt + Tab යෙදුම් අතර මාරු කරයි.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">දැනුම්දීම් විවෘත කිරීමට <xliff:g id="keys" example="Action + N">%1$s</xliff:g> ඔබන්න.</string>
 
-    <string name="sandfly_keyboard_tutorial_menu_open">SandFly මෙනුව විවෘත කිරීමට <xliff:g id="keys" example="Action + Ctrl + M">%1$s</xliff:g> ඔබන්න. එහි විධාන හරහා ගමන් කරන්න. Esc මෙනුව වසයි.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Shnikrider මෙනුව විවෘත කිරීමට <xliff:g id="keys" example="Action + Ctrl + M">%1$s</xliff:g> ඔබන්න. එහි විධාන හරහා ගමන් කරන්න. Esc මෙනුව වසයි.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">මෙනුව වැසීමට Esc ඔබන්න.</string>
 
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">යතුරු පුවරු කෙටිමං ලැයිස්තුව</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly සෑම යතුරු පුවරු කෙටිමඟක්ම එහි විධානය සමඟ ලැයිස්තුගත කරයි.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Shnikrider සෑම යතුරු පුවරු කෙටිමඟක්ම එහි විධානය සමඟ ලැයිස්තුගත කරයි.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">ලැයිස්තුව විවෘත කිරීමට <xliff:g id="keys" example="Action + Shift + /">%1$s</xliff:g> ඔබන්න. Esc එය වසයි.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">ලැයිස්තුව වැසීමට Esc ඔබන්න.</string>
 
-    <string name="sandfly_keyboard_tutorial_commands_copy">SandFly අවසන් වරට කථනය කළ පෙළ පසුරු පුවරුවට පිටපත් කිරීමට <xliff:g id="keys" example="Action + Ctrl + C">%1$s</xliff:g> ඔබන්න.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Shnikrider අවසන් වරට කථනය කළ පෙළ පසුරු පුවරුවට පිටපත් කිරීමට <xliff:g id="keys" example="Action + Ctrl + C">%1$s</xliff:g> ඔබන්න.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">තිරයේ පෙළ සෙවීමට <xliff:g id="keys" example="Action + Ctrl + /">%1$s</xliff:g> ඔබන්න. මෙම පාඩමේදී, නිබන්ධනය එය සිදු කරනවා වෙනුවට එය කරන දේ කියයි.</string>
 
     <string name="sandfly_keyboard_tutorial_browse_mode_title">බ්‍රව්සරය මාදිලිය</string>

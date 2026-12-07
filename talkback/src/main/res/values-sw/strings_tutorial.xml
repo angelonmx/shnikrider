@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Kusoma</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> au <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> ili ubadilishe kidhibiti cha kusoma. Chagua <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Funga mafunzo</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> ili unakili maandishi ya mwisho yaliyotamkwa na SandFly kwenye ubao wa kunakili.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> ili unakili maandishi ya mwisho yaliyotamkwa na Shnikrider kwenye ubao wa kunakili.</string>
     <string name="sandfly_tutorial_commands_intro">Amri hizi hufanya kazi kwenye kila skrini.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> ili utafute maandishi kwenye skrini. Katika somo hili, mafunzo hutamka kile ambacho amri hufanya badala yake.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> ili uzime matamshi, na tena ili uyawashe. Katika somo hili, mafunzo hutamka kile ambacho amri hufanya badala yake.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Amri muhimu</string>
     <string name="sandfly_tutorial_contents">Yaliyomo</string>
     <string name="sandfly_tutorial_contents_intro">Masomo, kwa mpangilio. Kila somo linaweza kufunguliwa peke yake.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly inaweza kusoma kuanzia kipengee kilichoangaziwa hadi mwisho wa skrini bila kutelezesha kidole. Kugusa skrini husimamisha usomaji.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider inaweza kusoma kuanzia kipengee kilichoangaziwa hadi mwisho wa skrini bila kutelezesha kidole. Kugusa skrini husimamisha usomaji.</string>
     <string name="sandfly_tutorial_continuous_move">Nenda kwenye mstari wa kwanza wa mapishi.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> ili usome kuanzia kipengee kilichoangaziwa.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ili ufungue menyu ya SandFly, kisha uchague <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ili ufungue menyu ya Shnikrider, kisha uchague <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Kusoma mfululizo</string>
     <string name="sandfly_tutorial_details">Maelezo</string>
     <string name="sandfly_tutorial_details_shown">Meza ya watu 2 saa 1 usiku, karibu na dirisha.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, somo la <xliff:g id="number" example="3">%2$d</xliff:g> kati ya <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Kipengee <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> ili ufunge menyu.</string>
-    <string name="sandfly_tutorial_menu_intro">Menyu ya SandFly ina amri za kipengee kilichoangaziwa na skrini ya sasa.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ili ufungue menyu ya SandFly. Telezesha kidole ili upitie amri zake. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> hufunga menyu.</string>
-    <string name="sandfly_tutorial_menu_title">Menyu ya SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">Menyu ya Shnikrider ina amri za kipengee kilichoangaziwa na skrini ya sasa.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> ili ufungue menyu ya Shnikrider. Telezesha kidole ili upitie amri zake. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> hufunga menyu.</string>
+    <string name="sandfly_tutorial_menu_title">Menyu ya Shnikrider</string>
     <string name="sandfly_tutorial_message">Ujumbe kutoka kwa Sam: Chakula cha mchana saa 6?</string>
     <string name="sandfly_tutorial_message_archive">Weka kwenye kumbukumbu</string>
     <string name="sandfly_tutorial_message_delete">Futa</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Mwezi</string>
     <string name="sandfly_tutorial_tile_star">Nyota</string>
     <string name="sandfly_tutorial_tile_sun">Jua</string>
-    <string name="sandfly_tutorial_title">Mafunzo ya SandFly</string>
+    <string name="sandfly_tutorial_title">Mafunzo ya Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Futa herufi ya mwisho kwa kitufe cha Futa cha kibodi.</string>
     <string name="sandfly_tutorial_typing_intro">Kuwasha sehemu ya maandishi hufungua kibodi. Gusa kitufe ili ukisikie, kisha uinue kidole chako ili ukiandike.</string>
     <string name="sandfly_tutorial_typing_open">Nenda kwenye sehemu ya <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> ili uanze kuandika.</string>
     <string name="sandfly_tutorial_typing_title">Kuandika</string>
     <string name="sandfly_tutorial_typing_type">Andika neno <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">paka</string>
-    <string name="sandfly_tutorial_welcome_intro">Mafunzo haya hufundisha ishara za SandFly. Kila somo hutoa maagizo, husubiri hadi uyatekeleze kwa ishara zako mwenyewe, kisha hutoa maagizo yanayofuata. Maagizo ni kipengee cha kwanza baada ya jina la somo. Yaliyomo huorodhesha kila somo, na mafunzo hufunguka tena kwenye somo ulilokuwa ukifanya.</string>
+    <string name="sandfly_tutorial_welcome_intro">Mafunzo haya hufundisha ishara za Shnikrider. Kila somo hutoa maagizo, husubiri hadi uyatekeleze kwa ishara zako mwenyewe, kisha hutoa maagizo yanayofuata. Maagizo ni kipengee cha kwanza baada ya jina la somo. Yaliyomo huorodhesha kila somo, na mafunzo hufunguka tena kwenye somo ulilokuwa ukifanya.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> popote kwenye skrini ili uanze.</string>
     <string name="sandfly_tutorial_welcome_title">Karibu</string>
 </resources>

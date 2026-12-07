@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">पढ्ने</string>
     <string name="sandfly_tutorial_choose_reading_control">रिडिङ कन्ट्रोल बदल्न: <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> वा <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>। <xliff:g id="reading_control" example="Words">%3$s</xliff:g> छान्नुहोस्।</string>
     <string name="sandfly_tutorial_close">ट्यूटोरियल बन्द गर्नुहोस्</string>
-    <string name="sandfly_tutorial_commands_copy">SandFly ले पछिल्लो पटक बोलेको पाठ क्लिपबोर्डमा कपी गर्न: <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>।</string>
+    <string name="sandfly_tutorial_commands_copy">Shnikrider ले पछिल्लो पटक बोलेको पाठ क्लिपबोर्डमा कपी गर्न: <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_commands_intro">यी आदेशहरू हरेक स्क्रिनमा काम गर्छन्।</string>
     <string name="sandfly_tutorial_commands_search">स्क्रिनमा पाठ खोज्न: <xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>। यस पाठमा ट्यूटोरियलले त्यसको सट्टा यसले के गर्छ भनेर बताउँछ।</string>
     <string name="sandfly_tutorial_commands_speech_off">स्पिच अफ गर्न: <xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>, र फेरि अन गर्न फेरि त्यही। यस पाठमा ट्यूटोरियलले त्यसको सट्टा यसले के गर्छ भनेर बताउँछ।</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">उपयोगी आदेशहरू</string>
     <string name="sandfly_tutorial_contents">विषयसूची</string>
     <string name="sandfly_tutorial_contents_intro">पाठहरू, क्रमैसँग। प्रत्येक पाठ छुट्टै खोल्न सकिन्छ।</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly ले स्वाइप नगरिकनै फोकस भएको वस्तुदेखि स्क्रिनको अन्त्यसम्म पढ्न सक्छ। स्क्रिन छुँदा पढ्न रोकिन्छ।</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider ले स्वाइप नगरिकनै फोकस भएको वस्तुदेखि स्क्रिनको अन्त्यसम्म पढ्न सक्छ। स्क्रिन छुँदा पढ्न रोकिन्छ।</string>
     <string name="sandfly_tutorial_continuous_move">विधिको पहिलो पङ्क्तिमा जानुहोस्।</string>
     <string name="sandfly_tutorial_continuous_read">फोकस भएको वस्तुबाट पढ्न: <xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">SandFly मेनु खोल्न: <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, अनि <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> छान्नुहोस्।</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">Shnikrider मेनु खोल्न: <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, अनि <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> छान्नुहोस्।</string>
     <string name="sandfly_tutorial_continuous_title">लगातार पढ्ने</string>
     <string name="sandfly_tutorial_details">विवरण</string>
     <string name="sandfly_tutorial_details_shown">२ जनाका लागि टेबल, बेलुका ७ बजे, झ्यालको छेउमा।</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, पाठ <xliff:g id="number" example="3">%2$d</xliff:g> / <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">वस्तु <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">मेनु बन्द गर्न: <xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly मेनुमा फोकस भएको वस्तु र हालको स्क्रिनका लागि आदेशहरू हुन्छन्।</string>
-    <string name="sandfly_tutorial_menu_open">SandFly मेनु खोल्न: <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>। यसका आदेशहरूमा स्वाइप गर्नुहोस्। मेनु बन्द गर्न: <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_menu_title">SandFly मेनु</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider मेनुमा फोकस भएको वस्तु र हालको स्क्रिनका लागि आदेशहरू हुन्छन्।</string>
+    <string name="sandfly_tutorial_menu_open">Shnikrider मेनु खोल्न: <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>। यसका आदेशहरूमा स्वाइप गर्नुहोस्। मेनु बन्द गर्न: <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>।</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider मेनु</string>
     <string name="sandfly_tutorial_message">सामको सन्देश: दिउँसो १२ बजे खाना खाने?</string>
     <string name="sandfly_tutorial_message_archive">संग्रह गर्नुहोस्</string>
     <string name="sandfly_tutorial_message_delete">मेटाउनुहोस्</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">चन्द्रमा</string>
     <string name="sandfly_tutorial_tile_star">तारा</string>
     <string name="sandfly_tutorial_tile_sun">सूर्य</string>
-    <string name="sandfly_tutorial_title">SandFly को ट्युटोरियल</string>
+    <string name="sandfly_tutorial_title">Shnikrider को ट्युटोरियल</string>
     <string name="sandfly_tutorial_typing_delete">किबोर्डको Delete कीले अन्तिम अक्षर मेटाउनुहोस्।</string>
     <string name="sandfly_tutorial_typing_intro">टेक्स्ट फिल्ड सक्रिय पार्दा किबोर्ड खुल्छ। की सुन्न छुनुहोस्, र टाइप गर्न औँला उठाउनुहोस्।</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> फिल्डमा जानुहोस्। टाइप गर्न सुरु गर्न: <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_typing_title">टाइपिङ</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> शब्द टाइप गर्नुहोस्।</string>
     <string name="sandfly_tutorial_typing_word">घर</string>
-    <string name="sandfly_tutorial_welcome_intro">यो ट्यूटोरियलले SandFly का जेस्चरहरू सिकाउँछ। प्रत्येक पाठले एउटा निर्देशन दिन्छ, तपाईंले आफ्नै जेस्चरले त्यो नगरेसम्म पर्खन्छ, अनि अर्को दिन्छ। निर्देशन पाठको नामपछिको पहिलो वस्तु हो। “विषयसूची” ले सबै पाठ देखाउँछ, र ट्यूटोरियल तपाईं भएकै पाठमा फेरि खुल्छ।</string>
+    <string name="sandfly_tutorial_welcome_intro">यो ट्यूटोरियलले Shnikrider का जेस्चरहरू सिकाउँछ। प्रत्येक पाठले एउटा निर्देशन दिन्छ, तपाईंले आफ्नै जेस्चरले त्यो नगरेसम्म पर्खन्छ, अनि अर्को दिन्छ। निर्देशन पाठको नामपछिको पहिलो वस्तु हो। “विषयसूची” ले सबै पाठ देखाउँछ, र ट्यूटोरियल तपाईं भएकै पाठमा फेरि खुल्छ।</string>
     <string name="sandfly_tutorial_welcome_start">सुरु गर्न स्क्रिनको जहाँसुकै: <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_welcome_title">स्वागत छ</string>
 </resources>

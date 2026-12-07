@@ -1,21 +1,21 @@
 ## Notifications {#notifications}
 
-SandFly reads new notifications as they arrive, and can read the notifications in the shade on request or at a set time. **Notifications** in SandFly settings sets which notifications SandFly reads, what it says, in which voice, and when. It also turns on the SandFly notification list, which can take the place of the notification shade.
+Shnikrider reads new notifications as they arrive, and can read the notifications in the shade on request or at a set time. **Notifications** in Shnikrider settings sets which notifications Shnikrider reads, what it says, in which voice, and when. It also turns on the Shnikrider notification list, which can take the place of the notification shade.
 
 Incoming calls are always read, whatever the notification settings are.
 
 ### Notification access {#notifications-access}
 
-Some features need notification access for SandFly, which Android settings give:
+Some features need notification access for Shnikrider, which Android settings give:
 
 - Reading notifications that Android doesn't announce to screen readers. See [](#notifications-not-announced).
 - Reading private notifications in full while the phone is locked.
-- **Read what Do Not Disturb allows**. Without notification access, SandFly reads no notifications while Do Not Disturb is on with this choice.
+- **Read what Do Not Disturb allows**. Without notification access, Shnikrider reads no notifications while Do Not Disturb is on with this choice.
 - Stopping a notification when it is dismissed or removed.
 - Summaries of the notifications in the shade.
-- The SandFly notification list.
+- The Shnikrider notification list.
 
-To give notification access, select **Turn on notification access** on the **When to read**, **Stop reading** or **Summary and time** screen, and turn on SandFly in the list. SandFly connects to notifications only while SandFly is on.
+To give notification access, select **Turn on notification access** on the **When to read**, **Stop reading** or **Summary and time** screen, and turn on Shnikrider in the list. Shnikrider connects to notifications only while Shnikrider is on.
 
 ### Turn notification speech on or off {#notifications-speech-on-off}
 
@@ -24,7 +24,7 @@ To give notification access, select **Turn on notification access** on the **Whe
 You can also turn notification speech on or off with:
 
 - The **Notification speech** quick settings tile.
-- The **Notification speech on or off** command, which you can assign to a gesture or keyboard shortcut. SandFly says "Notification speech on" or "Notification speech off".
+- The **Notification speech on or off** command, which you can assign to a gesture or keyboard shortcut. Shnikrider says "Notification speech on" or "Notification speech off".
 - An automation app. See [](#notifications-automation).
 
 ### Commands for notifications {#notifications-commands}
@@ -32,21 +32,21 @@ You can also turn notification speech on or off with:
 The **Notifications** category in **Commands** has:
 
 - **Read notifications**: reads the notifications in the shade, as **Summary and time** sets. See [](#notifications-summary).
-- **Read the last notification again**: says again the last notification that SandFly read. SandFly says "No notification was read" when there is none.
+- **Read the last notification again**: says again the last notification that Shnikrider read. Shnikrider says "No notification was read" when there is none.
 - **Stop reading the notification**: stops the notification being read, and those waiting to be read.
 - **Notification speech on or off**
-- **Time announcements on or off**: sets **Say the time every** to **Off**, or back to the interval it had before, or to 1 hour when none was set. SandFly says "Time announcements on" or "Time announcements off".
+- **Time announcements on or off**: sets **Say the time every** to **Off**, or back to the interval it had before, or to 1 hour when none was set. Shnikrider says "Time announcements on" or "Time announcements off".
 
 You can assign these to gestures, keyboard shortcuts and other inputs. See [](#commands).
 
-A gesture, keyboard shortcut or key that you use while a notification is read stops it, and SandFly says what the gesture or key does.
+A gesture, keyboard shortcut or key that you use while a notification is read stops it, and Shnikrider says what the gesture or key does.
 
 ### Change what is said {#notifications-reading}
 
-**Notifications** > **Reading notifications** sets what SandFly says for a notification and how. Under **What is said**:
+**Notifications** > **Reading notifications** sets what Shnikrider says for a notification and how. Under **What is said**:
 
-- **Speech format**: the text SandFly says for each notification, made of placeholders: `{app}`, `{title}`, `{text}`, `{content}` (the whole text), `{bigtext}`, `{subtext}`, `{ticker}`, `{category}` and `{time}`. The default is `{category}, {title}, {text}`.
-- **Private notifications say**: what SandFly says in place of the content of a private notification, with the placeholders `{app}`, `{category}` and `{time}`. The default is `{app}`.
+- **Speech format**: the text Shnikrider says for each notification, made of placeholders: `{app}`, `{title}`, `{text}`, `{content}` (the whole text), `{bigtext}`, `{subtext}`, `{ticker}`, `{category}` and `{time}`. The default is `{category}, {title}, {text}`.
+- **Private notifications say**: what Shnikrider says in place of the content of a private notification, with the placeholders `{app}`, `{category}` and `{time}`. The default is `{app}`.
 
 Under **Text**:
 
@@ -75,9 +75,9 @@ For voice settings on this screen, see [](#notifications-voice).
 
 Under **Notifications** > **Reading notifications** > **Voice**:
 
-- **Voice**: reads notifications with one of your voice profiles, with all of its settings, such as another speech engine, rate and pitch. The default is **SandFly's voice**.
+- **Voice**: reads notifications with one of your voice profiles, with all of its settings, such as another speech engine, rate and pitch. The default is **Shnikrider's voice**.
 - **Voice profiles**: opens the voice profiles, where you make and change them. See [](#speech).
-- **Read over SandFly's speech in a different voice**: see below. Off by default.
+- **Read over Shnikrider's speech in a different voice**: see below. Off by default.
 - **Detect language**: says each notification in the language it is written in. It needs **Switch language automatically** in Speech settings. Off by default.
 - **Sound before notifications**: plays a sound before each notification. Off by default.
 
@@ -85,28 +85,28 @@ Apps and rules can have a voice of their own. See [](#notifications-apps) and []
 
 How notifications in different voices are read:
 
-- A notification in the voice profile that SandFly speaks with is read after the current speech, in the same speech queue.
-- A notification in a different voice is also read after the current speech, so that two voices don't speak at once. It waits up to 45 seconds. With **Read over SandFly's speech in a different voice** on, it is read at once, over the current speech.
-- **Read over SandFly's speech in a different voice** doesn't apply while **Speak only focus moved by the user** applies to the app in front, or while an assistant or a call plays audio. See [](#verbosity).
+- A notification in the voice profile that Shnikrider speaks with is read after the current speech, in the same speech queue.
+- A notification in a different voice is also read after the current speech, so that two voices don't speak at once. It waits up to 45 seconds. With **Read over Shnikrider's speech in a different voice** on, it is read at once, over the current speech.
+- **Read over Shnikrider's speech in a different voice** doesn't apply while **Speak only focus moved by the user** applies to the app in front, or while an assistant or a call plays audio. See [](#verbosity).
 - While **Quiet while recording**, in **Speech**, applies, no notification is read. See [](#speech).
 - When notifications for different voices arrive together, each waits for the one before it.
 
-If the engine of a voice profile fails, SandFly reads the notification in its own voice.
+If the engine of a voice profile fails, Shnikrider reads the notification in its own voice.
 
 ### Apps {#notifications-apps}
 
 **Notifications** > **Apps** sets how the notifications of each app are read.
 
-- **Other apps**: how SandFly reads the notifications of apps without settings of their own: **Read**, the default, **App name only**, or **Don't read**.
+- **Other apps**: how Shnikrider reads the notifications of apps without settings of their own: **Read**, the default, **App name only**, or **Don't read**.
 - **Apps**: the installed apps, the apps with settings, and the apps in the history. Each shows its settings.
 
 For one app:
 
 - **Notifications**: **As other apps**, the default, **Read**, **App name only**, **Read first** or **Don't read**. **App name only** never says what the notification says. **Read first** notifications interrupt a notification being read.
-- **Spoken name**: the name SandFly says for the app.
+- **Spoken name**: the name Shnikrider says for the app.
 - **Time between an app's notifications**: the shortest time between two notifications of the app that are read. **As other apps** uses the setting in **Repeats**.
 - **Speech format**: a speech format for the app. See [](#notifications-reading).
-- **Voice**: **As other apps**, **SandFly's voice**, or a voice profile, such as one with another speech engine.
+- **Voice**: **As other apps**, **Shnikrider's voice**, or a voice profile, such as one with another speech engine.
 - **Reset**: removes the settings of the app.
 
 ### Words and replacements {#notifications-words}
@@ -116,7 +116,7 @@ For one app:
 - **Only read notifications with**: when the list has words, only notifications that contain one of them are read.
 - **Don't read notifications with**: notifications that contain one of these words aren't read.
 - **Read only the app name for**: for notifications that contain one of these words, only the name of the app is said.
-- **Say differently**: text that SandFly says differently, such as "lol" as "laughing". Each replacement has **Text**, **Say as**, **Whole words only**, on by default, and **Regular expression**.
+- **Say differently**: text that Shnikrider says differently, such as "lol" as "laughing". Each replacement has **Text**, **Say as**, **Whole words only**, on by default, and **Regular expression**.
 
 To add a word, select **Add a word** under its list, enter the text, and select **OK**. To add a replacement, select **Add a replacement**. Select an item to **Edit** or **Remove** it.
 
@@ -170,7 +170,7 @@ A rule has:
 - **Then**: the actions. Select an action to remove it.
 - **Delete the rule**
 
-The conditions are **Bluetooth device**, a device you choose or **Any device**, **Wired headphones**, **Wi-Fi network**, by name, **Time of day**, with **From**, **Until** and **Days**, **Screen on**, **Phone locked**, **Notification from an app**, **App in front**, **Notification contains**, a text or regular expression, **Battery below**, a percentage, **Charging**, **Landscape**, **Silent or vibrate mode**, and **Media playing**. **Bluetooth device** needs the Nearby devices permission on Android 12 and later, and **Wi-Fi network** needs the location permission; SandFly asks for them when you add the condition.
+The conditions are **Bluetooth device**, a device you choose or **Any device**, **Wired headphones**, **Wi-Fi network**, by name, **Time of day**, with **From**, **Until** and **Days**, **Screen on**, **Phone locked**, **Notification from an app**, **App in front**, **Notification contains**, a text or regular expression, **Battery below**, a percentage, **Charging**, **Landscape**, **Silent or vibrate mode**, and **Media playing**. **Bluetooth device** needs the Nearby devices permission on Android 12 and later, and **Wi-Fi network** needs the location permission; Shnikrider asks for them when you add the condition.
 
 The actions are: don't read, read only the app name, read in full, even if private, use a speech format, read up to a number of words, read without length limits, keep emoji, keep numbers together, read first, read even in quiet hours and other times notifications are not read, and read with a voice profile.
 
@@ -180,12 +180,12 @@ The templates are **Only with headphones**, **Silent at night** (22:00 to 07:00)
 
 **Notifications** > **Repeats** handles notifications that come again and apps that post many:
 
-- **Skip the same notification for**: a notification with the same text as one read within this time isn't read. The choices are **Off**, the default, from 10 seconds to 1 hour, and **Until SandFly restarts**.
+- **Skip the same notification for**: a notification with the same text as one read within this time isn't read. The choices are **Off**, the default, from 10 seconds to 1 hour, and **Until Shnikrider restarts**.
 - **Numbers count as the same**: notifications that differ only in numbers, such as the percentage of a download, count as the same. Off by default.
 - **Time between an app's notifications**: the shortest time between two notifications of an app that are read, from 5 seconds to 15 minutes. **Off** by default. Each app can have its own. See [](#notifications-apps).
-- **Leave out a repeated start**: leaves out a start that repeats in the notifications of an app, such as the name of a group in a chat. Off by default. **Remember the start for** sets how long SandFly keeps the start: 30 seconds to 15 minutes, 1 minute by default.
+- **Leave out a repeated start**: leaves out a start that repeats in the notifications of an app, such as the name of a group in a chat. Off by default. **Remember the start for** sets how long Shnikrider keeps the start: 30 seconds to 15 minutes, 1 minute by default.
 
-SandFly also reads a notification once when an app posts it again with the same title and text within 5 seconds, or posts the same text as a group summary.
+Shnikrider also reads a notification once when an app posts it again with the same title and text within 5 seconds, or posts the same text as a group summary.
 
 ### Stop reading {#notifications-stop}
 
@@ -204,7 +204,7 @@ All except **Pocket mode** and **Also when dismissed on a watch** are off by def
 **Notifications** > **Summary and time** reads the notifications in the shade, and says the time at an interval. Under **Summary**:
 
 - **Turn on notification access**: summaries need it.
-- **Read notifications now**: reads the notifications in the shade. It needs SandFly to be on.
+- **Read notifications now**: reads the notifications in the shade. It needs Shnikrider to be on.
 - **Read notifications every day**: reads them each day at **Time**, 08:00 by default.
 - **Newest first**: reads the newest notification first. Off by default.
 - **Your name**: a name for the greeting at the start, such as "Good morning. Sam."
@@ -215,15 +215,15 @@ A summary starts with a greeting and the number of notifications, such as "You h
 Under **Time announcements**:
 
 - **Say the time every**: **Off**, the default, 15 minutes, 30 minutes, 1 hour or 3 hours.
-- **Turn on Alarms and reminders**: lets SandFly say the time exactly on time. Without it, Android can delay the announcements.
-- **Time format**: what SandFly says, with the placeholders `{time}`, `{date}` and `{battery}`, the battery percentage. The default is "It's {time}".
-- **Voice**: **Notification voice**, the default, **SandFly's voice**, or a voice profile.
+- **Turn on Alarms and reminders**: lets Shnikrider say the time exactly on time. Without it, Android can delay the announcements.
+- **Time format**: what Shnikrider says, with the placeholders `{time}`, `{date}` and `{battery}`, the battery percentage. The default is "It's {time}".
+- **Voice**: **Notification voice**, the default, **Shnikrider's voice**, or a voice profile.
 
 Summaries are read in the notification voice.
 
 ### History {#notifications-history}
 
-**Notifications** > **History** lists the last 100 notifications that arrived since SandFly started, with the time each arrived, whether it was read, why not, such as "Not read: Do Not Disturb", and what SandFly said. The history is kept in memory only.
+**Notifications** > **History** lists the last 100 notifications that arrived since Shnikrider started, with the time each arrived, whether it was read, why not, such as "Not read: Do Not Disturb", and what Shnikrider said. The history is kept in memory only.
 
 - **Keep a history**: on by default.
 - **Clear the history**
@@ -238,11 +238,11 @@ Select a notification for these actions, shown with the name of its app, such as
 
 ### Test the settings {#notifications-test}
 
-**Notifications** > **Send a test notification** posts a SandFly test notification after 5 seconds, so that you can turn off the screen or open another app first. SandFly reads it with your notification settings. SandFly needs permission to show notifications.
+**Notifications** > **Send a test notification** posts a Shnikrider test notification after 5 seconds, so that you can turn off the screen or open another app first. Shnikrider reads it with your notification settings. Shnikrider needs permission to show notifications.
 
 ### Automation {#notifications-automation}
 
-Automation apps, such as Tasker or MacroDroid, can control notification speech with broadcasts to SandFly. Turn on **Notifications** > **Allow automation apps** first; it's off by default, as any app can send them. **Notifications** > **Automation** lists the actions, and copies the one you select:
+Automation apps, such as Tasker or MacroDroid, can control notification speech with broadcasts to Shnikrider. Turn on **Notifications** > **Allow automation apps** first; it's off by default, as any app can send them. **Notifications** > **Automation** lists the actions, and copies the one you select:
 
 - **Turn notification speech on**
 - **Turn notification speech off**
@@ -250,9 +250,9 @@ Automation apps, such as Tasker or MacroDroid, can control notification speech w
 - **Stop the notification being read**
 - **Read notifications**
 
-### SandFly notification list {#notifications-list}
+### Shnikrider notification list {#notifications-list}
 
-With **Notifications** > **Use SandFly's notification list** on, the **Notifications** command opens a SandFly list instead of the system notification shade. On some phones, such as Samsung phones with many notifications, the system shade is redrawn so often that moving through it is slow. It's off by default, and needs notification access.
+With **Notifications** > **Use Shnikrider's notification list** on, the **Notifications** command opens a Shnikrider list instead of the system notification shade. On some phones, such as Samsung phones with many notifications, the system shade is redrawn so often that moving through it is slow. It's off by default, and needs notification access.
 
 In the list:
 
@@ -274,15 +274,15 @@ Settings for the list:
 
 ### Notifications Android doesn't announce {#notifications-not-announced}
 
-Android tells screen readers about a new notification only when it alerts. A notification that Do Not Disturb holds back, or an update that an app posts without alerting again, such as a doorbell app replacing its last motion alert, isn't announced. When SandFly has notification access, it also receives these notifications, and reads them as the notification settings say, so **When to read** > **Do Not Disturb** applies to them too. Progress and ongoing notifications are left out.
+Android tells screen readers about a new notification only when it alerts. A notification that Do Not Disturb holds back, or an update that an app posts without alerting again, such as a doorbell app replacing its last motion alert, isn't announced. When Shnikrider has notification access, it also receives these notifications, and reads them as the notification settings say, so **When to read** > **Do Not Disturb** applies to them too. Progress and ongoing notifications are left out.
 
-While the phone is locked, Android gives screen readers only the public version of a private notification, which many apps don't have. With notification access, SandFly reads the whole notification instead, as the notification settings say, such as **Private notifications say** and **App name only when locked**.
+While the phone is locked, Android gives screen readers only the public version of a private notification, which many apps don't have. With notification access, Shnikrider reads the whole notification instead, as the notification settings say, such as **Private notifications say** and **App name only when locked**.
 
 ### Other notification behavior {#notifications-other}
 
 - Toasts, the short messages that apps show at the bottom of the screen, are read while Do Not Disturb is on. Do Not Disturb settings apply only to notifications.
-- On the lock screen and in the notification shade, SandFly doesn't say "collapsed" for each notification. It says "expanded" when you expand a notification.
-- On phones that show the pane of the notification shade when a heads-up notification arrives, such as Vivo phones, SandFly doesn't say the name of the pane within 3 seconds after a notification arrives, unless you touched the screen, pressed a key, used a braille display or gave a voice command after it.
-- You can dismiss SandFly notices, such as those about an update or changed gestures, also on the lock screen. The notifications for pausing SandFly and for downloading an on-device model stay while those continue.
-- On Samsung watches, SandFly reads a notification card as app and title, then the message, then the time, also where the label of the card leaves out the message. See [](#devices).
+- On the lock screen and in the notification shade, Shnikrider doesn't say "collapsed" for each notification. It says "expanded" when you expand a notification.
+- On phones that show the pane of the notification shade when a heads-up notification arrives, such as Vivo phones, Shnikrider doesn't say the name of the pane within 3 seconds after a notification arrives, unless you touched the screen, pressed a key, used a braille display or gave a voice command after it.
+- You can dismiss Shnikrider notices, such as those about an update or changed gestures, also on the lock screen. The notifications for pausing Shnikrider and for downloading an on-device model stay while those continue.
+- On Samsung watches, Shnikrider reads a notification card as app and title, then the message, then the time, also where the label of the card leaves out the message. See [](#devices).
 - To have notifications translated, see [](#translation).

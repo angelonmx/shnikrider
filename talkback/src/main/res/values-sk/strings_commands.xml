@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> spúšťa príkaz <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. Použiť ho namiesto toho pre príkaz <xliff:g id="new_command" example="Describe image">%3$s</xliff:g>?</string>
     <string name="commands_category_activation">Aktivácia</string>
     <string name="commands_category_media">Médiá a hlasitosť</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Posúvanie</string>
     <string name="commands_category_speech">Reč</string>
     <string name="commands_category_tables">Tabuľky</string>
     <string name="commands_category_web">Web</string>
     <string name="item_list_current">Aktuálne</string>
     <string name="item_list_not_in_reading_controls">Mimo ovládania čítania</string>
-    <string name="item_list_not_in_sandfly_menu">Mimo ponuky SandFly</string>
+    <string name="item_list_not_in_sandfly_menu">Mimo ponuky Shnikrider</string>
     <string name="item_list_options">Možnosti</string>
     <string name="sounds_category_sounds">Zvuky</string>
     <string name="sounds_category_vibration">Vibrovanie</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Odstrániť <xliff:g id="name" example="AI">%1$s</xliff:g> a všetko v nej?</string>
     <string name="menu_moved">Presunuté do <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Obnoviť predvolené</string>
-    <string name="menu_reset_confirm">Obnoviť predvolené položky a poradie ponuky SandFly?</string>
+    <string name="menu_reset_confirm">Obnoviť predvolené položky a poradie ponuky Shnikrider?</string>
     <string name="menu_assign">Gestá a klávesová skratka</string>
 </resources>

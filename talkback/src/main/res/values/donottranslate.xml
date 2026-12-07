@@ -27,7 +27,7 @@
     <string name="pref_privacy_policy_key" translatable="false">pref_privacy_policy</string>
     <string name="privacy_policy_url" translatable="false">https://sandfly.dev/privacy</string>
     <string name="pref_version_history_key" translatable="false">pref_version_history</string>
-    <string name="version_history_url" translatable="false">https://github.com/aaron-gh/SandFly/releases</string>
+    <string name="version_history_url" translatable="false">https://github.com/angelonmx/shnikrider/releases</string>
     <string name="pref_export_settings_key" translatable="false">pref_export_settings</string>
     <string name="pref_import_settings_key" translatable="false">pref_import_settings</string>
     <string name="pref_settings_profiles_key" translatable="false">pref_settings_profiles</string>
@@ -104,7 +104,7 @@
     <string name="pref_overview_newest_last_key">pref_overview_newest_last</string>
     <string name="pref_overview_columns_key">pref_overview_columns</string>
     <string name="pref_overview_columns_default">1</string>
-    <!-- Column counts for SandFly's overview: the entries are the numbers themselves. -->
+    <!-- Column counts for Shnikrider's overview: the entries are the numbers themselves. -->
     <string-array name="pref_overview_columns_values" translatable="false">
         <item>1</item>
         <item>2</item>
@@ -172,7 +172,7 @@
     <string name="pref_echo_braille_keyboard_key" translatable="false">pref_echo_braille_keyboard</string>
     <string name="pref_echo_braille_display_key" translatable="false">pref_echo_braille_display</string>
     <string name="pref_echo_handwriting_keyboard_key" translatable="false">pref_echo_handwriting_keyboard</string>
-    <!-- Reading controls and SandFly menu items for each keyboard echo setting, off by default. -->
+    <!-- Reading controls and Shnikrider menu items for each keyboard echo setting, off by default. -->
     <string name="pref_selector_keyboard_echo_on_screen_key" translatable="false">pref_selector_keyboard_echo_on_screen_key</string>
     <string name="pref_selector_keyboard_echo_physical_key" translatable="false">pref_selector_keyboard_echo_physical_key</string>
     <string name="pref_selector_keyboard_echo_braille_keyboard_key" translatable="false">pref_selector_keyboard_echo_braille_keyboard_key</string>
@@ -887,7 +887,7 @@
   <!-- Keyboard preferences -->
   <string name="pref_select_keymap_key">pref_select_keymap</string>
 
-  <!-- The SandFly keymap keeps the value of the enhanced keymap it was. -->
+  <!-- The Shnikrider keymap keeps the value of the enhanced keymap it was. -->
   <string name="new_keymap_entry_value">new_keymap</string>
   <string name="voiceover_keymap_entry_value">voiceover_keymap</string>
   <string name="nvda_keymap_entry_value">nvda_keymap</string>
@@ -3091,7 +3091,7 @@
     <bool name="pref_has_performed_restore_default">false</bool>
 
 
-  <!-- Pause SandFly. -->
+  <!-- Pause Shnikrider. -->
   <string name="keycombo_shortcut_global_pause_backtalk">keycombo_shortcut_global_pause_backtalk</string>
   <string name="shortcut_value_pause_backtalk" translatable="false">PAUSE_BACKTALK</string>
   <string name="pref_show_pause_confirmation_dialog">pref_show_pause_confirmation_dialog</string>

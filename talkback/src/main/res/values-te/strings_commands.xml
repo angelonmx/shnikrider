@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> ప్రస్తుతం <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>ని రన్ చేస్తుంది. బదులుగా దీన్ని <xliff:g id="new_command" example="Describe image">%3$s</xliff:g> కోసం ఉపయోగించాలా?</string>
     <string name="commands_category_activation">యాక్టివేషన్</string>
     <string name="commands_category_media">మీడియా, వాల్యూమ్</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">స్క్రోలింగ్</string>
     <string name="commands_category_speech">స్పీచ్</string>
     <string name="commands_category_tables">టేబుల్స్</string>
     <string name="commands_category_web">వెబ్</string>
     <string name="item_list_current">ప్రస్తుతం ఉన్నవి</string>
     <string name="item_list_not_in_reading_controls">రీడింగ్ కంట్రోల్స్‌లో లేనివి</string>
-    <string name="item_list_not_in_sandfly_menu">SandFly మెనూలో లేనివి</string>
+    <string name="item_list_not_in_sandfly_menu">Shnikrider మెనూలో లేనివి</string>
     <string name="item_list_options">ఆప్షన్‌లు</string>
     <string name="sounds_category_sounds">సౌండ్‌లు</string>
     <string name="sounds_category_vibration">వైబ్రేషన్</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm"><xliff:g id="name" example="AI">%1$s</xliff:g>ని, దానిలోని అన్నింటినీ తొలగించాలా?</string>
     <string name="menu_moved"><xliff:g id="place" example="AI">%1$s</xliff:g>కు తరలించబడింది</string>
     <string name="menu_reset">డిఫాల్ట్‌కు రీసెట్ చేయండి</string>
-    <string name="menu_reset_confirm">SandFly మెనూను దాని డిఫాల్ట్ ఐటెమ్‌లు, క్రమానికి రీసెట్ చేయాలా?</string>
+    <string name="menu_reset_confirm">Shnikrider మెనూను దాని డిఫాల్ట్ ఐటెమ్‌లు, క్రమానికి రీసెట్ చేయాలా?</string>
     <string name="menu_assign">సంజ్ఞలు, కీబోర్డ్ షార్ట్‌కట్</string>
 </resources>

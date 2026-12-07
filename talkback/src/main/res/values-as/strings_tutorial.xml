@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">পঢ়া</string>
     <string name="sandfly_tutorial_choose_reading_control">পঢ়াৰ নিয়ন্ত্ৰণ সলনি কৰিবলৈ: <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> বা <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>। <xliff:g id="reading_control" example="Words">%3$s</xliff:g> বাছনি কৰক।</string>
     <string name="sandfly_tutorial_close">টিউট’ৰিয়েল বন্ধ কৰক</string>
-    <string name="sandfly_tutorial_commands_copy">SandFlyয়ে শেষত কোৱা পাঠ ক্লিপব’ৰ্ডলৈ প্ৰতিলিপি কৰিবলৈ: <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>।</string>
+    <string name="sandfly_tutorial_commands_copy">Shnikriderয়ে শেষত কোৱা পাঠ ক্লিপব’ৰ্ডলৈ প্ৰতিলিপি কৰিবলৈ: <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_commands_intro">এই কামাণ্ডসমূহে প্ৰতিখন স্ক্ৰীনত কাম কৰে।</string>
     <string name="sandfly_tutorial_commands_search">স্ক্ৰীনত পাঠ সন্ধান কৰিবলৈ: <xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>। এই পাঠত টিউট’ৰিয়েলে তাৰ সলনি ই কি কৰে কয়।</string>
     <string name="sandfly_tutorial_commands_speech_off">কথন অফ কৰিবলৈ: <xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>, আৰু অন কৰিবলৈ পুনৰ। এই পাঠত টিউট’ৰিয়েলে তাৰ সলনি ই কি কৰে কয়।</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">উপযোগী কামাণ্ড</string>
     <string name="sandfly_tutorial_contents">সূচীপত্ৰ</string>
     <string name="sandfly_tutorial_contents_intro">পাঠসমূহ, ক্ৰম অনুসৰি। প্ৰতিটো পাঠ সুকীয়াকৈ খুলিব পাৰি।</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFlyয়ে ছোৱাইপ নকৰাকৈ ফ’কাছ কৰা বস্তুৰ পৰা স্ক্ৰীনৰ শেষলৈকে পঢ়িব পাৰে। স্ক্ৰীন স্পৰ্শ কৰিলে পঢ়া বন্ধ হয়।</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikriderয়ে ছোৱাইপ নকৰাকৈ ফ’কাছ কৰা বস্তুৰ পৰা স্ক্ৰীনৰ শেষলৈকে পঢ়িব পাৰে। স্ক্ৰীন স্পৰ্শ কৰিলে পঢ়া বন্ধ হয়।</string>
     <string name="sandfly_tutorial_continuous_move">ৰন্ধন প্ৰণালীৰ প্ৰথম শাৰীলৈ যাওক।</string>
     <string name="sandfly_tutorial_continuous_read">ফ’কাছ কৰা বস্তুৰ পৰা পঢ়িবলৈ: <xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">SandFlyৰ মেনু খুলিবলৈ: <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, তাৰ পাছত <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> বাছনি কৰক।</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">Shnikriderৰ মেনু খুলিবলৈ: <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>, তাৰ পাছত <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> বাছনি কৰক।</string>
     <string name="sandfly_tutorial_continuous_title">একেৰাহে পঢ়া</string>
     <string name="sandfly_tutorial_details">সবিশেষ</string>
     <string name="sandfly_tutorial_details_shown">২ জনৰ বাবে টেবুল, সন্ধিয়া ৭ বজাত, খিড়িকীৰ কাষত।</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, <xliff:g id="count" example="17">%3$d</xliff:g>টাৰ ভিতৰত পাঠ <xliff:g id="number" example="3">%2$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">বস্তু <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">মেনু বন্ধ কৰিবলৈ: <xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_menu_intro">SandFlyৰ মেনুত ফ’কাছ কৰা বস্তু আৰু বৰ্তমানৰ স্ক্ৰীনৰ বাবে কামাণ্ড থাকে।</string>
-    <string name="sandfly_tutorial_menu_open">SandFlyৰ মেনু খুলিবলৈ: <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>। ইয়াৰ কামাণ্ডসমূহৰ মাজেৰে ছোৱাইপ কৰক। মেনু বন্ধ কৰিবলৈ: <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>।</string>
-    <string name="sandfly_tutorial_menu_title">SandFlyৰ মেনু</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikriderৰ মেনুত ফ’কাছ কৰা বস্তু আৰু বৰ্তমানৰ স্ক্ৰীনৰ বাবে কামাণ্ড থাকে।</string>
+    <string name="sandfly_tutorial_menu_open">Shnikriderৰ মেনু খুলিবলৈ: <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>। ইয়াৰ কামাণ্ডসমূহৰ মাজেৰে ছোৱাইপ কৰক। মেনু বন্ধ কৰিবলৈ: <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g>।</string>
+    <string name="sandfly_tutorial_menu_title">Shnikriderৰ মেনু</string>
     <string name="sandfly_tutorial_message">ছেমৰ বাৰ্তা: দুপৰীয়া ১২ বজাত আহাৰ?</string>
     <string name="sandfly_tutorial_message_archive">আৰ্কাইভ কৰক</string>
     <string name="sandfly_tutorial_message_delete">মচক</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">জোন</string>
     <string name="sandfly_tutorial_tile_star">তৰা</string>
     <string name="sandfly_tutorial_tile_sun">সূৰ্য</string>
-    <string name="sandfly_tutorial_title">SandFlyৰ টিউট’ৰিয়েল</string>
+    <string name="sandfly_tutorial_title">Shnikriderৰ টিউট’ৰিয়েল</string>
     <string name="sandfly_tutorial_typing_delete">কীব’ৰ্ডৰ Delete কীৰে শেষ আখৰটো মচক।</string>
     <string name="sandfly_tutorial_typing_intro">লিখনি ক্ষেত্ৰ সক্ৰিয় কৰিলে কীব’ৰ্ড খোল খায়। কী শুনিবলৈ স্পৰ্শ কৰক, আৰু টাইপ কৰিবলৈ আঙুলি উঠাওক।</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> ক্ষেত্ৰলৈ যাওক। টাইপ কৰিবলৈ আৰম্ভ কৰিবলৈ: <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_typing_title">টাইপিং</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> শব্দটো টাইপ কৰক।</string>
     <string name="sandfly_tutorial_typing_word">ঘৰ</string>
-    <string name="sandfly_tutorial_welcome_intro">এই টিউট’ৰিয়েলে SandFlyৰ নিৰ্দেশসমূহ শিকায়। প্ৰতিটো পাঠে এটা নিৰ্দেশনা দিয়ে, আপুনি নিজৰ নিৰ্দেশেৰে সেয়া নকৰালৈকে অপেক্ষা কৰে, তাৰ পাছত পৰৱৰ্তীটো দিয়ে। নিৰ্দেশনাটো পাঠৰ নামৰ পাছৰ প্ৰথম বস্তু। “সূচীপত্ৰ”এ সকলো পাঠ দেখুৱায়, আৰু টিউট’ৰিয়েলটো আপুনি থকা পাঠতে পুনৰ খোল খায়।</string>
+    <string name="sandfly_tutorial_welcome_intro">এই টিউট’ৰিয়েলে Shnikriderৰ নিৰ্দেশসমূহ শিকায়। প্ৰতিটো পাঠে এটা নিৰ্দেশনা দিয়ে, আপুনি নিজৰ নিৰ্দেশেৰে সেয়া নকৰালৈকে অপেক্ষা কৰে, তাৰ পাছত পৰৱৰ্তীটো দিয়ে। নিৰ্দেশনাটো পাঠৰ নামৰ পাছৰ প্ৰথম বস্তু। “সূচীপত্ৰ”এ সকলো পাঠ দেখুৱায়, আৰু টিউট’ৰিয়েলটো আপুনি থকা পাঠতে পুনৰ খোল খায়।</string>
     <string name="sandfly_tutorial_welcome_start">আৰম্ভ কৰিবলৈ স্ক্ৰীনৰ য’তেই: <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>।</string>
     <string name="sandfly_tutorial_welcome_title">স্বাগতম</string>
 </resources>

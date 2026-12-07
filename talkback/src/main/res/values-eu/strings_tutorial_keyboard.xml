@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFly-en teklatuaren tutoriala</string>
+    <string name="sandfly_keyboard_tutorial_title">Shnikrider-en teklatuaren tutoriala</string>
     <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Hurrengo elementua">%1$s</xliff:g> aginduak ez du lasterbiderik. Esleitu bat Aginduak atalean edo erabili Saltatu urratsa.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Ekintza">%1$s</xliff:g> bi aldiz</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Ikasgaia osatu da. Sakatu <xliff:g id="keys" example="Meta + Zuriunea">%1$s</xliff:g> hurrengo ikasgaiari ekiteko.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Ikasgaia osatu da. Sakatu <xliff:g id="keys" example="Meta + Zuriunea">%1$s</xliff:g> tutoriala amaitzeko.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Web-orriak</string>
-    <string name="sandfly_keyboard_tutorial_welcome_intro">Tutorial honek SandFly-en lasterbideak irakasten ditu. Gehienek SandFly-en tekla, <xliff:g id="key" example="Action">%1$s</xliff:g>, erabiltzen dute beste tekla batzuekin batera. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ktrl teklak hizketa gelditzen du. Ikasgai bakoitzak argibide bat ematen du, aipatzen dituen teklak sakatu arte itxaroten du, eta, ondoren, hurrengoa ematen du. Argibidea ikasgaiaren izenaren ondorengo lehen elementua da. Edukia atalean ikasgai guztiak agertzen dira, eta tutoriala zinen ikasgaian irekitzen da berriro.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">Tutorial honek Shnikrider-en lasterbideak irakasten ditu. Gehienek Shnikrider-en tekla, <xliff:g id="key" example="Action">%1$s</xliff:g>, erabiltzen dute beste tekla batzuekin batera. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ktrl teklak hizketa gelditzen du. Ikasgai bakoitzak argibide bat ematen du, aipatzen dituen teklak sakatu arte itxaroten du, eta, ondoren, hurrengoa ematen du. Argibidea ikasgaiaren izenaren ondorengo lehen elementua da. Edukia atalean ikasgai guztiak agertzen dira, eta tutoriala zinen ikasgaian irekitzen da berriro.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta tekla Windows tekla da, ezkerreko Alt teklaren ondoan. Apple-ren teklatuetan, Command tekla da, zuriune-barraren ondoan.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">Sakatu <xliff:g id="keys" example="Meta + Zuriunea">%1$s</xliff:g> hasteko.</string>
     <string name="sandfly_keyboard_tutorial_move_intro">Hurrengo elementua eta Aurreko elementua aginduek pantailako elementuetan zehar mugitzen dute, irakurketa-ordenan.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">Sakatu <xliff:g id="keys" example="Meta + Behera gezia">%1$s</xliff:g> hurrengo hitzera joateko. Egin aurrera hiru hitz.</string>
     <string name="sandfly_keyboard_tutorial_characters">Aldatu irakurketa-kontrola eta jarri <xliff:g id="reading_control" example="Karaktereak">%2$s</xliff:g>. Sakatu <xliff:g id="keys" example="Meta + Behera gezia">%1$s</xliff:g> karaktere bat aurrera egiteko.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">Sakatu <xliff:g id="keys" example="Meta + Behera gezia">%1$s</xliff:g> hurrengo goiburura jauzi egiteko. Egin jauzi <xliff:g id="heading" example="Asteburua">%2$s</xliff:g> goiburura.</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly-ek fokuratutako elementutik pantailaren amaierara arte irakur dezake. Ktrl teklak irakurketa gelditzen du.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Shnikrider-ek fokuratutako elementutik pantailaren amaierara arte irakur dezake. Ktrl teklak irakurketa gelditzen du.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">Sakatu <xliff:g id="keys" example="Meta + Ktrl + R">%1$s</xliff:g> fokuratutako elementutik hasita irakurtzeko.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Zerrendek beren elementuetako batzuk baino ez dituzte erakusten aldi berean. Erakutsitako azken elementutik haratago joatean, zerrenda korritzen da.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">Sakatu <xliff:g id="keys" example="Meta + Eskuinera gezia">%1$s</xliff:g> <xliff:g id="item" example="15. elementua">%2$s</xliff:g> elementura iritsi arte.</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">Sakatu <xliff:g id="keys" example="Meta + H">%1$s</xliff:g> orri nagusira joateko.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">Sakatu <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g> azkenaldiko aplikazioak erakusteko. Alt + Tab konbinazioak aplikazio batetik bestera aldatzen du.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">Sakatu <xliff:g id="keys" example="Meta + N">%1$s</xliff:g> jakinarazpenak irekitzeko.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">Sakatu <xliff:g id="keys" example="Meta + Ktrl + M">%1$s</xliff:g> SandFly-en menua irekitzeko. Mugitu haren aginduetan zehar. Esc teklak menua ixten du.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">Sakatu <xliff:g id="keys" example="Meta + Ktrl + M">%1$s</xliff:g> Shnikrider-en menua irekitzeko. Mugitu haren aginduetan zehar. Esc teklak menua ixten du.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Sakatu Esc menua ixteko.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Lasterbideen zerrenda</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly-ek lasterbide guztiak zerrendatzen ditu, bakoitza bere aginduarekin.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Shnikrider-ek lasterbide guztiak zerrendatzen ditu, bakoitza bere aginduarekin.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">Sakatu <xliff:g id="keys" example="Meta + Maius + /">%1$s</xliff:g> zerrenda irekitzeko. Esc teklak ixten du.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Sakatu Esc zerrenda ixteko.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">Sakatu <xliff:g id="keys" example="Meta + Ktrl + C">%1$s</xliff:g> SandFly-ek esandako azken testua arbelean kopiatzeko.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">Sakatu <xliff:g id="keys" example="Meta + Ktrl + C">%1$s</xliff:g> Shnikrider-ek esandako azken testua arbelean kopiatzeko.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">Sakatu <xliff:g id="keys" example="Meta + Ktrl + /">%1$s</xliff:g> pantailan testua bilatzeko. Ikasgai honetan, tutorialak lasterbideak zer egiten duen esaten du, exekutatu beharrean.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Arakatze modua</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">Arakatze moduan, letra bakar batek mota jakin bateko hurrengo elementura egiten du jauzi; adibidez, H goiburuetara, K estekatara eta B botoietara. Maius letrarekin batera sakatuta, atzera egiten du jauzi. Arakatze modua desaktibatu egiten da testu-eremu batean idazten duzun bitartean.</string>

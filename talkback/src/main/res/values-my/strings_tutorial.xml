@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">ဖတ်ခြင်း</string>
     <string name="sandfly_tutorial_choose_reading_control">စာဖတ်ခြင်းထိန်းချုပ်မှုကို ပြောင်းရန် <xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> သို့မဟုတ် <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g>။ <xliff:g id="reading_control" example="Words">%3$s</xliff:g> ကို ရွေးပါ။</string>
     <string name="sandfly_tutorial_close">သင်ခန်းစာ ပိတ်ရန်</string>
-    <string name="sandfly_tutorial_commands_copy">SandFly နောက်ဆုံးပြောခဲ့သည့် စာသားကို ကလစ်ဘုတ်သို့ ကူးရန် <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>။</string>
+    <string name="sandfly_tutorial_commands_copy">Shnikrider နောက်ဆုံးပြောခဲ့သည့် စာသားကို ကလစ်ဘုတ်သို့ ကူးရန် <xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g>။</string>
     <string name="sandfly_tutorial_commands_intro">ဤကွန်မန်းများသည် စခရင်တိုင်းတွင် အလုပ်လုပ်သည်။</string>
     <string name="sandfly_tutorial_commands_search">စခရင်ပေါ်ရှိ စာသားကို ရှာရန် <xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g>။ ဤသင်ခန်းစာတွင် သင်ခန်းစာက ၎င်းကို မလုပ်ဘဲ ၎င်းလုပ်သည့်အရာကို ပြောသည်။</string>
     <string name="sandfly_tutorial_commands_speech_off">စကားပြောကို ပိတ်ရန် <xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g>၊ ပြန်ဖွင့်ရန် ထပ်လုပ်ပါ။ ဤသင်ခန်းစာတွင် သင်ခန်းစာက ၎င်းကို မလုပ်ဘဲ ၎င်းလုပ်သည့်အရာကို ပြောသည်။</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">အသုံးဝင်သော ကွန်မန်းများ</string>
     <string name="sandfly_tutorial_contents">မာတိကာ</string>
     <string name="sandfly_tutorial_contents_intro">သင်ခန်းစာများ၊ အစဉ်လိုက်။ တစ်ခုချင်းစီကို သီးခြား ဖွင့်နိုင်သည်။</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly သည် ပွတ်ဆွဲစရာမလိုဘဲ ဖိုကပ်စ်ရှိ အကြောင်းအရာမှ စခရင်အဆုံးထိ ဖတ်နိုင်သည်။ စခရင်ကို ထိလျှင် ဖတ်ခြင်း ရပ်သည်။</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider သည် ပွတ်ဆွဲစရာမလိုဘဲ ဖိုကပ်စ်ရှိ အကြောင်းအရာမှ စခရင်အဆုံးထိ ဖတ်နိုင်သည်။ စခရင်ကို ထိလျှင် ဖတ်ခြင်း ရပ်သည်။</string>
     <string name="sandfly_tutorial_continuous_move">ချက်နည်း၏ ပထမစာကြောင်းသို့ သွားပါ။</string>
     <string name="sandfly_tutorial_continuous_read">ဖိုကပ်စ်ရှိ အကြောင်းအရာမှ ဖတ်ရန် <xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g>။</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu">SandFly မီနူး ဖွင့်ရန် <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>၊ ထို့နောက် <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> ကို ရွေးပါ။</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu">Shnikrider မီနူး ဖွင့်ရန် <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>၊ ထို့နောက် <xliff:g id="command" example="Read from focused item">%2$s</xliff:g> ကို ရွေးပါ။</string>
     <string name="sandfly_tutorial_continuous_title">ဆက်တိုက် ဖတ်ခြင်း</string>
     <string name="sandfly_tutorial_details">အသေးစိတ်</string>
     <string name="sandfly_tutorial_details_shown">ညနေ ၇ နာရီ၊ ၂ ယောက်စာ စားပွဲ၊ ပြတင်းပေါက်နား။</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>၊ သင်ခန်းစာ <xliff:g id="count" example="17">%3$d</xliff:g> ခုအနက် <xliff:g id="number" example="3">%2$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">အကြောင်းအရာ <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close">မီနူးကို ပိတ်ရန် <xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g>။</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly မီနူးတွင် ဖိုကပ်စ်ရှိ အကြောင်းအရာနှင့် လက်ရှိစခရင်အတွက် ကွန်မန်းများ ရှိသည်။</string>
-    <string name="sandfly_tutorial_menu_open">SandFly မီနူး ဖွင့်ရန် <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>။ ၎င်း၏ ကွန်မန်းများကို ပွတ်ဆွဲ၍ ဖြတ်သွားပါ။ <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> က မီနူးကို ပိတ်သည်။</string>
-    <string name="sandfly_tutorial_menu_title">SandFly မီနူး</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider မီနူးတွင် ဖိုကပ်စ်ရှိ အကြောင်းအရာနှင့် လက်ရှိစခရင်အတွက် ကွန်မန်းများ ရှိသည်။</string>
+    <string name="sandfly_tutorial_menu_open">Shnikrider မီနူး ဖွင့်ရန် <xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g>။ ၎င်း၏ ကွန်မန်းများကို ပွတ်ဆွဲ၍ ဖြတ်သွားပါ။ <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> က မီနူးကို ပိတ်သည်။</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider မီနူး</string>
     <string name="sandfly_tutorial_message">Sam ထံမှ မက်ဆေ့ဂျ်- နေ့လယ် ၁၂ နာရီ ထမင်းစားမလား။</string>
     <string name="sandfly_tutorial_message_archive">မှတ်တမ်းသိမ်းရန်</string>
     <string name="sandfly_tutorial_message_delete">ဖျက်ရန်</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">လ</string>
     <string name="sandfly_tutorial_tile_star">ကြယ်</string>
     <string name="sandfly_tutorial_tile_sun">နေ</string>
-    <string name="sandfly_tutorial_title">SandFly အသုံးပြုနည်း</string>
+    <string name="sandfly_tutorial_title">Shnikrider အသုံးပြုနည်း</string>
     <string name="sandfly_tutorial_typing_delete">နောက်ဆုံးစာလုံးကို ကီးဘုတ်၏ ဖျက်ရန်ကီးဖြင့် ဖျက်ပါ။</string>
     <string name="sandfly_tutorial_typing_intro">စာသားအကွက်ကို စတင်အသုံးပြုလျှင် ကီးဘုတ် ပွင့်လာသည်။ ကီးကို နားထောင်ရန် ထိပါ၊ ၎င်းကို ရိုက်ရန် လက်ချောင်းကို ကြွပါ။</string>
     <string name="sandfly_tutorial_typing_open"><xliff:g id="field" example="Name">%2$s</xliff:g> အကွက်သို့ သွားပါ။ စာရိုက်ခြင်း စတင်ရန် <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>။</string>
     <string name="sandfly_tutorial_typing_title">စာရိုက်ခြင်း</string>
     <string name="sandfly_tutorial_typing_type"><xliff:g id="word" example="cat">%1$s</xliff:g> ဟူသော စကားလုံးကို ရိုက်ပါ။</string>
     <string name="sandfly_tutorial_typing_word">ကြောင်</string>
-    <string name="sandfly_tutorial_welcome_intro">ဤသင်ခန်းစာသည် SandFly ၏ လက်ဟန်များကို သင်ပေးသည်။ သင်ခန်းစာတစ်ခုချင်းစီက ညွှန်ကြားချက်တစ်ခု ပေးပြီး သင့်ကိုယ်ပိုင် လက်ဟန်များဖြင့် လုပ်ပြီးသည်အထိ စောင့်ကာ နောက်ညွှန်ကြားချက်ကို ပေးသည်။ ညွှန်ကြားချက်သည် သင်ခန်းစာအမည်နောက်ရှိ ပထမအကြောင်းအရာ ဖြစ်သည်။ “မာတိကာ” တွင် သင်ခန်းစာအားလုံးကို ပြပြီး သင်ခန်းစာသည် သင်ရောက်နေခဲ့သည့် သင်ခန်းစာတွင် ပြန်ပွင့်သည်။</string>
+    <string name="sandfly_tutorial_welcome_intro">ဤသင်ခန်းစာသည် Shnikrider ၏ လက်ဟန်များကို သင်ပေးသည်။ သင်ခန်းစာတစ်ခုချင်းစီက ညွှန်ကြားချက်တစ်ခု ပေးပြီး သင့်ကိုယ်ပိုင် လက်ဟန်များဖြင့် လုပ်ပြီးသည်အထိ စောင့်ကာ နောက်ညွှန်ကြားချက်ကို ပေးသည်။ ညွှန်ကြားချက်သည် သင်ခန်းစာအမည်နောက်ရှိ ပထမအကြောင်းအရာ ဖြစ်သည်။ “မာတိကာ” တွင် သင်ခန်းစာအားလုံးကို ပြပြီး သင်ခန်းစာသည် သင်ရောက်နေခဲ့သည့် သင်ခန်းစာတွင် ပြန်ပွင့်သည်။</string>
     <string name="sandfly_tutorial_welcome_start">စတင်ရန် စခရင်ပေါ် မည်သည့်နေရာတွင်မဆို <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g>။</string>
     <string name="sandfly_tutorial_welcome_title">ကြိုဆိုပါသည်</string>
 </resources>

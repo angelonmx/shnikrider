@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">SandFly klavye eğitimi</string>
+    <string name="sandfly_keyboard_tutorial_title">Shnikrider klavye eğitimi</string>
     <string name="sandfly_keyboard_tutorial_no_key"><xliff:g id="command" example="Sonraki öğe">%1$s</xliff:g> için klavye kısayolu yok. “Komutlar” bölümünden bir kısayol atayın veya “Adımı atla”yı kullanın.</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="Action">%1$s</xliff:g> tuşuna iki kez</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">Ders tamamlandı. Sonraki derse başlamak için <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> tuşlarına basın.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">Ders tamamlandı. Eğitimi bitirmek için <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> tuşlarına basın.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">Web sayfaları</string>
 
-    <string name="sandfly_keyboard_tutorial_welcome_intro">Bu eğitim SandFly\'in klavye kısayollarını öğretir. Çoğu, SandFly tuşunu (<xliff:g id="key" example="Action">%1$s</xliff:g>) diğer tuşlarla birlikte kullanır. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl konuşmayı durdurur. Her ders bir talimat verir, siz belirttiği tuşlara basana kadar bekler, ardından sonrakini verir. Talimat, dersin adından sonraki ilk öğedir. İçindekiler tüm dersleri listeler; eğitim, kaldığınız dersten yeniden açılır.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">Bu eğitim Shnikrider\'in klavye kısayollarını öğretir. Çoğu, Shnikrider tuşunu (<xliff:g id="key" example="Action">%1$s</xliff:g>) diğer tuşlarla birlikte kullanır. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> Ctrl konuşmayı durdurur. Her ders bir talimat verir, siz belirttiği tuşlara basana kadar bekler, ardından sonrakini verir. Talimat, dersin adından sonraki ilk öğedir. İçindekiler tüm dersleri listeler; eğitim, kaldığınız dersten yeniden açılır.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">Meta tuşu, soldaki Alt tuşunun yanındaki Windows tuşudur. Apple klavyelerde, boşluk çubuğunun yanındaki Komut tuşudur.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">Başlamak için <xliff:g id="keys" example="Action + Space">%1$s</xliff:g> tuşlarına basın.</string>
 
@@ -26,7 +26,7 @@
     <string name="sandfly_keyboard_tutorial_characters">Okuma kontrolünü <xliff:g id="reading_control" example="Karakter">%2$s</xliff:g> olarak değiştirin. <xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g> tuşlarıyla bir karakter ilerleyin.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump"><xliff:g id="keys" example="Action + Down arrow">%1$s</xliff:g> tuşlarıyla sonraki başlığa atlayın. <xliff:g id="heading" example="Hafta sonu">%2$s</xliff:g> başlığına atlayın.</string>
 
-    <string name="sandfly_keyboard_tutorial_continuous_intro">SandFly, odaktaki öğeden ekranın sonuna kadar okuyabilir. Ctrl okumayı durdurur.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">Shnikrider, odaktaki öğeden ekranın sonuna kadar okuyabilir. Ctrl okumayı durdurur.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read"><xliff:g id="keys" example="Action + Ctrl + R">%1$s</xliff:g> tuşlarıyla odaktaki öğeden okuyun.</string>
 
     <string name="sandfly_keyboard_tutorial_scrolling_intro">Listeler öğelerinin yalnızca bir kısmını aynı anda gösterir. Gösterilen son öğeden sonra ilerlemek listeyi kaydırır.</string>
@@ -45,15 +45,15 @@
     <string name="sandfly_keyboard_tutorial_system_overview"><xliff:g id="keys" example="Action + Tab">%1$s</xliff:g> tuşlarıyla son uygulamaları gösterin. Alt + Tab uygulamalar arasında geçiş yapar.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications"><xliff:g id="keys" example="Action + N">%1$s</xliff:g> tuşlarıyla bildirimleri açın.</string>
 
-    <string name="sandfly_keyboard_tutorial_menu_open"><xliff:g id="keys" example="Action + Ctrl + M">%1$s</xliff:g> tuşlarıyla SandFly menüsünü açın. Komutları arasında gezinin. Esc menüyü kapatır.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open"><xliff:g id="keys" example="Action + Ctrl + M">%1$s</xliff:g> tuşlarıyla Shnikrider menüsünü açın. Komutları arasında gezinin. Esc menüyü kapatır.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">Esc tuşuyla menüyü kapatın.</string>
 
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">Klavye kısayolu listesi</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">SandFly, her klavye kısayolunu komutuyla birlikte listeler.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">Shnikrider, her klavye kısayolunu komutuyla birlikte listeler.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open"><xliff:g id="keys" example="Action + Shift + /">%1$s</xliff:g> tuşlarıyla listeyi açın. Esc listeyi kapatır.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">Esc tuşuyla listeyi kapatın.</string>
 
-    <string name="sandfly_keyboard_tutorial_commands_copy"><xliff:g id="keys" example="Action + Ctrl + C">%1$s</xliff:g> tuşları, SandFly\'in son söylediği metni panoya kopyalar.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy"><xliff:g id="keys" example="Action + Ctrl + C">%1$s</xliff:g> tuşları, Shnikrider\'in son söylediği metni panoya kopyalar.</string>
     <string name="sandfly_keyboard_tutorial_commands_search"><xliff:g id="keys" example="Action + Ctrl + /">%1$s</xliff:g> tuşları ekranda metin arar. Bu derste eğitim, kısayolu çalıştırmak yerine ne yaptığını söyler.</string>
 
     <string name="sandfly_keyboard_tutorial_browse_mode_title">Tarayıcı modu</string>

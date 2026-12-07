@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The pages about SandFly's new features, shown once after an update and from "New features in
-     SandFly" at the top of the settings. Rewrite them, and raise the "shown" key, for each release.
+<!-- The pages about Shnikrider's new features, shown once after an update and from "New features in
+     Shnikrider" at the top of the settings. Rewrite them, and raise the "shown" key, for each release.
      Each page has a title, then a heading and text for each feature. In the text, names after
      "Settings," are a path of setting names, and other capitalized names are commands and settings;
-     translate them as they are named in SandFly. -->
+     translate them as they are named in Shnikrider. -->
 <resources>
     <!-- Page title. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_ai_title">AI and voice commands</string>
@@ -16,17 +16,17 @@
     <!-- Page title. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_speech_title">Speech and sound</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
-    <string name="new_features_0_6_0_agent_heading">AI agent follow-ups (SandFly Pro)</string>
+    <string name="new_features_0_6_0_agent_heading">AI agent follow-ups (Shnikrider Pro)</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_agent">Start or stop AI agent task records the task by voice and starts the task when you stop speaking. When the agent asks a question, SandFly speaks it and records your answer. After the agent replies, use the command again within 10 minutes to give a follow-up task. To type a task instead, use Type AI agent task in Settings, Commands, Image and screen descriptions.</string>
+    <string name="new_features_0_6_0_agent">Start or stop AI agent task records the task by voice and starts the task when you stop speaking. When the agent asks a question, Shnikrider speaks it and records your answer. After the agent replies, use the command again within 10 minutes to give a follow-up task. To type a task instead, use Type AI agent task in Settings, Commands, Image and screen descriptions.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
-    <string name="new_features_0_6_0_usage_heading">Usage limit (SandFly Pro)</string>
+    <string name="new_features_0_6_0_usage_heading">Usage limit (Shnikrider Pro)</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_usage">Settings, SandFly Pro shows how much of the monthly usage limit is used. After an agent task, SandFly says the percentage once a month when 80 percent or more is used. SandFly Pro is available at three levels: SandFly Pro, SandFly Pro (2x) and SandFly Pro (4x), with 2 or 4 times the monthly usage limit.</string>
+    <string name="new_features_0_6_0_usage">Settings, Shnikrider Pro shows how much of the monthly usage limit is used. After an agent task, Shnikrider says the percentage once a month when 80 percent or more is used. Shnikrider Pro is available at three levels: Shnikrider Pro, Shnikrider Pro (2x) and Shnikrider Pro (4x), with 2 or 4 times the monthly usage limit.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_voice_commands_heading">Voice commands</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_voice_commands">You can chain voice commands with \"then\" or \"and\", run any command by its name, call a contact or number, send a message by SMS or WhatsApp, open an app, tap an item and type text. SandFly reads a message back and sends it after you say yes. To add your own phrases, go to Settings, Voice commands, Custom voice commands.</string>
+    <string name="new_features_0_6_0_voice_commands">You can chain voice commands with \"then\" or \"and\", run any command by its name, call a contact or number, send a message by SMS or WhatsApp, open an app, tap an item and type text. Shnikrider reads a message back and sends it after you say yes. To add your own phrases, go to Settings, Voice commands, Custom voice commands.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_ai_services_heading">AI services</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -34,7 +34,7 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_scroll_ahead_heading">Scroll ahead to the next item</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_scroll_ahead">When the last item of a list on screen is focused, SandFly scrolls the list forward while it speaks the item, so that the next swipe moves at once. With Speak the next item while scrolling, SandFly speaks the next item as soon as it appears. Both are on by default, in Settings, Navigation.</string>
+    <string name="new_features_0_6_0_scroll_ahead">When the last item of a list on screen is focused, Shnikrider scrolls the list forward while it speaks the item, so that the next swipe moves at once. With Speak the next item while scrolling, Shnikrider speaks the next item as soon as it appears. Both are on by default, in Settings, Navigation.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_values_heading">Reading control values</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -42,7 +42,7 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_clipboard_control_heading">Clipboard history reading control</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_clipboard_control">In an edit box, swipe up or down to go through the clipboard history, and double-tap to paste the text that SandFly spoke. To add it, go to Settings, Reading controls, Actions for current item, Clipboard history.</string>
+    <string name="new_features_0_6_0_clipboard_control">In an edit box, swipe up or down to go through the clipboard history, and double-tap to paste the text that Shnikrider spoke. To add it, go to Settings, Reading controls, Actions for current item, Clipboard history.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_custom_controls_heading">Custom reading controls</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -56,9 +56,9 @@
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
     <string name="new_features_0_6_0_macros">A macro runs a series of steps as one command: run commands, wait, tap, focus or speak items, open apps and type text, with conditions such as If, Repeat and Wait until. Go to Settings, Macros, and choose Add macro. Each macro is a command in Settings, Commands, Macros.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
-    <string name="new_features_0_6_0_menus_heading">SandFly menu and custom menus</string>
+    <string name="new_features_0_6_0_menus_heading">Shnikrider menu and custom menus</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_menus">The SandFly menu is made of commands. Go to Settings, SandFly menu, and choose Add command or Add submenu. To make other menus, go to Settings, Custom menus, and choose Add menu. Each custom menu is a command in Settings, Commands, Custom menus.</string>
+    <string name="new_features_0_6_0_menus">The Shnikrider menu is made of commands. Go to Settings, Shnikrider menu, and choose Add command or Add submenu. To make other menus, go to Settings, Custom menus, and choose Add menu. Each custom menu is a command in Settings, Commands, Custom menus.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_profiles_heading">Settings profiles</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -70,7 +70,7 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_speech_history_heading">Speech history</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_speech_history">Lists the last 100 texts that SandFly spoke, to read or copy them. The texts are kept only in memory. The command is in Settings, Commands, Reading.</string>
+    <string name="new_features_0_6_0_speech_history">Lists the last 100 texts that Shnikrider spoke, to read or copy them. The texts are kept only in memory. The command is in Settings, Commands, Reading.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_copy_text_heading">Copy text from screen</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -94,7 +94,7 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_edge_click_heading">Speak command at each click</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_edge_click">When you slide in from an edge, SandFly says the command that lifting at each click runs. Go to Settings, Gestures, Edges, Speak command at each click.</string>
+    <string name="new_features_0_6_0_edge_click">When you slide in from an edge, Shnikrider says the command that lifting at each click runs. Go to Settings, Gestures, Edges, Speak command at each click.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_cursor_heading">Double-tap moves cursor to start or end</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -110,7 +110,7 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_voices_by_language_heading">Voices by language</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_voices_by_language">SandFly detects the language of text from its writing, and speaks each language with the voice you choose. Go to Settings, Speech, Voices by language, and choose Add language.</string>
+    <string name="new_features_0_6_0_voices_by_language">Shnikrider detects the language of text from its writing, and speaks each language with the voice you choose. Go to Settings, Speech, Voices by language, and choose Add language.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_emoji_heading">Emoji voice and Emoji speech rate</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -118,7 +118,7 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_line_breaks_heading">Read line breaks as spaces</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_line_breaks">SandFly speaks each run of line breaks as one space, so that speech does not pause at them. Go to Settings, Speech, Read line breaks as spaces.</string>
+    <string name="new_features_0_6_0_line_breaks">Shnikrider speaks each run of line breaks as one space, so that speech does not pause at them. Go to Settings, Speech, Read line breaks as spaces.</string>
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_presets_heading">Equalizer presets</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
@@ -130,5 +130,5 @@
     <!-- Heading of a feature on a new features page. [CHAR_LIMIT=60] -->
     <string name="new_features_0_6_0_notifications_heading">Number of notifications</string>
     <!-- Text about a feature on a new features page. [CHAR_LIMIT=NONE] -->
-    <string name="new_features_0_6_0_notifications">When the screen turns on, SandFly says the number of notifications after the time. Go to Settings, Verbosity, Screen on and off, When the screen turns on.</string>
+    <string name="new_features_0_6_0_notifications">When the screen turns on, Shnikrider says the number of notifications after the time. Go to Settings, Verbosity, Screen on and off, When the screen turns on.</string>
 </resources>

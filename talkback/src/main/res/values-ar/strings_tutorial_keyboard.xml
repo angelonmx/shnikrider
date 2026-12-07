@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="sandfly_keyboard_tutorial_title">الدليل التوجيهي عن لوحة المفاتيح في SandFly</string>
+    <string name="sandfly_keyboard_tutorial_title">الدليل التوجيهي عن لوحة المفاتيح في Shnikrider</string>
     <string name="sandfly_keyboard_tutorial_no_key">لا يوجد اختصار لوحة مفاتيح لـ «<xliff:g id="command" example="العنصر التالي">%1$s</xliff:g>». خصِّص اختصارًا في «الأوامر»، أو استخدِم «تخطّي الخطوة».</string>
     <string name="sandfly_keyboard_tutorial_key_twice"><xliff:g id="key" example="مفتاح الإجراء">%1$s</xliff:g> مرتين</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_next">اكتمل الدرس. اضغط على <xliff:g id="keys" example="Meta + مسافة">%1$s</xliff:g> لبدء الدرس التالي.</string>
     <string name="sandfly_keyboard_tutorial_lesson_complete_last">اكتمل الدرس. اضغط على <xliff:g id="keys" example="Meta + مسافة">%1$s</xliff:g> لإنهاء الدليل التوجيهي.</string>
     <string name="sandfly_keyboard_tutorial_chapter_web">صفحات الويب</string>
-    <string name="sandfly_keyboard_tutorial_welcome_intro">يعلّم هذا الدليل التوجيهي اختصارات لوحة المفاتيح في SandFly. يستخدم معظمها مفتاح SandFly، وهو <xliff:g id="key" example="Action">%1$s</xliff:g>، مع مفاتيح أخرى. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> يؤدي Ctrl إلى إيقاف الكلام. يقدّم كل درس تعليمة، وينتظر حتى تضغط على المفاتيح التي تذكرها، ثم يقدّم التعليمة التالية. التعليمة هي أول عنصر بعد اسم الدرس. تعرض «المحتويات» كل الدروس، ويُفتح الدليل التوجيهي مرة أخرى على الدرس الذي توقّفت عنده.</string>
+    <string name="sandfly_keyboard_tutorial_welcome_intro">يعلّم هذا الدليل التوجيهي اختصارات لوحة المفاتيح في Shnikrider. يستخدم معظمها مفتاح Shnikrider، وهو <xliff:g id="key" example="Action">%1$s</xliff:g>، مع مفاتيح أخرى. <xliff:g id="location" example="The Action key is the Windows key, next to the left Alt key.">%2$s</xliff:g> يؤدي Ctrl إلى إيقاف الكلام. يقدّم كل درس تعليمة، وينتظر حتى تضغط على المفاتيح التي تذكرها، ثم يقدّم التعليمة التالية. التعليمة هي أول عنصر بعد اسم الدرس. تعرض «المحتويات» كل الدروس، ويُفتح الدليل التوجيهي مرة أخرى على الدرس الذي توقّفت عنده.</string>
     <string name="sandfly_keyboard_tutorial_action_key_location">مفتاح Meta هو مفتاح Windows، بجانب مفتاح Alt الأيسر. وفي لوحات مفاتيح Apple، هو مفتاح Command، بجانب مفتاح المسافة.</string>
     <string name="sandfly_keyboard_tutorial_welcome_start">اضغط على <xliff:g id="keys" example="Meta + مسافة">%1$s</xliff:g> للبدء.</string>
     <string name="sandfly_keyboard_tutorial_move_intro">ينتقل «العنصر التالي» و«العنصر السابق» بين العناصر على الشاشة بترتيب القراءة.</string>
@@ -21,7 +21,7 @@
     <string name="sandfly_keyboard_tutorial_next_word">اضغط على <xliff:g id="keys" example="Meta + السهم المتّجه للأسفل">%1$s</xliff:g> للانتقال إلى الكلمة التالية. انتقِل ثلاث كلمات.</string>
     <string name="sandfly_keyboard_tutorial_characters">غيِّر عنصر التحكّم في القراءة إلى «<xliff:g id="reading_control" example="الأحرف">%2$s</xliff:g>». اضغط على <xliff:g id="keys" example="Meta + السهم المتّجه للأسفل">%1$s</xliff:g> للانتقال حرفًا واحدًا.</string>
     <string name="sandfly_keyboard_tutorial_headings_jump">اضغط على <xliff:g id="keys" example="Meta + السهم المتّجه للأسفل">%1$s</xliff:g> للانتقال إلى العنوان التالي. انتقِل إلى «<xliff:g id="heading" example="عطلة نهاية الأسبوع">%2$s</xliff:g>».</string>
-    <string name="sandfly_keyboard_tutorial_continuous_intro">يمكن لـ SandFly القراءة من العنصر الذي عليه التركيز حتى نهاية الشاشة. يؤدي Ctrl إلى إيقاف القراءة.</string>
+    <string name="sandfly_keyboard_tutorial_continuous_intro">يمكن لـ Shnikrider القراءة من العنصر الذي عليه التركيز حتى نهاية الشاشة. يؤدي Ctrl إلى إيقاف القراءة.</string>
     <string name="sandfly_keyboard_tutorial_continuous_read">اضغط على <xliff:g id="keys" example="Meta + Ctrl + R">%1$s</xliff:g> للقراءة من العنصر الذي عليه التركيز.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_intro">تعرض القوائم بعض عناصرها فقط في كل مرة. يؤدي الانتقال بعد آخر عنصر معروض إلى تحريك القائمة.</string>
     <string name="sandfly_keyboard_tutorial_scrolling_next">اضغط على <xliff:g id="keys" example="Meta + السهم المتّجه لليمين">%1$s</xliff:g> حتى تصل إلى «<xliff:g id="item" example="العنصر 15">%2$s</xliff:g>».</string>
@@ -35,13 +35,13 @@
     <string name="sandfly_keyboard_tutorial_system_home">اضغط على <xliff:g id="keys" example="Meta + H">%1$s</xliff:g> للانتقال إلى الشاشة الرئيسية.</string>
     <string name="sandfly_keyboard_tutorial_system_overview">اضغط على <xliff:g id="keys" example="Meta + Tab">%1$s</xliff:g> لعرض التطبيقات المستخدمة مؤخرًا. يؤدي Alt + Tab إلى التبديل بين التطبيقات.</string>
     <string name="sandfly_keyboard_tutorial_system_notifications">اضغط على <xliff:g id="keys" example="Meta + N">%1$s</xliff:g> لفتح الإشعارات.</string>
-    <string name="sandfly_keyboard_tutorial_menu_open">اضغط على <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> لفتح قائمة SandFly. انتقِل بين أوامرها. يؤدي Esc إلى إغلاق القائمة.</string>
+    <string name="sandfly_keyboard_tutorial_menu_open">اضغط على <xliff:g id="keys" example="Meta + Ctrl + M">%1$s</xliff:g> لفتح قائمة Shnikrider. انتقِل بين أوامرها. يؤدي Esc إلى إغلاق القائمة.</string>
     <string name="sandfly_keyboard_tutorial_menu_close">اضغط على Esc لإغلاق القائمة.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_title">قائمة اختصارات لوحة المفاتيح</string>
-    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">يعرض SandFly كل اختصار لوحة مفاتيح مع الأمر الخاص به.</string>
+    <string name="sandfly_keyboard_tutorial_shortcut_list_intro">يعرض Shnikrider كل اختصار لوحة مفاتيح مع الأمر الخاص به.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_open">اضغط على <xliff:g id="keys" example="Meta + Shift + /">%1$s</xliff:g> لفتح القائمة. يؤدي Esc إلى إغلاقها.</string>
     <string name="sandfly_keyboard_tutorial_shortcut_list_close">اضغط على Esc لإغلاق القائمة.</string>
-    <string name="sandfly_keyboard_tutorial_commands_copy">اضغط على <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> لنسخ آخر نص قاله SandFly إلى الحافظة.</string>
+    <string name="sandfly_keyboard_tutorial_commands_copy">اضغط على <xliff:g id="keys" example="Meta + Ctrl + C">%1$s</xliff:g> لنسخ آخر نص قاله Shnikrider إلى الحافظة.</string>
     <string name="sandfly_keyboard_tutorial_commands_search">اضغط على <xliff:g id="keys" example="Meta + Ctrl + /">%1$s</xliff:g> للبحث عن نص على الشاشة. في هذا الدرس، يقول الدليل التوجيهي ما يفعله الأمر بدلاً من تنفيذه.</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_title">وضع التصفّح</string>
     <string name="sandfly_keyboard_tutorial_browse_mode_intro">في وضع التصفّح، تنتقل الأحرف المفردة إلى العنصر التالي من نوع معيّن، مثل H للعناوين وK للروابط وB للأزرار. يؤدي Shift مع الحرف إلى الانتقال للخلف. يتوقّف وضع التصفّح أثناء الكتابة في حقل نص.</string>

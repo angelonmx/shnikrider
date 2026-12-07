@@ -21,14 +21,14 @@
     <string name="command_replace_gesture"><xliff:g id="gesture" example="Swipe up then right">%1$s</xliff:g> suorittaa komennon <xliff:g id="old_command" example="Read from top">%2$s</xliff:g>. Käytetäänkö sitä sen sijaan komentoon <xliff:g id="new_command" example="Describe image">%3$s</xliff:g>?</string>
     <string name="commands_category_activation">Aktivointi</string>
     <string name="commands_category_media">Media ja äänenvoimakkuus</string>
-    <string name="commands_category_sandfly">SandFly</string>
+    <string name="commands_category_sandfly">Shnikrider</string>
     <string name="commands_category_scrolling">Vierittäminen</string>
     <string name="commands_category_speech">Puhe</string>
     <string name="commands_category_tables">Taulukot</string>
     <string name="commands_category_web">Verkko</string>
     <string name="item_list_current">Nykyiset</string>
     <string name="item_list_not_in_reading_controls">Ei lukuasetuksissa</string>
-    <string name="item_list_not_in_sandfly_menu">Ei SandFly-valikossa</string>
+    <string name="item_list_not_in_sandfly_menu">Ei Shnikrider-valikossa</string>
     <string name="item_list_options">Valinnat</string>
     <string name="sounds_category_sounds">Äänet</string>
     <string name="sounds_category_vibration">Värinä</string>
@@ -77,6 +77,6 @@
     <string name="menu_delete_confirm">Poistetaanko <xliff:g id="name" example="AI">%1$s</xliff:g> ja kaikki sen sisältö?</string>
     <string name="menu_moved">Siirretty kohteeseen <xliff:g id="place" example="AI">%1$s</xliff:g></string>
     <string name="menu_reset">Palauta oletus</string>
-    <string name="menu_reset_confirm">Palautetaanko SandFly-valikon oletuskohteet ja -järjestys?</string>
+    <string name="menu_reset_confirm">Palautetaanko Shnikrider-valikon oletuskohteet ja -järjestys?</string>
     <string name="menu_assign">Eleet ja pikanäppäin</string>
 </resources>

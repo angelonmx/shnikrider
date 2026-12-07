@@ -60,5 +60,5 @@
     <string name="individual_sound_keyboard_opened">යතුරු පුවරුව විවෘත විය</string>
     <string name="individual_sound_keyboard_closed">යතුරු පුවරුව වැසුණා</string>
     <string name="individual_sound_model_loading">උපාංගයේ AI ආකෘතිය පූරණය වේ</string>
-    <string name="individual_sound_sandfly_notification">SandFly දැනුම්දීම</string>
+    <string name="individual_sound_sandfly_notification">Shnikrider දැනුම්දීම</string>
 </resources>

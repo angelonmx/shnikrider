@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Irakurtzea</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> edo <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> irakurketa-kontrola aldatzeko. Aukeratu <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Itxi tutoriala</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> SandFly-ek esandako azken testua arbelean kopiatzeko.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> Shnikrider-ek esandako azken testua arbelean kopiatzeko.</string>
     <string name="sandfly_tutorial_commands_intro">Agindu hauek pantaila guztietan funtzionatzen dute.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> pantailan testua bilatzeko. Ikasgai honetan, tutorialak aginduak zer egiten duen esaten du, exekutatu beharrean.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> hizketa desaktibatzeko, eta berriro aktibatzeko. Ikasgai honetan, tutorialak aginduak zer egiten duen esaten du, exekutatu beharrean.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Agindu erabilgarriak</string>
     <string name="sandfly_tutorial_contents">Edukia</string>
     <string name="sandfly_tutorial_contents_intro">Ikasgaiak, ordenan. Bakoitza bere aldetik ireki daiteke.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly-ek fokuratutako elementutik pantailaren amaierara arte irakur dezake, hatza pasatu gabe. Pantaila ukitzean, irakurketa gelditzen da.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider-ek fokuratutako elementutik pantailaren amaierara arte irakur dezake, hatza pasatu gabe. Pantaila ukitzean, irakurketa gelditzen da.</string>
     <string name="sandfly_tutorial_continuous_move">Joan errezetaren lehen lerrora.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> fokuratutako elementutik hasita irakurtzeko.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> SandFly-en menua irekitzeko. Ondoren, aukeratu <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> Shnikrider-en menua irekitzeko. Ondoren, aukeratu <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Etengabe irakurtzea</string>
     <string name="sandfly_tutorial_details">Xehetasunak</string>
     <string name="sandfly_tutorial_details_shown">2 lagunentzako mahaia 19:00etan, leiho ondoan.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, <xliff:g id="number" example="3">%2$d</xliff:g>/<xliff:g id="count" example="17">%3$d</xliff:g> ikasgaia</string>
     <string name="sandfly_tutorial_list_item"><xliff:g id="number" example="15">%1$d</xliff:g>. elementua</string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> menua ixteko.</string>
-    <string name="sandfly_tutorial_menu_intro">SandFly-en menuak fokuratutako elementurako eta uneko pantailarako aginduak ditu.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> SandFly-en menua irekitzeko. Pasatu hatza haren aginduetan zehar. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> keinuak menua ixten du.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly-en menua</string>
+    <string name="sandfly_tutorial_menu_intro">Shnikrider-en menuak fokuratutako elementurako eta uneko pantailarako aginduak ditu.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> Shnikrider-en menua irekitzeko. Pasatu hatza haren aginduetan zehar. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> keinuak menua ixten du.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider-en menua</string>
     <string name="sandfly_tutorial_message">Sam-en mezua: bazkaria eguerdian?</string>
     <string name="sandfly_tutorial_message_archive">Artxibatu</string>
     <string name="sandfly_tutorial_message_delete">Ezabatu</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Ilargia</string>
     <string name="sandfly_tutorial_tile_star">Izarra</string>
     <string name="sandfly_tutorial_tile_sun">Eguzkia</string>
-    <string name="sandfly_tutorial_title">SandFly-en tutoriala</string>
+    <string name="sandfly_tutorial_title">Shnikrider-en tutoriala</string>
     <string name="sandfly_tutorial_typing_delete">Ezabatu azken letra teklatuko Ezabatu teklarekin.</string>
     <string name="sandfly_tutorial_typing_intro">Testu-eremu bat aktibatzean, teklatua irekitzen da. Ukitu tekla bat entzuteko, eta altxatu hatza idazteko.</string>
     <string name="sandfly_tutorial_typing_open">Joan <xliff:g id="field" example="Name">%2$s</xliff:g> eremura. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> idazten hasteko.</string>
     <string name="sandfly_tutorial_typing_title">Idaztea</string>
     <string name="sandfly_tutorial_typing_type">Idatzi hitz hau: <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">katu</string>
-    <string name="sandfly_tutorial_welcome_intro">Tutorial honek SandFly-en keinuak irakasten ditu. Ikasgai bakoitzak argibide bat ematen du, zure keinuekin egin arte itxaroten du, eta, ondoren, hurrengoa ematen du. Argibidea ikasgaiaren izenaren ondorengo lehen elementua da. Edukia atalean ikasgai guztiak agertzen dira, eta tutoriala zinen ikasgaian irekitzen da berriro.</string>
+    <string name="sandfly_tutorial_welcome_intro">Tutorial honek Shnikrider-en keinuak irakasten ditu. Ikasgai bakoitzak argibide bat ematen du, zure keinuekin egin arte itxaroten du, eta, ondoren, hurrengoa ematen du. Argibidea ikasgaiaren izenaren ondorengo lehen elementua da. Edukia atalean ikasgai guztiak agertzen dira, eta tutoriala zinen ikasgaian irekitzen da berriro.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> pantailan edonon hasteko.</string>
     <string name="sandfly_tutorial_welcome_title">Ongi etorri</string>
 </resources>

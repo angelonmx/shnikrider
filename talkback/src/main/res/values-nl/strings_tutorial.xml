@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Lezen</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> of <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> om de leesinstelling te wijzigen. Kies <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Tutorial sluiten</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> om de laatste tekst die SandFly heeft uitgesproken naar het klembord te kopiëren.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> om de laatste tekst die Shnikrider heeft uitgesproken naar het klembord te kopiëren.</string>
     <string name="sandfly_tutorial_commands_intro">Deze commando\'s werken op elk scherm.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> om tekst op het scherm te zoeken. In deze les zegt de tutorial in plaats daarvan wat het gebaar doet.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> om spraak uit te zetten, en nog een keer om spraak aan te zetten. In deze les zegt de tutorial in plaats daarvan wat het gebaar doet.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Handige commando\'s</string>
     <string name="sandfly_tutorial_contents">Inhoud</string>
     <string name="sandfly_tutorial_contents_intro">Lessen, op volgorde. Elke les kan apart worden geopend.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly kan voorlezen vanaf het item waarop is gefocust tot het einde van het scherm, zonder te swipen. Als je het scherm aanraakt, stopt het voorlezen.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider kan voorlezen vanaf het item waarop is gefocust tot het einde van het scherm, zonder te swipen. Als je het scherm aanraakt, stopt het voorlezen.</string>
     <string name="sandfly_tutorial_continuous_move">Ga naar de eerste regel van het recept.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> om voor te lezen vanaf het item waarop is gefocust.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> om het SandFly-menu te openen en kies dan <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> om het Shnikrider-menu te openen en kies dan <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Doorlopend lezen</string>
     <string name="sandfly_tutorial_details">Details</string>
     <string name="sandfly_tutorial_details_shown">Tafel voor 2 om 19:00 uur, bij het raam.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, les <xliff:g id="number" example="3">%2$d</xliff:g> van <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Item <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> om het menu te sluiten.</string>
-    <string name="sandfly_tutorial_menu_intro">Het SandFly-menu heeft commando\'s voor het item waarop is gefocust en het huidige scherm.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> om het SandFly-menu te openen. Swipe door de commando\'s. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> sluit het menu.</string>
-    <string name="sandfly_tutorial_menu_title">SandFly-menu</string>
+    <string name="sandfly_tutorial_menu_intro">Het Shnikrider-menu heeft commando\'s voor het item waarop is gefocust en het huidige scherm.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> om het Shnikrider-menu te openen. Swipe door de commando\'s. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> sluit het menu.</string>
+    <string name="sandfly_tutorial_menu_title">Shnikrider-menu</string>
     <string name="sandfly_tutorial_message">Bericht van Sam: Lunch om twaalf uur?</string>
     <string name="sandfly_tutorial_message_archive">Archiveren</string>
     <string name="sandfly_tutorial_message_delete">Verwijderen</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Maan</string>
     <string name="sandfly_tutorial_tile_star">Ster</string>
     <string name="sandfly_tutorial_tile_sun">Zon</string>
-    <string name="sandfly_tutorial_title">SandFly-tutorial</string>
+    <string name="sandfly_tutorial_title">Shnikrider-tutorial</string>
     <string name="sandfly_tutorial_typing_delete">Verwijder de laatste letter met de verwijdertoets van het toetsenbord.</string>
     <string name="sandfly_tutorial_typing_intro">Als je een tekstveld activeert, wordt het toetsenbord geopend. Raak een toets aan om die te horen en til je vinger op om die te typen.</string>
     <string name="sandfly_tutorial_typing_open">Ga naar het veld <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> om te beginnen met typen.</string>
     <string name="sandfly_tutorial_typing_title">Typen</string>
     <string name="sandfly_tutorial_typing_type">Typ het woord <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">kat</string>
-    <string name="sandfly_tutorial_welcome_intro">Deze tutorial leert je de gebaren van SandFly. Elke les geeft een instructie, wacht tot je die met je eigen gebaren hebt uitgevoerd en geeft dan de volgende. De instructie is het eerste item na de naam van de les. Inhoud toont alle lessen, en de tutorial wordt weer geopend bij de les waar je was.</string>
+    <string name="sandfly_tutorial_welcome_intro">Deze tutorial leert je de gebaren van Shnikrider. Elke les geeft een instructie, wacht tot je die met je eigen gebaren hebt uitgevoerd en geeft dan de volgende. De instructie is het eerste item na de naam van de les. Inhoud toont alle lessen, en de tutorial wordt weer geopend bij de les waar je was.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> ergens op het scherm om te beginnen.</string>
     <string name="sandfly_tutorial_welcome_title">Welkom</string>
 </resources>

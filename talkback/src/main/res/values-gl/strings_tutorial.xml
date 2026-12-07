@@ -19,7 +19,7 @@
     <string name="sandfly_tutorial_chapter_reading">Lectura</string>
     <string name="sandfly_tutorial_choose_reading_control"><xliff:g id="gesture" example="Swipe down then up">%1$s</xliff:g> ou <xliff:g id="gesture" example="Swipe up then down">%2$s</xliff:g> para cambiar o control de lectura. Escolle <xliff:g id="reading_control" example="Words">%3$s</xliff:g>.</string>
     <string name="sandfly_tutorial_close">Pechar titorial</string>
-    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> para copiar no portapapeis o último texto que dixo SandFly.</string>
+    <string name="sandfly_tutorial_commands_copy"><xliff:g id="gesture" example="Triple-tap with 3 fingers">%1$s</xliff:g> para copiar no portapapeis o último texto que dixo Shnikrider.</string>
     <string name="sandfly_tutorial_commands_intro">Estes comandos funcionan en todas as pantallas.</string>
     <string name="sandfly_tutorial_commands_search"><xliff:g id="gesture" example="Swipe left then down">%1$s</xliff:g> para buscar texto na pantalla. Nesta lección, o titorial di o que fai o comando en lugar de executalo.</string>
     <string name="sandfly_tutorial_commands_speech_off"><xliff:g id="gesture" example="Double-tap with 3 fingers">%1$s</xliff:g> para desactivar a voz, e outra vez para activala. Nesta lección, o titorial di o que fai o comando en lugar de executalo.</string>
@@ -27,10 +27,10 @@
     <string name="sandfly_tutorial_commands_title">Comandos útiles</string>
     <string name="sandfly_tutorial_contents">Contido</string>
     <string name="sandfly_tutorial_contents_intro">Leccións, en orde. Cada unha pódese abrir por separado.</string>
-    <string name="sandfly_tutorial_continuous_intro">SandFly pode ler desde o elemento enfocado ata o final da pantalla sen pasar o dedo. Ao tocar a pantalla, detense a lectura.</string>
+    <string name="sandfly_tutorial_continuous_intro">Shnikrider pode ler desde o elemento enfocado ata o final da pantalla sen pasar o dedo. Ao tocar a pantalla, detense a lectura.</string>
     <string name="sandfly_tutorial_continuous_move">Vai á primeira liña da receita.</string>
     <string name="sandfly_tutorial_continuous_read"><xliff:g id="gesture" example="Swipe down then right">%1$s</xliff:g> para ler desde o elemento enfocado.</string>
-    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> para abrir o menú de SandFly. Despois, escolle <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
+    <string name="sandfly_tutorial_continuous_read_from_menu"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> para abrir o menú de Shnikrider. Despois, escolle <xliff:g id="command" example="Read from focused item">%2$s</xliff:g>.</string>
     <string name="sandfly_tutorial_continuous_title">Lectura continua</string>
     <string name="sandfly_tutorial_details">Detalles</string>
     <string name="sandfly_tutorial_details_shown">Mesa para 2 ás 19:00, á beira da xanela.</string>
@@ -62,9 +62,9 @@
     <string name="sandfly_tutorial_lesson_heading"><xliff:g id="lesson" example="Moving between items">%1$s</xliff:g>, lección <xliff:g id="number" example="3">%2$d</xliff:g> de <xliff:g id="count" example="17">%3$d</xliff:g></string>
     <string name="sandfly_tutorial_list_item">Elemento <xliff:g id="number" example="15">%1$d</xliff:g></string>
     <string name="sandfly_tutorial_menu_close"><xliff:g id="gesture" example="Swipe down then left">%1$s</xliff:g> para pechar o menú.</string>
-    <string name="sandfly_tutorial_menu_intro">O menú de SandFly ten comandos para o elemento enfocado e para a pantalla actual.</string>
-    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> para abrir o menú de SandFly. Percorre os seus comandos pasando o dedo. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> pecha o menú.</string>
-    <string name="sandfly_tutorial_menu_title">Menú de SandFly</string>
+    <string name="sandfly_tutorial_menu_intro">O menú de Shnikrider ten comandos para o elemento enfocado e para a pantalla actual.</string>
+    <string name="sandfly_tutorial_menu_open"><xliff:g id="gesture" example="Tap with 3 fingers">%1$s</xliff:g> para abrir o menú de Shnikrider. Percorre os seus comandos pasando o dedo. <xliff:g id="gesture" example="Swipe down then left">%2$s</xliff:g> pecha o menú.</string>
+    <string name="sandfly_tutorial_menu_title">Menú de Shnikrider</string>
     <string name="sandfly_tutorial_message">Mensaxe de Sam: xantamos ao mediodía?</string>
     <string name="sandfly_tutorial_message_archive">Arquivar</string>
     <string name="sandfly_tutorial_message_delete">Eliminar</string>
@@ -119,14 +119,14 @@
     <string name="sandfly_tutorial_tile_moon">Lúa</string>
     <string name="sandfly_tutorial_tile_star">Estrela</string>
     <string name="sandfly_tutorial_tile_sun">Sol</string>
-    <string name="sandfly_tutorial_title">Titorial de SandFly</string>
+    <string name="sandfly_tutorial_title">Titorial de Shnikrider</string>
     <string name="sandfly_tutorial_typing_delete">Elimina a última letra coa tecla de eliminar do teclado.</string>
     <string name="sandfly_tutorial_typing_intro">Ao activar un campo de texto ábrese o teclado. Toca unha tecla para oíla e levanta o dedo para escribila.</string>
     <string name="sandfly_tutorial_typing_open">Vai ao campo <xliff:g id="field" example="Name">%2$s</xliff:g>. <xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> para comezar a escribir.</string>
     <string name="sandfly_tutorial_typing_title">Escritura</string>
     <string name="sandfly_tutorial_typing_type">Escribe a palabra <xliff:g id="word" example="cat">%1$s</xliff:g>.</string>
     <string name="sandfly_tutorial_typing_word">gato</string>
-    <string name="sandfly_tutorial_welcome_intro">Este titorial ensina os xestos de SandFly. Cada lección dá unha instrución, agarda ata que a fagas cos teus propios xestos e despois dá a seguinte. A instrución é o primeiro elemento despois do nome da lección. Contido lista todas as leccións, e o titorial ábrese de novo na lección na que estabas.</string>
+    <string name="sandfly_tutorial_welcome_intro">Este titorial ensina os xestos de Shnikrider. Cada lección dá unha instrución, agarda ata que a fagas cos teus propios xestos e despois dá a seguinte. A instrución é o primeiro elemento despois do nome da lección. Contido lista todas as leccións, e o titorial ábrese de novo na lección na que estabas.</string>
     <string name="sandfly_tutorial_welcome_start"><xliff:g id="gesture" example="Double-tap">%1$s</xliff:g> en calquera lugar da pantalla para comezar.</string>
     <string name="sandfly_tutorial_welcome_title">Benvida</string>
 </resources>

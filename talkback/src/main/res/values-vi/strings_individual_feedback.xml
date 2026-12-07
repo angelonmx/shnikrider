@@ -60,5 +60,5 @@
     <string name="individual_sound_keyboard_opened">Bàn phím đã mở</string>
     <string name="individual_sound_keyboard_closed">Bàn phím đã đóng</string>
     <string name="individual_sound_model_loading">Đang tải mô hình AI trên thiết bị</string>
-    <string name="individual_sound_sandfly_notification">Thông báo của SandFly</string>
+    <string name="individual_sound_sandfly_notification">Thông báo của Shnikrider</string>
 </resources>
