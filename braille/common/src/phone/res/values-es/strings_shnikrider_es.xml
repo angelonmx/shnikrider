@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+  <string name="code_user_facing_name_persian">Persa</string>
+  <string name="code_user_facing_name_persian_comp8">Braille informático persa de 8 puntos</string>
+  <string name="bk_gesture_next_braille_mode">Siguiente modo braille</string>
+</resources>

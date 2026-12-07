@@ -44,6 +44,14 @@ object CrashLog {
         val text =
           "$time pid ${Process.myPid()} thread ${thread.name}\n" + throwable.stackTraceToString()
         file(storage).writeText(text.take(MAX_CHARS))
+        // A copy Angel can read and send: the Shnikrider folder, if All files access is allowed.
+        try {
+          val folder = File(android.os.Environment.getExternalStorageDirectory(), "Shnikrider")
+          folder.mkdirs()
+          File(folder, "crash-log.txt").appendText("$text\n\n")
+        } catch (t: Throwable) {
+          // No access to the folder.
+        }
       } catch (t: Throwable) {
         // Nothing more can be done while the process is crashing.
       }
