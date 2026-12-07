@@ -82,7 +82,6 @@ When the next element is off screen, Shnikrider scrolls the list it is in, up to
 
 **Reading controls** > **Links and Controls only in web content**, off by default, leaves the **Links** and **Controls** reading controls out of the list outside web content. The gestures and keyboard shortcuts still work everywhere.
 
-When Shnikrider Pro screen recognition adds the elements of an app that doesn't report them, those elements are read, found by touch and navigated like the items of the app. See [](#pro).
 
 ### Tables on web pages {#web-tables}
 

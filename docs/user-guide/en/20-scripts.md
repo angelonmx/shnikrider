@@ -21,7 +21,6 @@ The **Scripts** screen also has:
 
 - **Turn off all scripts**: stops all scripts. Scripts stay installed and keep their own switches.
 - **New script**: makes a script in the script builder. See [](#scripts-builder).
-- **Build a script with Shnikrider Pro**: Shnikrider Pro writes a script from your description. See [](#scripts-builder-pro).
 - **Import script**: installs a script file. See [](#scripts-install).
 - **Script sources**: lists the places to find scripts. See [](#scripts-sources).
 - **Update scripts automatically** and **Check for updates**. See [](#scripts-updates).
@@ -234,12 +233,6 @@ Timed triggers run only while the script runs.
 - **Duplicate script** makes a copy of the script.
 - **Copy to script builder**, on the page of a script that wasn't made in the script builder, makes a copy that you can change in the script builder.
 - **Edit in script builder**, on the page of a built script, opens it in the script builder.
-
-#### Build a script with Shnikrider Pro {#scripts-builder-pro}
-
-With Shnikrider Pro, **Build a script with Shnikrider Pro**, on the **Scripts** screen, writes a script from your description of what it should do. **Change with Shnikrider Pro**, on the page of a built script and in the script builder, changes a script. Shnikrider Pro reads the screen in front and tests the script. In its notification, Shnikrider Pro shows requests to open other screens or to try parts of the script; select **Done** or **Reply** there when you have done so.
-
-The script then opens in the script builder under **Written by Shnikrider Pro**, with a summary, **Accept**, **Ask for changes** and **Discard**. Until you accept it, the script runs without the internet and Java code permissions. Building a script uses much more of the monthly usage limit of Shnikrider Pro than other tasks. See [](#pro).
 
 ### Inspect items {#scripts-inspect}
 

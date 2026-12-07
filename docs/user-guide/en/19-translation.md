@@ -25,7 +25,7 @@ The translation is added to the speech history, so the commands that repeat, spe
 The services are:
 
 - **On-device**: translates on the phone with downloaded languages. The default on phones. Not on watches. See [](#translation-on-device).
-- **AI service**: the on-device AI model when **Use on-device AI** is on, otherwise the AI service in use in **AI services**, such as Shnikrider Pro, Gemini or Claude. The default on watches. See [](#descriptions-ai-services).
+- **AI service**: the on-device AI model when **Use on-device AI** is on, otherwise the AI service in use in **AI services**, such as Gemini or Claude. The default on watches. See [](#descriptions-ai-services).
 - **Google Cloud Translation**, **DeepL** and **Microsoft Translator**: need your API key from the service.
 - **LibreTranslate**: needs the address of a LibreTranslate server, such as `https://libretranslate.com` or your own server, and an API key if the server needs one.
 

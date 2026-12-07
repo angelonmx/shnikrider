@@ -3,7 +3,6 @@
 Shnikrider can describe the focused image, the whole screen and the view of the rear camera, and answer questions about them. Descriptions come from one of these:
 
 - An AI service, such as Gemini, Claude or OpenAI, with your own API key. See [](#descriptions-ai-services).
-- Shnikrider Pro, without an API key. See [](#pro).
 - A model that runs on the phone, with nothing sent over the network. See [](#descriptions-on-device).
 
 Text in images is recognized on the phone and needs none of these.
@@ -12,7 +11,7 @@ Settings for descriptions are on two screens: **Image and screen descriptions** 
 
 ### Set up image and screen descriptions {#descriptions-set-up}
 
-1. Set up an AI service, Shnikrider Pro or on-device AI. See [](#descriptions-set-up-service), [](#pro) or [](#descriptions-on-device-download).
+1. Set up an AI service or on-device AI. See [](#descriptions-set-up-service) or [](#descriptions-on-device-download).
 2. Go to **Image and screen descriptions** and turn on **Detailed image descriptions**.
 3. Read the dialog about what is sent and to whom, then choose **Turn on**.
 
@@ -75,7 +74,6 @@ These commands are in the **Image and screen descriptions** category in **Comman
 - **Describe screen**, **Speak screen description** and **Ask about screen**: the same for the whole screen.
 - **Report AI response**: opens a problem report with the last text an AI model gave, such as a description or an answer. See [](#help).
 
-With Shnikrider Pro, the category also has the screen recognition commands. See [](#pro-screen-recognition).
 
 The **Live recognition** category has a command for each Live recognition mode, such as **Live recognition: Scenes**, and **Stop Live recognition**. See [](#descriptions-live-recognition).
 
@@ -83,7 +81,7 @@ For default gestures and keyboard shortcuts, see [](#appendix-gestures) and [](#
 
 #### AI actions reading control {#descriptions-ai-actions}
 
-The **AI actions** reading control runs **Describe screen**, **Speak screen description**, **Ask about screen**, **Describe image**, **Speak image description** and **Ask about image**, and with Shnikrider Pro, **Start or stop AI agent task** and **Type AI agent task**. It needs Android 11 or later.
+The **AI actions** reading control runs **Describe screen**, **Speak screen description**, **Ask about screen**, **Describe image**, **Speak image description** and **Ask about image**. It needs Android 11 or later.
 
 1. Choose the **AI actions** reading control.
 2. Swipe up or down to choose an action.
@@ -108,7 +106,7 @@ Shnikrider asks for the camera permission the first time.
 The screen has these items:
 
 - **AI service**: the service in use. It lists only the services that are set up, and **None**.
-- A settings item for each service: **Shnikrider Pro settings**, **Gemini settings**, **Claude settings**, **OpenAI (ChatGPT) settings**, **Mistral settings**, **Groq settings**, **OpenRouter settings**, **Ollama Cloud settings**, **Qwen settings**, **Zhipu GLM settings**, **Baichuan settings**, **DeepSeek settings**, **Kimi settings**, **Hunyuan settings**, **SiliconFlow settings** and **Other service settings**. The item of the service in use says **In use**; the item of a service that isn't set up says **Not set up**. **Shnikrider Pro settings** is in builds with Shnikrider Pro and opens the Shnikrider Pro screen. See [](#pro).
+- A settings item for each service: **Gemini settings**, **Claude settings**, **OpenAI (ChatGPT) settings**, **Mistral settings**, **Groq settings**, **OpenRouter settings**, **Ollama Cloud settings**, **Qwen settings**, **Zhipu GLM settings**, **Baichuan settings**, **DeepSeek settings**, **Kimi settings**, **Hunyuan settings**, **SiliconFlow settings** and **Other service settings**. The item of the service in use says **In use**; the item of a service that isn't set up says **Not set up**.
 - **On-device AI**: see [](#descriptions-on-device).
 - **Keep recognition models loaded** and **Model download server**: see [](#descriptions-model-settings).
 
@@ -223,7 +221,7 @@ Results are read with the Shnikrider voice, also while other audio plays. The mi
 **Scenes**, **Point and Speak**, **People detection** and **Door detection** use the same as **Describe image**:
 
 - With **Use on-device AI** on, the model on the phone. Nothing leaves the phone.
-- Otherwise the AI service in use, such as Shnikrider Pro or Claude, which gets a camera image every few seconds.
+- Otherwise the AI service in use, such as Claude, which gets a camera image every few seconds.
 - With Gemini as the AI service, the Gemini Live API, which gets a camera image every few seconds. Shnikrider reads the text of the answer.
 
 Before the first camera image goes to a service, Shnikrider asks with the dialog **Send camera images to** and the name of the service; choose **Send images**. A rejected API key, a used-up usage limit or repeated failures turn off the modes that use AI, and Shnikrider says so.

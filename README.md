@@ -38,7 +38,7 @@ Each item links to the chapter of the user guide that describes it.
 - **Braille.** An on-screen braille keyboard with dots that follow how you hold the device, braille commands and an app launcher, and braille displays over Bluetooth, USB and HID, or from another app. See [Braille](docs/user-guide/en/10-braille.md).
 - **Physical keyboards.** SandFly, VoiceOver, NVDA, JAWS and Orca keymaps, custom keymaps, browse mode, object navigation and a review cursor, keymaps for keyboard phones, and the SandFly keyboard input method. See [Physical keyboards](docs/user-guide/en/11-keyboards.md).
 - **Notifications.** Rules for which notifications are read and how, by app, kind, time and words; repeats; schedules; and the SandFly notification list. See [Notifications](docs/user-guide/en/14-notifications.md).
-- **Image and screen descriptions.** Describe images, the screen and the camera view, and ask questions about them, with SandFly Pro, an AI service with your own key, or a model on the phone. See [Image and screen descriptions](docs/user-guide/en/17-descriptions.md).
+- **Image and screen descriptions.** Describe images, the screen and the camera view, and ask questions about them, with an AI service with your own key, or a model on the phone. See [Image and screen descriptions](docs/user-guide/en/17-descriptions.md).
 - **Translation.** Translate the last phrase, or translate speech and notifications automatically. See [Translation](docs/user-guide/en/19-translation.md).
 - **Scripts.** Lua scripts and a script builder change how SandFly reads and works in one app or in every app. See [Scripts and custom labels](docs/user-guide/en/20-scripts.md).
 - **Settings profiles.** Sets of changed settings that apply in chosen apps, on web pages, while reading or while editing. See [Settings profiles and backups](docs/user-guide/en/22-profiles-and-backup.md).
@@ -113,7 +113,7 @@ The update settings are in **Updates and installation**:
 
 ## Image descriptions with your own AI service
 
-Without SandFly Pro, **Describe image**, **Describe screen** and Live recognition can use an AI service with your own API key, or a model that runs on the phone. Without either, **Describe image** reads only the text in images.
+**Describe image**, **Describe screen** and Live recognition can use an AI service with your own API key, or a model that runs on the phone. Without either, **Describe image** reads only the text in images.
 
 To use an AI service:
 

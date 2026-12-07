@@ -10,7 +10,7 @@ Shnikrider runs on:
 - Wear OS watches. See [](#devices-watch).
 - Android TV and Google TV. See [](#devices-tv).
 
-Some features need a later version of Android, and some need Shizuku or root, which give Shnikrider permissions that Android grants only through adb. The sections that describe those features say so. See [](#updates-shizuku). Shnikrider Pro is a subscription that adds AI features. See [](#pro).
+Some features need a later version of Android, and some need Shizuku or root, which give Shnikrider permissions that Android grants only through adb. The sections that describe those features say so. See [](#updates-shizuku).
 
 ### Install Shnikrider {#getting-started-install}
 

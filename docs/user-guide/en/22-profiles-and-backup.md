@@ -13,7 +13,7 @@ A profile can be used in two ways:
 - **Use now** uses the profile everywhere, until you stop it. One profile at a time is used this way. See [](#profiles-use).
 - **Use automatically** and **Apps** use the profile in web content, during continuous reading, while editing text, in the apps you choose, or while a keyboard you choose is shown. See [](#profiles-automatic).
 
-A profile can hold the main Shnikrider settings, the braille keyboard settings and the braille display settings, including gestures, keyboard shortcuts, gesture profiles and the gesture profile in use. A profile doesn't hold API keys, the Shnikrider Pro license, the time of the last update check, installed scripts and their settings, sound theme drafts, or the state of this phone, such as which tutorials and dialogs were shown.
+A profile can hold the main Shnikrider settings, the braille keyboard settings and the braille display settings, including gestures, keyboard shortcuts, gesture profiles and the gesture profile in use. A profile doesn't hold API keys, the time of the last update check, installed scripts and their settings, sound theme drafts, or the state of this phone, such as which tutorials and dialogs were shown.
 
 ### Add a settings profile {#profiles-add}
 
@@ -87,7 +87,6 @@ Shnikrider says "Settings exported. API keys are not included".
 The file holds every Shnikrider setting, except:
 
 - API keys, so that you can share or sync the file.
-- The Shnikrider Pro license. On another phone, activate Shnikrider Pro as a device of its own. See [](#pro).
 - The time of the last update check.
 - Settings profiles. The file holds your settings without profiles. To save profiles, export them to an item file. See [](#profiles-item-files).
 - Custom labels, installed scripts and sound themes, which are kept in files of their own. To export custom labels, see [](#scripts-labels-export). To export a script, see [](#scripts-builder-manage). For sound themes, see [](#sound).

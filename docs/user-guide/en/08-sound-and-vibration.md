@@ -48,7 +48,7 @@ The sounds, by the names shown in **Individual sounds and vibrations** and in th
 | **Edge gesture bottom**, **Edge gesture middle** and **Edge gesture top** | The stages of an edge gesture. Not on watches. |
 | **Insertion point moved** | Moving by character, word, line or paragraph moves the cursor in a text field that you edit. |
 | **Column wrap** and **Column wrap back** | A swipe moves focus to an item on a row below or above. |
-| **Agent task started**, **Agent task complete**, **Agent question**, **Agent stopped at a sensitive action** and **Agent task failed** | The Shnikrider Pro agent. Only in builds with Shnikrider Pro. See [](#pro). |
+| **Agent task started**, **Agent task complete**, **Agent question**, **Agent stopped at a sensitive action** and **Agent task failed** | Reserved for an AI agent. Not used in Shnikrider. |
 | **Spelling error** | A misspelled word. |
 | **Link** | A link in text. |
 | **Formatted text** | Formatted text, such as bold. |

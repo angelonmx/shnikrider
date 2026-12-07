@@ -214,4 +214,4 @@ Each list adds two commands to the **Reading control lists** category: **Next it
 
 The **AI actions** reading control holds the AI commands: **Describe screen**, **Speak screen description**, **Ask about screen**, **Describe image**, **Speak image description** and **Ask about image**, and with Shnikrider Pro, **Start or stop AI agent task** and **Type AI agent task**. Swipe up or down to choose a command, then double-tap to run it. The control offers only the commands that the device and the AI services settings support, and isn't shown when there are none.
 
-**AI actions to include**, after **AI actions** in **Current**, chooses which commands the control offers. All are included until you change it. For the commands, see [](#descriptions) and [](#pro).
+**AI actions to include**, after **AI actions** in **Current**, chooses which commands the control offers. All are included until you change it. For the commands, see [](#descriptions) and .
