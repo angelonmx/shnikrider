@@ -65,11 +65,11 @@ A gesture is written as its key, such as `"pref_shortcut_up"` for Swipe up. The 
 
 ## Keyboard shortcuts
 
-A keyboard shortcut is written as its keys joined with `+`, such as `"Shnikrider+Shift+Right"` or `"Ctrl+Alt+H"`. `Shnikrider` is the keymap's Shnikrider key. Modifiers are `Shift`, `Ctrl`, `Alt`, `Meta`, `Sym` and `Fn`. A key is a letter, a digit, or a name: `Left`, `Right`, `Up`, `Down`, `Enter`, `Space`, `Backspace`, `Delete`, `Escape`, `Tab`, `PageUp`, `PageDown`, `Home`, `End`, `Insert`, `Menu`, `Grave`, `Minus`, `Equals`, `LeftBracket`, `RightBracket`, `Backslash`, `Semicolon`, `Apostrophe`, `Comma`, `Period`, `Slash`, or Android's name for the key without `KEYCODE_`, such as `F5` or `Numpad_5`. Names are not case-sensitive.
+A keyboard shortcut is written as its keys joined with `+`, such as `"SandFly+Shift+Right"` or `"Ctrl+Alt+H"`. `Shnikrider` is the keymap's Shnikrider key. Modifiers are `Shift`, `Ctrl`, `Alt`, `Meta`, `Sym` and `Fn`. A key is a letter, a digit, or a name: `Left`, `Right`, `Up`, `Down`, `Enter`, `Space`, `Backspace`, `Delete`, `Escape`, `Tab`, `PageUp`, `PageDown`, `Home`, `End`, `Insert`, `Menu`, `Grave`, `Minus`, `Equals`, `LeftBracket`, `RightBracket`, `Backslash`, `Semicolon`, `Apostrophe`, `Comma`, `Period`, `Slash`, or Android's name for the key without `KEYCODE_`, such as `F5` or `Numpad_5`. Names are not case-sensitive.
 
-A sequence, as in the Shnikrider keymap, has its first keys, a comma and the second key: `"Shnikrider+O, H"`. The Shnikrider key pressed twice is `"Shnikrider twice"`.
+A sequence, as in the Shnikrider keymap, has its first keys, a comma and the second key: `"SandFly+O, H"`. The Shnikrider key pressed twice is `"SandFly twice"`.
 
-The keyboard phone keymap also takes presses. Modifier keys pressed on their own end with `alone`: `"Shnikrider alone"`, `"Shnikrider+Shift alone"`. A key or modifier keys pressed twice in a row end with `twice`: `"Enter twice"`, `"Alt alone twice"`. Keys held down end with `held`: modifier keys on their own, `"Alt+Shift held"`, or a key, `"K held"`, which outside typing runs its shortcut when held and the key's own shortcut when pressed briefly.
+The keyboard phone keymap also takes presses. Modifier keys pressed on their own end with `alone`: `"SandFly alone"`, `"SandFly+Shift alone"`. A key or modifier keys pressed twice in a row end with `twice`: `"Enter twice"`, `"Alt alone twice"`. Keys held down end with `held`: modifier keys on their own, `"Alt+Shift held"`, or a key, `"K held"`, which outside typing runs its shortcut when held and the key's own shortcut when pressed briefly.
 
 ## Macros
 
@@ -155,9 +155,9 @@ A gesture left out of `gestures` runs what it runs without the profile. `swipesB
   "arrowsNavigate": false,
   "plainKeys": false,
   "shortcuts": {
-    "NEXT": "Shnikrider+Right",
-    "PREVIOUS": "Shnikrider+Left",
-    "READ_FROM_TOP": "Shnikrider+A"
+    "NEXT": "SandFly+Right",
+    "PREVIOUS": "SandFly+Left",
+    "READ_FROM_TOP": "SandFly+A"
   }
 }
 ```
@@ -173,7 +173,7 @@ An imported keymap is a custom keymap; choose it in Settings > Keyboard shortcut
   "package": "org.telegram.messenger",
   "name": "Telegram",
   "gestures": { "pref_shortcut_up": "MACRO:Open mail" },
-  "keys": { "Ctrl+Enter": "UNASSIGNED", "Shnikrider+M": "READ_FROM_TOP" }
+  "keys": { "Ctrl+Enter": "UNASSIGNED", "SandFly+M": "READ_FROM_TOP" }
 }
 ```
 

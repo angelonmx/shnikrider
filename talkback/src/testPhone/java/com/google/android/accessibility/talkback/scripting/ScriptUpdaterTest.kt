@@ -35,7 +35,7 @@ class ScriptUpdaterTest {
   fun anOriginIsTheSourceAndFile() {
     val source = ScriptSource.parse(ScriptSources.OFFICIAL_SCRIPTS)!!
     assertEquals(
-      "https://github.com/aaron-gh/sandfly-scripts\nwhatsapp-messages.lua",
+      "https://github.com/angelonmx/shnikrider\nwhatsapp-messages.lua",
       ScriptUpdater.originOf(source, "whatsapp-messages.lua"),
     )
   }

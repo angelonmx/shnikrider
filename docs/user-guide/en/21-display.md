@@ -65,7 +65,7 @@ These settings are on phones and tablets only.
 
 the Shnikrider overview lists the recent apps in a column or grid that Shnikrider reads in order. It opens in place of the system overview when you turn on **Overview** > **Use Shnikrider's overview**. The setting is off by default.
 
-The Shnikrider overview needs Shizuku, or root, to read and open the recent apps. See [](#updates). Without Shizuku, the system overview opens, and Shnikrider says "Shizuku not running" or "Shizuku doesn't allow Shnikrider". On the lock screen, the system overview opens.
+The Shnikrider overview needs Shizuku, or root, to read and open the recent apps. See [](#updates). Without Shizuku, the system overview opens, and Shnikrider says "Shizuku not running" or "Shizuku doesn't allow SandFly". On the lock screen, the system overview opens.
 
 The other settings in **Overview** are:
 
